@@ -1,0 +1,13 @@
+Container:OpenChildren(items array)
+Opens items based on their ID's in the container.
+parameter items The item list to open.
+returns void
+
+usage examples:
+
+Container(0):OpenChildren('green backpack')
+
+
+Container(MainBackpack):OpenChildren({'backpack', true}, {'moon backpack', true})
+
+In the last example, the second parameter is wheter you want to minimize them or not, default is false

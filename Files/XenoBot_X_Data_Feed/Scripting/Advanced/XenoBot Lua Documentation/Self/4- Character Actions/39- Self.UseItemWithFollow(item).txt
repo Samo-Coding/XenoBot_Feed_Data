@@ -1,0 +1,4 @@
+Self.UseItemWithFollow(item)
+Uses an item on your followed creature.
+parameter item The item you want to use on your followed creature.
+returns integer

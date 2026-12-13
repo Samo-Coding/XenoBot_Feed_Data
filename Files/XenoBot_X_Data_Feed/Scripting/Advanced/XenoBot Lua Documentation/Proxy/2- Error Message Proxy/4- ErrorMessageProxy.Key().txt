@@ -1,0 +1,3 @@
+ErrorMessageProxy:Key()
+Returns the key that the error message proxy was registered under.
+returns integer

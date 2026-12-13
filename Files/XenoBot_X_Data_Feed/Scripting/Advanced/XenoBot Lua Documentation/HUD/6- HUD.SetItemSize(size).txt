@@ -1,0 +1,4 @@
+HUD:SetItemSize(size)
+Adjust an existing display's item size.
+parameter size The item size to draw on the screen.
+returns boolean

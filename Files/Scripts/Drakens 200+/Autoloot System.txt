@@ -1,0 +1,13 @@
+!autoloot add,Gold Coin
+!autoloot add,Platinum Coin
+---------------------------------------------------------------------------------------------
+!autoloot add,Zaoan Legs
+!autoloot add,Zaoan Armor
+!autoloot add,Zaoan Shoes
+!autoloot add,Zaoan Robe
+!autoloot add,Drakinata
+!autoloot add,Ring of the Sky
+!autoloot add,Focus Cape
+!autoloot add,Spellweaver's Robe
+!autoloot add,Tower Shield
+!autoloot add,Wand of Inferno

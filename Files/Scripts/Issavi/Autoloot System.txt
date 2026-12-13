@@ -1,0 +1,55 @@
+!autoloot add,Gold Coin
+!autoloot add,Platinum Coin
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Terra Rod
+!autoloot add,Springsprout Rod
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Elven Amulet
+!autoloot add,Wand of Starstorm
+!autoloot add,Wand of Defiance
+!autoloot add,Wand of Draconia
+!autoloot add,Wand of Inferno
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Fire Axe
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Terra Hood
+!autoloot add,Sacred Tree Amulet
+!autoloot add,Terra Amulet
+!autoloot add,Silver Brooch
+!autoloot add,Emerald Bangle
+!autoloot add,Magma Amulet
+!autoloot add,Magma Boots
+!autoloot add,Magma Monocle
+!autoloot add,Magma Legs
+!autoloot add,Lightning Headband
+!autoloot add,Lightning Pendant
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Goanna Meat
+!autoloot add,Lizard Heart
+!autoloot add,Red Goanna Scale
+!autoloot add,Goanna Claw
+!autoloot add,Blue Goanna Scale
+!autoloot add,Sphinx Feather
+!autoloot add,Sphinx Tiara
+!autoloot add,Lamassu Hoof
+!autoloot add,Lamassu Horn
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Green Crystal Splinter
+!autoloot add,Small Enchanted Emerald
+!autoloot add,Opal
+!autoloot add,Blue Crystal Shard
+!autoloot add,Small Amethyst
+!autoloot add,Coral Brooch
+!autoloot add,Small Sapphire
+!autoloot add,White Pearl
+!autoloot add,Onyx Chip
+!autoloot add,Gemmed Figurine
+!autoloot add,Green Crystal Shard
+!autoloot add,Rainbow Quartz
+!autoloot add,Blue Crystal Splinter
+!autoloot add,Cyan Crystal Fragment
+!autoloot add,Small Emerald
+!autoloot add,Green Crystal Fragment
+!autoloot add,Violet Crystal Shard
+!autoloot add,Red Crystal Fragment
+------------------------------------------------------------------------------------------------------------------------------

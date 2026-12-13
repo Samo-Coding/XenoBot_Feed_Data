@@ -1,0 +1,90 @@
+!autoloot add,gold coin
+!autoloot add,platinum coin
+---------------------------------------------------------------------------------------
+!autoloot add,Buckle
+!autoloot add,Helmet of the Lost
+!autoloot add,knight Legs
+!autoloot add,Chaos Mace
+!autoloot add,Pair of Iron Fists
+!autoloot add,Spiked Squelcher
+!autoloot add,War Axe
+!autoloot add,Fire Axe
+!autoloot add,Terra Boots
+!autoloot add,Terra Legs
+!autoloot add,Skull Staff
+!autoloot add,Tower Shield
+!autoloot add,Terra Amulet
+!autoloot add,Magma Coat
+!autoloot add,Magma Amulet
+!autoloot add,Wand of Inferno
+!autoloot add,Fire Sword
+!autoloot add,Hibiscus Dress
+!autoloot add,Composite Hornbow
+!autoloot add,Focus Cape
+!autoloot add,Lightning Pendant
+!autoloot add,Dragonbone Staff
+!autoloot add,Wand of Draconia
+!autoloot add,Wand of Starstorm
+!autoloot add,Shockwave Amulet
+!autoloot add,Titan Axe
+!autoloot add,Warrior Helmet
+!autoloot add,Sapphire Hammer
+!autoloot add,Dragon Lord Trophy
+!autoloot add,Royal Helmet
+!autoloot add,Dragon Slayer
+!autoloot add,Dragon Scale Mail
+!autoloot add,Steel Boots
+!autoloot add,Giant Sword
+!autoloot add,Diamond Sceptre
+!autoloot add,Crown Helmet
+!autoloot add,Death Ring
+!autoloot add,Shadow Sceptre
+---------------------------------------------------------------------------------------
+!autoloot add,Basalt Figurine
+!autoloot add,Mad Froth
+!autoloot add,Bloody Dwarven Beard
+!autoloot add,Iron Ore
+!autoloot add,Red Hair Dye
+!autoloot add,Basalt Fetish
+!autoloot add,Broken Throwing Axe
+!autoloot add,Lost Bracers
+!autoloot add,Lost Basher's Spike
+!autoloot add,Wimp Tooth Chain
+!autoloot add,Bonecarving Knife
+!autoloot add,Bone Fetish
+!autoloot add,Holy Ash
+!autoloot add,Skull Shatterer
+!autoloot add,Wimp Tooth Chain
+!autoloot add,Lost Husher's Staff
+!autoloot add,Lump of Earth
+!autoloot add,Blazing Bone
+!autoloot add,Fiery Heart
+!autoloot add,Wyrm Scale
+!autoloot add,Red Dragon Scale
+!autoloot add,Red Dragon Leather
+!autoloot add,Perfect Behemoth Fang
+!autoloot add,Strange Symbol
+!autoloot add,Behemoth Claw
+!autoloot add,Scythe Leg
+!autoloot add,Essence of a Bad Dream
+---------------------------------------------------------------------------------------
+!autoloot add,Small Topaz
+!autoloot add,Small Diamond
+!autoloot add,Small Amethyst
+!autoloot add,Small Emerald
+!autoloot add,Small Sapphire
+!autoloot add,Blue Crystal Shard
+!autoloot add,Green Crystal Shard
+!autoloot add,Green Crystal Splinter
+!autoloot add,Brown Crystal Splinter
+!autoloot add,Blue Crystal Splinter
+!autoloot add,Red Crystal Fragment
+---------------------------------------------------------------------------------------
+!autoloot add,
+
+
+
+
+
+
+

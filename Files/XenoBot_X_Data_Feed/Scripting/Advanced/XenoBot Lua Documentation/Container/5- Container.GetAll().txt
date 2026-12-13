@@ -1,0 +1,3 @@
+Container.GetAll()
+Returns the open containers in a table.
+returns table

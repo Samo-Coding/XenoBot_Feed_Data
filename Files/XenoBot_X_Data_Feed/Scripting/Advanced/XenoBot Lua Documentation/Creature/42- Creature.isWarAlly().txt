@@ -1,0 +1,3 @@
+Creature:isWarAlly()
+Returns true if the creature object is a war ally.
+returns boolean

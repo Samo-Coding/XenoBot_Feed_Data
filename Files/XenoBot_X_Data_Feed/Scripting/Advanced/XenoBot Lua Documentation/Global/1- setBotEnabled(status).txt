@@ -1,0 +1,4 @@
+setBotEnabled(status)
+Enables or disables walker looter and targeting.
+parameter status True to enable engines, false to disable.
+returns void

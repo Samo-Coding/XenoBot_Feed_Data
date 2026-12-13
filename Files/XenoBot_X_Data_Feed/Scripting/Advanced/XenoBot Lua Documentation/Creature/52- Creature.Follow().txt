@@ -1,0 +1,3 @@
+Creature:Follow()
+Sets the creature to be followed.
+returns boolean

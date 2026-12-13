@@ -1,0 +1,3 @@
+Cavebot.Stop()
+Stops the walker, looter and targeting engines.
+returns void

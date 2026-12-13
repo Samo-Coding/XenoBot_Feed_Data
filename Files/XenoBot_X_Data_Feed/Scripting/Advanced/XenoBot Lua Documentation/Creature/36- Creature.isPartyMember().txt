@@ -1,0 +1,3 @@
+Creature:isPartyMember()
+Returns true if the creature object is a party member.
+returns boolean

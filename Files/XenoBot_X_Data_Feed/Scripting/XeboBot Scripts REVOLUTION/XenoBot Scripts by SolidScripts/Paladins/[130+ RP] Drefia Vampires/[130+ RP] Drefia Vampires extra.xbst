@@ -1,0 +1,27 @@
+<panel name="Targeting">
+	<control name="TargetingList">
+		<item type="Ghoul" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Ghost" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Necromancer" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Priestess" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Scorpion" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Skeleton" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Stalker" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Tarnished Spirit" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Demon Skeleton" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Skeleton Warrior" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Pirate Skeleton" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Snake" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Blood Hand" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Blood Priest" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Shadow Pupil" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Zombie" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Gravedigger" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Sandcrawler" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Hyaena" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Slime" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Vampire" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Mummy" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Cobra" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+	</control>
+</panel>

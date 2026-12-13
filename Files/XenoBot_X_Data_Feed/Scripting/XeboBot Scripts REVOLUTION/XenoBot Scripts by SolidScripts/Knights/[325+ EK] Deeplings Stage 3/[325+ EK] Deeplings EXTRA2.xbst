@@ -1,0 +1,22 @@
+<panel name="Targeting">
+	<control name="TargetingList">
+		<item type="Deepling Guard" chs="0" max="100" min="0" prio="4" prox="1" count="1"/>
+		<item type="Deepling Warrior" chs="0" max="100" min="0" prio="4" prox="1" count="1"/>
+		<item type="Deepling Spellsinger" chs="0" max="100" min="0" prio="4" prox="1" count="1"/>
+		<item type="Deepling Tyrant" chs="0" max="100" min="0" prio="4" prox="1" count="1"/>
+		<item type="Deepling Elite" chs="0" max="100" min="0" prio="4" prox="1" count="1"/>
+		<item type="Deepling Master Librarian" chs="0" max="100" min="0" prio="4" prox="1" count="1"/>
+		<item type="Fish" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Deepling Guard" chs="0" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Deepling Warrior" chs="0" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Deepling Spellsinger" chs="0" max="100" min="0" prio="3" prox="7" count="1"/>
+		<item type="Deepling Tyrant" chs="0" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Deepling Elite" chs="0" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Deepling Master Librarian" chs="0" max="100" min="0" prio="3" prox="7" count="1"/>
+		<item type="Deepling Scout" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Deepling Worker" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Deepling Brawler" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Jellyfish" chs="0" max="100" min="0" prio="0" prox="7" count="1"/>
+		<item type="Shark" chs="0" max="100" min="0" prio="1" prox="7" count="1"/>
+	</control>
+</panel>

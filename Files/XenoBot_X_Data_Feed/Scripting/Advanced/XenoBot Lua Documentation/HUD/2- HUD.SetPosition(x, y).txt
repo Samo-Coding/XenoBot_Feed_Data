@@ -1,0 +1,7 @@
+HUD:SetPosition(x, y)
+Adjust an existing display's coordinates.
+parameter x Coordinate of the game window on the x-axis.
+
+parameter y Coordinate of the game window on the y-axis.
+
+returns boolean

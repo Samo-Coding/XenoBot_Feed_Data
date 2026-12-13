@@ -1,0 +1,9 @@
+LootMessageProxy.New(key)
+Registers the loot message proxy callback.
+parameter key The speech type key.
+
+returns Loot Message Object {proxy object, text}
+
+Alternate Invocation:
+
+LootSpeechProxy(key)

@@ -1,0 +1,524 @@
+<panel name="Walker">
+	<control name="WaypointList">
+		<item text="Temple:" tag="255"/>
+		<item text="Stand (33216, 32451, 1)" tag="1"/>
+		<item text="Stand (33212, 32452, 2)" tag="1"/>
+		<item text="Stand (33215, 32453, 3)" tag="1"/>
+		<item text="Stand (33212, 32453, 4)" tag="1"/>
+		<item text="Stand (33215, 32453, 5)" tag="1"/>
+		<item text="Stand (33212, 32453, 6)" tag="1"/>
+		<item text="Stand (33214, 32453, 7)" tag="1"/>
+		<item text="CH Stamina:" tag="255"/>
+		<item text="Training Pally:" tag="255"/>
+		<item text="Pathfinder F:" tag="255"/>
+		<item text="Node (33214, 32450, 7)" tag="0"/>
+		<item text="Node (33218, 32444, 7)" tag="0"/>
+		<item text="Node (33225, 32430, 7)" tag="0"/>
+		<item text="Node (33228, 32425, 7)" tag="0"/>
+		<item text="Node (33231, 32414, 7)" tag="0"/>
+		<item text="Stand (33231, 32413, 7)" tag="1"/>
+		<item text="Door 1:" tag="255"/>
+		<item text="Node (33231, 32409, 7)" tag="0"/>
+		<item text="Stand (33231, 32407, 7)" tag="1"/>
+		<item text="Door 2:" tag="255"/>
+		<item text="Node (33234, 32403, 7)" tag="0"/>
+		<item text="Stand (33235, 32398, 7)" tag="1"/>
+		<item text="Door 3:" tag="255"/>
+		<item text="Stand (33239, 32398, 7)" tag="1"/>
+		<item text="Door 4:" tag="255"/>
+		<item text="Node (33239, 32402, 7)" tag="0"/>
+		<item text="Node (33239, 32406, 7)" tag="0"/>
+		<item text="Node (33241, 32410, 7)" tag="0"/>
+		<item text="Stand (33241, 32410, 7)" tag="1"/>
+		<item text="Use Lever(33241, 32411, 7)" tag="244"/>
+		<item text="Depot:" tag="255"/>
+		<item text="Pathfinder F:" tag="255"/>
+		<item text="Stand (33214, 32455, 7)" tag="1"/>
+		<item text="Node (33218, 32460, 8)" tag="0"/>
+		<item text="Stand (33218, 32460, 8)" tag="1"/>
+		<item text="Reach Depot" tag="253"/>
+		<item text="Reach_Depot:" tag="255"/>
+		<item text="Set_Backpacks:" tag="255"/>
+		<item text="Deposit_Items:" tag="255"/>
+		<item text="Deposit Items" tag="252"/>
+		<item text="Node (33214, 32458, 8)" tag="0"/>
+		<item text="Stand (33214, 32455, 8)" tag="1"/>
+		<item text="Stand (33214, 32453, 7)" tag="1"/>
+		<item text="Stand (33214, 32453, 7)" tag="1"/>
+		<item text="CH Supplies:" tag="255"/>
+		<item text="Way to NPC_P:" tag="255"/>
+		<item text="Node (33214, 32451, 7)" tag="0"/>
+		<item text="Node (33218, 32440, 7)" tag="0"/>
+		<item text="Node (33226, 32430, 7)" tag="0"/>
+		<item text="Node (33232, 32418, 7)" tag="0"/>
+		<item text="Stand (33231, 32413, 7)" tag="1"/>
+		<item text="Door 1:" tag="255"/>
+		<item text="Node (33231, 32409, 7)" tag="0"/>
+		<item text="Stand (33231, 32407, 7)" tag="1"/>
+		<item text="Door 2:" tag="255"/>
+		<item text="Node (33227, 32401, 7)" tag="0"/>
+		<item text="Stand (33225, 32398, 7)" tag="1"/>
+		<item text="Door 5:" tag="255"/>
+		<item text="Node (33221, 32398, 7)" tag="0"/>
+		<item text="Stand (33221, 32399, 7)" tag="1"/>
+		<item text="Door 6:" tag="255"/>
+		<item text="Stand (33222, 32403, 7)" tag="1"/>
+		<item text="NPC_Potions:" tag="255"/>
+		<item text="Stand (33221, 32401, 7)" tag="1"/>
+		<item text="Door 6:" tag="255"/>
+		<item text="Stand (33223, 32398, 7)" tag="1"/>
+		<item text="Door 5:" tag="255"/>
+		<item text="Node (33229, 32404, 7)" tag="0"/>
+		<item text="Stand (33231, 32405, 7)" tag="1"/>
+		<item text="Door 2:" tag="255"/>
+		<item text="Node (33231, 32409, 7)" tag="0"/>
+		<item text="Stand (33231, 32411, 7)" tag="1"/>
+		<item text="Door 1:" tag="255"/>
+		<item text="Node (33228, 32420, 7)" tag="0"/>
+		<item text="Node (33221, 32430, 7)" tag="0"/>
+		<item text="Node (33218, 32439, 7)" tag="0"/>
+		<item text="Node (33217, 32446, 7)" tag="0"/>
+		<item text="Stand (33214, 32453, 7)" tag="1"/>
+		<item text="CH Supplies_2:" tag="255"/>
+		<item text="Way to NPC_R:" tag="255"/>
+		<item text="Node (33214, 32451, 7)" tag="0"/>
+		<item text="Node (33218, 32440, 7)" tag="0"/>
+		<item text="Node (33226, 32430, 7)" tag="0"/>
+		<item text="Node (33232, 32418, 7)" tag="0"/>
+		<item text="Stand (33231, 32413, 7)" tag="1"/>
+		<item text="Door 1:" tag="255"/>
+		<item text="Node (33231, 32409, 7)" tag="0"/>
+		<item text="Stand (33231, 32407, 7)" tag="1"/>
+		<item text="Door 2:" tag="255"/>
+		<item text="Node (33227, 32401, 7)" tag="0"/>
+		<item text="Stand (33225, 32398, 7)" tag="1"/>
+		<item text="Door 5:" tag="255"/>
+		<item text="Node (33221, 32398, 7)" tag="0"/>
+		<item text="Stand (33221, 32399, 7)" tag="1"/>
+		<item text="Door 6:" tag="255"/>
+		<item text="Stand (33222, 32403, 7)" tag="1"/>
+		<item text="NPC_Runes:" tag="255"/>
+		<item text="Supplies C_2:" tag="255"/>
+		<item text="Stand (33221, 32401, 7)" tag="1"/>
+		<item text="Door 6:" tag="255"/>
+		<item text="Stand (33223, 32398, 7)" tag="1"/>
+		<item text="Door 5:" tag="255"/>
+		<item text="Node (33229, 32404, 7)" tag="0"/>
+		<item text="Stand (33231, 32405, 7)" tag="1"/>
+		<item text="Door 2:" tag="255"/>
+		<item text="Node (33231, 32409, 7)" tag="0"/>
+		<item text="Stand (33231, 32411, 7)" tag="1"/>
+		<item text="Door 1:" tag="255"/>
+		<item text="Node (33228, 32420, 7)" tag="0"/>
+		<item text="Node (33221, 32430, 7)" tag="0"/>
+		<item text="Node (33218, 32439, 7)" tag="0"/>
+		<item text="Node (33217, 32446, 7)" tag="0"/>
+		<item text="Stand (33214, 32453, 7)" tag="1"/>
+		<item text="CH Supplies_2:" tag="255"/>
+		<item text="Way to NPC_A:" tag="255"/>
+		<item text="Node (33215, 32448, 7)" tag="0"/>
+		<item text="Node (33219, 32442, 7)" tag="0"/>
+		<item text="Node (33225, 32431, 7)" tag="0"/>
+		<item text="Stand (33230, 32430, 7)" tag="1"/>
+		<item text="NPC_Ammunition:" tag="255"/>
+		<item text="Supplies C_3:" tag="255"/>
+		<item text="Node (33227, 32430, 7)" tag="0"/>
+		<item text="Node (33220, 32435, 7)" tag="0"/>
+		<item text="Node (33217, 32447, 7)" tag="0"/>
+		<item text="Node (33214, 32453, 7)" tag="0"/>
+		<item text="Stand (33214, 32453, 7)" tag="1"/>
+		<item text="CH Supplies_2:" tag="255"/>
+		<item text="Way to Hunt:" tag="255"/>
+		<item text="Pathfinder M:" tag="255"/>
+		<item text="Node (33215, 32447, 7)" tag="0"/>
+		<item text="Node (33219, 32443, 7)" tag="0"/>
+		<item text="Node (33223, 32438, 7)" tag="0"/>
+		<item text="Node (33233, 32438, 7)" tag="0"/>
+		<item text="Node (33240, 32438, 7)" tag="0"/>
+		<item text="Node (33248, 32438, 7)" tag="0"/>
+		<item text="Node (33258, 32438, 7)" tag="0"/>
+		<item text="Node (33264, 32441, 7)" tag="0"/>
+		<item text="Stand (33265, 32441, 7)" tag="1"/>
+		<item text="Stand (33270, 32440, 6)" tag="1"/>
+		<item text="Travel to F:" tag="255"/>
+		<item text="CH Travel to F:" tag="255"/>
+		<item text="Node (32985, 31539, 1)" tag="0"/>
+		<item text="Node (32990, 31542, 1)" tag="0"/>
+		<item text="Stand (32991, 31543, 1)" tag="1"/>
+		<item text="Node (32995, 31544, 2)" tag="0"/>
+		<item text="Stand (32999, 31544, 2)" tag="1"/>
+		<item text="Node (33005, 31544, 1)" tag="0"/>
+		<item text="Stand (33005, 31543, 1)" tag="1"/>
+		<item text="Stand (33005, 31541, 0)" tag="1"/>
+		<item text="Enter Teleport(North)" tag="246"/>
+		<item text="wait (1000)" tag="254"/>
+		<item text="Stand (33198, 31346, 6)" tag="1"/>
+		<item text="Enter Teleport(North)" tag="246"/>
+		<item text="wait (1000)" tag="254"/>
+		<item text="Stand (33145, 31249, 6)" tag="1"/>
+		<item text="Node (33149, 31253, 7)" tag="0"/>
+		<item text="Node (33160, 31253, 7)" tag="0"/>
+		<item text="Node (33173, 31252, 7)" tag="0"/>
+		<item text="Node (33176, 31244, 7)" tag="0"/>
+		<item text="Node (33176, 31236, 7)" tag="0"/>
+		<item text="Node (33176, 31229, 7)" tag="0"/>
+		<item text="Node (33177, 31222, 7)" tag="0"/>
+		<item text="Node (33178, 31214, 7)" tag="0"/>
+		<item text="Node (33178, 31210, 7)" tag="0"/>
+		<item text="Pathfinder F:" tag="255"/>
+		<item text="Entering Spawn:" tag="255"/>
+		<item text="Stand (33178, 31209, 7)" tag="1"/>
+		<item text="Start_Reverse:" tag="255"/>
+		<item text="Node (33178, 31202, 6)" tag="0"/>
+		<item text="Node (33176, 31198, 6)" tag="0"/>
+		<item text="Stand (33172, 31202, 6)" tag="1"/>
+		<item text="Node (33174, 31197, 5)" tag="0"/>
+		<item text="Node (33175, 31195, 5)" tag="0"/>
+		<item text="Stand (33175, 31195, 5)" tag="1"/>
+		<item text="Levitate Down(East)" tag="248"/>
+		<item text="Node (33179, 31194, 6)" tag="0"/>
+		<item text="Node (33177, 31191, 6)" tag="0"/>
+		<item text="Stand (33177, 31192, 6)" tag="1"/>
+		<item text="Looter.Start()" tag="254"/>
+		<item text="Node (33178, 31199, 7)" tag="0"/>
+		<item text="Stand (33183, 31202, 7)" tag="1"/>
+		<item text="Stand (33181, 31202, 8)" tag="1"/>
+		<item text="Pathfinder M:" tag="255"/>
+		<item text="Start_Hunt:" tag="255"/>
+		<item text="Checker_1:" tag="255"/>
+		<item text="Node (33182, 31206, 9)" tag="0"/>
+		<item text="Node (33176, 31214, 9)" tag="0"/>
+		<item text="Node (33193, 31219, 9)" tag="0"/>
+		<item text="Node (33195, 31213, 9)" tag="0"/>
+		<item text="Stand (33192, 31215, 9)" tag="1"/>
+		<item text="Node (33197, 31209, 10)" tag="0"/>
+		<item text="Stand (33201, 31206, 10)" tag="1"/>
+		<item text="Node (33202, 31202, 9)" tag="0"/>
+		<item text="Checker_2:" tag="255"/>
+		<item text="Node (33201, 31197, 9)" tag="0"/>
+		<item text="Stand (33198, 31195, 9)" tag="1"/>
+		<item text="Node (33193, 31191, 10)" tag="0"/>
+		<item text="Stand (33184, 31186, 10)" tag="1"/>
+		<item text="Node (33175, 31191, 9)" tag="0"/>
+		<item text="Checker_3:" tag="255"/>
+		<item text="Node (33164, 31191, 9)" tag="0"/>
+		<item text="Node (33160, 31190, 9)" tag="0"/>
+		<item text="Stand (33158, 31186, 9)" tag="1"/>
+		<item text="Node (33162, 31179, 10)" tag="0"/>
+		<item text="Stand (33164, 31173, 10)" tag="1"/>
+		<item text="Node (33161, 31177, 9)" tag="0"/>
+		<item text="Node (33171, 31179, 9)" tag="0"/>
+		<item text="Node (33181, 31173, 9)" tag="0"/>
+		<item text="Checker_4:" tag="255"/>
+		<item text="Node (33190, 31170, 9)" tag="0"/>
+		<item text="Node (33197, 31162, 9)" tag="0"/>
+		<item text="Node (33193, 31156, 9)" tag="0"/>
+		<item text="Node (33193, 31149, 9)" tag="0"/>
+		<item text="Node (33187, 31158, 9)" tag="0"/>
+		<item text="Node (33177, 31162, 9)" tag="0"/>
+		<item text="Node (33167, 31162, 9)" tag="0"/>
+		<item text="Checker_4:" tag="255"/>
+		<item text="Stand (33165, 31158, 9)" tag="1"/>
+		<item text="Node (33166, 31153, 10)" tag="0"/>
+		<item text="Stand (33167, 31149, 10)" tag="1"/>
+		<item text="Node (33167, 31141, 9)" tag="0"/>
+		<item text="Checker_5:" tag="255"/>
+		<item text="Node (33173, 31134, 9)" tag="0"/>
+		<item text="Node (33181, 31125, 9)" tag="0"/>
+		<item text="Node (33184, 31134, 9)" tag="0"/>
+		<item text="Node (33189, 31140, 9)" tag="0"/>
+		<item text="Node (33180, 31148, 9)" tag="0"/>
+		<item text="Node (33174, 31151, 9)" tag="0"/>
+		<item text="Node (33167, 31147, 9)" tag="0"/>
+		<item text="Stand (33167, 31149, 9)" tag="1"/>
+		<item text="Node (33166, 31154, 10)" tag="0"/>
+		<item text="Stand (33165, 31158, 10)" tag="1"/>
+		<item text="Checker_4:" tag="255"/>
+		<item text="Node (33166, 31160, 9)" tag="0"/>
+		<item text="Node (33181, 31159, 9)" tag="0"/>
+		<item text="Node (33194, 31149, 9)" tag="0"/>
+		<item text="Node (33196, 31163, 9)" tag="0"/>
+		<item text="Node (33191, 31169, 9)" tag="0"/>
+		<item text="Node (33183, 31177, 9)" tag="0"/>
+		<item text="Node (33171, 31178, 9)" tag="0"/>
+		<item text="Node (33159, 31174, 9)" tag="0"/>
+		<item text="Checker_4:" tag="255"/>
+		<item text="Stand (33164, 31173, 9)" tag="1"/>
+		<item text="Node (33162, 31180, 10)" tag="0"/>
+		<item text="Stand (33158, 31186, 10)" tag="1"/>
+		<item text="Checker_3:" tag="255"/>
+		<item text="Node (33164, 31190, 9)" tag="0"/>
+		<item text="Node (33177, 31193, 9)" tag="0"/>
+		<item text="Node (33188, 31191, 9)" tag="0"/>
+		<item text="Stand (33184, 31186, 9)" tag="1"/>
+		<item text="Node (33190, 31188, 10)" tag="0"/>
+		<item text="Node (33195, 31191, 10)" tag="0"/>
+		<item text="Stand (33198, 31195, 10)" tag="1"/>
+		<item text="Checker_2:" tag="255"/>
+		<item text="Node (33202, 31201, 9)" tag="0"/>
+		<item text="Node (33207, 31209, 9)" tag="0"/>
+		<item text="Stand (33201, 31206, 9)" tag="1"/>
+		<item text="Node (33196, 31210, 10)" tag="0"/>
+		<item text="Stand (33192, 31215, 10)" tag="1"/>
+		<item text="Checker_1:" tag="255"/>
+		<item text="Node (33199, 31212, 9)" tag="0"/>
+		<item text="Node (33201, 31217, 9)" tag="0"/>
+		<item text="Node (33191, 31219, 9)" tag="0"/>
+		<item text="Node (33181, 31213, 9)" tag="0"/>
+		<item text="Node (33176, 31207, 9)" tag="0"/>
+		<item text="Node (33181, 31204, 9)" tag="0"/>
+		<item text="End_Hunt:" tag="255"/>
+		<item text="Leaving_1:" tag="255"/>
+		<item text="Node (33182, 31205, 9)" tag="0"/>
+		<item text="Leaving_1_Func:" tag="255"/>
+		<item text="Leaving_2:" tag="255"/>
+		<item text="Node (33201, 31207, 9)" tag="0"/>
+		<item text="Stand (33201, 31206, 9)" tag="1"/>
+		<item text="Node (33196, 31210, 10)" tag="0"/>
+		<item text="Stand (33192, 31215, 10)" tag="1"/>
+		<item text="Node (33182, 31205, 9)" tag="0"/>
+		<item text="Leaving_2_Func:" tag="255"/>
+		<item text="Leaving_3:" tag="255"/>
+		<item text="Node (33183, 31186, 9)" tag="0"/>
+		<item text="Stand (33184, 31186, 9)" tag="1"/>
+		<item text="Node (33192, 31191, 10)" tag="0"/>
+		<item text="Stand (33198, 31195, 10)" tag="1"/>
+		<item text="Node (33201, 31200, 9)" tag="0"/>
+		<item text="Stand (33201, 31206, 9)" tag="1"/>
+		<item text="Node (33196, 31210, 10)" tag="0"/>
+		<item text="Stand (33192, 31215, 10)" tag="1"/>
+		<item text="Node (33187, 31214, 9)" tag="0"/>
+		<item text="Node (33183, 31210, 9)" tag="0"/>
+		<item text="Node (33182, 31205, 9)" tag="0"/>
+		<item text="Leaving_3_Func:" tag="255"/>
+		<item text="Leaving_4:" tag="255"/>
+		<item text="Stand (33164, 31173, 9)" tag="1"/>
+		<item text="Node (33161, 31180, 10)" tag="0"/>
+		<item text="Node (33160, 31185, 10)" tag="0"/>
+		<item text="Stand (33158, 31186, 10)" tag="1"/>
+		<item text="Node (33165, 31192, 9)" tag="0"/>
+		<item text="Node (33179, 31189, 9)" tag="0"/>
+		<item text="Stand (33184, 31186, 9)" tag="1"/>
+		<item text="Node (33191, 31190, 10)" tag="0"/>
+		<item text="Stand (33198, 31195, 10)" tag="1"/>
+		<item text="Node (33201, 31201, 9)" tag="0"/>
+		<item text="Stand (33201, 31206, 9)" tag="1"/>
+		<item text="Node (33196, 31210, 10)" tag="0"/>
+		<item text="Stand (33192, 31215, 10)" tag="1"/>
+		<item text="Node (33184, 31212, 9)" tag="0"/>
+		<item text="Node (33182, 31205, 9)" tag="0"/>
+		<item text="Leaving_4_Func:" tag="255"/>
+		<item text="Leaving_5:" tag="255"/>
+		<item text="Node (33167, 31148, 9)" tag="0"/>
+		<item text="Stand (33167, 31149, 9)" tag="1"/>
+		<item text="Node (33166, 31153, 10)" tag="0"/>
+		<item text="Stand (33165, 31158, 10)" tag="1"/>
+		<item text="Node (33164, 31168, 9)" tag="0"/>
+		<item text="Stand (33164, 31173, 9)" tag="1"/>
+		<item text="Node (33162, 31180, 10)" tag="0"/>
+		<item text="Stand (33158, 31186, 10)" tag="1"/>
+		<item text="Node (33165, 31190, 9)" tag="0"/>
+		<item text="Node (33176, 31190, 9)" tag="0"/>
+		<item text="Stand (33184, 31186, 9)" tag="1"/>
+		<item text="Node (33191, 31190, 10)" tag="0"/>
+		<item text="Stand (33198, 31195, 10)" tag="1"/>
+		<item text="Node (33201, 31201, 9)" tag="0"/>
+		<item text="Stand (33201, 31206, 9)" tag="1"/>
+		<item text="Node (33196, 31210, 10)" tag="0"/>
+		<item text="Stand (33192, 31215, 10)" tag="1"/>
+		<item text="Node (33189, 31214, 9)" tag="0"/>
+		<item text="Node (33182, 31205, 9)" tag="0"/>
+		<item text="Leaving_5_Func:" tag="255"/>
+		<item text="Leave_Hunt:" tag="255"/>
+		<item text="Node (33182, 31205, 9)" tag="0"/>
+		<item text="Stand (33181, 31202, 9)" tag="1"/>
+		<item text="Ladder (33181, 31202, 9)" tag="2"/>
+		<item text="Stand (33183, 31202, 8)" tag="1"/>
+		<item text="Node (33178, 31195, 7)" tag="0"/>
+		<item text="Stand (33177, 31192, 7)" tag="1"/>
+		<item text="Node (33180, 31193, 6)" tag="0"/>
+		<item text="Node (33176, 31195, 6)" tag="0"/>
+		<item text="Stand (33176, 31195, 6)" tag="1"/>
+		<item text="Levitate Up(West)" tag="248"/>
+		<item text="Node (33172, 31198, 5)" tag="0"/>
+		<item text="Stand (33172, 31202, 5)" tag="1"/>
+		<item text="Node (33175, 31198, 6)" tag="0"/>
+		<item text="Node (33178, 31201, 6)" tag="0"/>
+		<item text="Stand (33178, 31209, 6)" tag="1"/>
+		<item text="Exiting_Spawn:" tag="255"/>
+		<item text="Node (33184, 31215, 7)" tag="0"/>
+		<item text="Node (33192, 31214, 7)" tag="0"/>
+		<item text="Node (33199, 31214, 7)" tag="0"/>
+		<item text="Node (33206, 31213, 7)" tag="0"/>
+		<item text="Node (33211, 31210, 7)" tag="0"/>
+		<item text="Node (33219, 31209, 7)" tag="0"/>
+		<item text="Node (33227, 31207, 7)" tag="0"/>
+		<item text="Node (33231, 31205, 7)" tag="0"/>
+		<item text="Node (33238, 31203, 7)" tag="0"/>
+		<item text="Node (33244, 31202, 7)" tag="0"/>
+		<item text="Node (33252, 31202, 7)" tag="0"/>
+		<item text="Node (33256, 31200, 7)" tag="0"/>
+		<item text="Node (33261, 31197, 7)" tag="0"/>
+		<item text="Node (33268, 31196, 7)" tag="0"/>
+		<item text="Node (33275, 31193, 7)" tag="0"/>
+		<item text="Node (33279, 31188, 7)" tag="0"/>
+		<item text="Node (33285, 31184, 7)" tag="0"/>
+		<item text="Node (33291, 31182, 7)" tag="0"/>
+		<item text="Node (33298, 31180, 7)" tag="0"/>
+		<item text="Node (33305, 31180, 7)" tag="0"/>
+		<item text="Node (33312, 31176, 7)" tag="0"/>
+		<item text="Node (33317, 31175, 7)" tag="0"/>
+		<item text="Node (33327, 31174, 7)" tag="0"/>
+		<item text="Node (33338, 31177, 7)" tag="0"/>
+		<item text="Node (33348, 31174, 7)" tag="0"/>
+		<item text="Node (33346, 31167, 7)" tag="0"/>
+		<item text="Ladder (33344, 31167, 7)" tag="2"/>
+		<item text="Node (33338, 31169, 6)" tag="0"/>
+		<item text="Stand (33336, 31164, 6)" tag="1"/>
+		<item text="Node (33336, 31161, 5)" tag="0"/>
+		<item text="Stand (33338, 31160, 5)" tag="1"/>
+		<item text="Lose PZ:" tag="255"/>
+		<item text="Lose PZ_2:" tag="255"/>
+		<item text="Lost:" tag="255"/>
+		<item text="Node (33336, 31162, 5)" tag="0"/>
+		<item text="Stand (33336, 31164, 5)" tag="1"/>
+		<item text="Node (33338, 31169, 6)" tag="0"/>
+		<item text="Stand (33344, 31167, 6)" tag="1"/>
+		<item text="Node (33348, 31172, 7)" tag="0"/>
+		<item text="Node (33339, 31173, 7)" tag="0"/>
+		<item text="Node (33341, 31168, 7)" tag="0"/>
+		<item text="Stand (33341, 31168, 7)" tag="1"/>
+		<item text="Enter Teleport(North)" tag="246"/>
+		<item text="wait (1000)" tag="254"/>
+		<item text="Node (32338, 32090, 7)" tag="0"/>
+		<item text="Node (32341, 32093, 7)" tag="0"/>
+		<item text="Node (32345, 32097, 7)" tag="0"/>
+		<item text="Node (32349, 32102, 7)" tag="0"/>
+		<item text="Node (32351, 32107, 7)" tag="0"/>
+		<item text="Node (32351, 32114, 7)" tag="0"/>
+		<item text="Node (32351, 32120, 7)" tag="0"/>
+		<item text="Node (32354, 32127, 7)" tag="0"/>
+		<item text="Node (32355, 32133, 7)" tag="0"/>
+		<item text="Node (32355, 32141, 7)" tag="0"/>
+		<item text="Node (32356, 32150, 7)" tag="0"/>
+		<item text="Node (32361, 32155, 7)" tag="0"/>
+		<item text="Node (32367, 32162, 7)" tag="0"/>
+		<item text="Node (32369, 32170, 7)" tag="0"/>
+		<item text="Node (32368, 32180, 7)" tag="0"/>
+		<item text="Pathfinder F:" tag="255"/>
+		<item text="Node (32368, 32191, 7)" tag="0"/>
+		<item text="Node (32368, 32205, 7)" tag="0"/>
+		<item text="Node (32364, 32215, 7)" tag="0"/>
+		<item text="Stand (32360, 32217, 7)" tag="1"/>
+		<item text="Door 7:" tag="255"/>
+		<item text="Stand (32359, 32220, 7)" tag="1"/>
+		<item text="Rashid:" tag="255"/>
+		<item text="Stand (32357, 32222, 7)" tag="1"/>
+		<item text="Stand (32359, 32228, 6)" tag="1"/>
+		<item text="Door 8:" tag="255"/>
+		<item text="Stand (32359, 32231, 6)" tag="1"/>
+		<item text="Alesar:" tag="255"/>
+		<item text="Stand (32359, 32230, 6)" tag="1"/>
+		<item text="Door 8:" tag="255"/>
+		<item text="Node (32359, 32227, 6)" tag="0"/>
+		<item text="Stand (32357, 32222, 6)" tag="1"/>
+		<item text="Stand (32360, 32219, 7)" tag="1"/>
+		<item text="Door 7:" tag="255"/>
+		<item text="Node (32358, 32215, 7)" tag="0"/>
+		<item text="Node (32351, 32215, 7)" tag="0"/>
+		<item text="Node (32339, 32215, 7)" tag="0"/>
+		<item text="Node (32327, 32215, 7)" tag="0"/>
+		<item text="Node (32322, 32213, 7)" tag="0"/>
+		<item text="Node (32321, 32211, 7)" tag="0"/>
+		<item text="Ladder (32321, 32211, 7)" tag="2"/>
+		<item text="Node (32320, 32212, 6)" tag="0"/>
+		<item text="Node (32317, 32212, 6)" tag="0"/>
+		<item text="Node (32312, 32211, 6)" tag="0"/>
+		<item text="Pathfinder M:" tag="255"/>
+		<item text="Stand (32310, 32209, 6)" tag="1"/>
+		<item text="Travel to A:" tag="255"/>
+		<item text="CH Travel to A:" tag="255"/>
+		<item text="Node (31354, 32599, 6)" tag="0"/>
+		<item text="Stand (31354, 32593, 6)" tag="1"/>
+		<item text="Stand (31354, 32596, 7)" tag="1"/>
+		<item text="Node (31355, 32595, 7)" tag="0"/>
+		<item text="Node (31356, 32593, 7)" tag="0"/>
+		<item text="Node (31356, 32589, 7)" tag="0"/>
+		<item text="Node (31357, 32584, 7)" tag="0"/>
+		<item text="Node (31360, 32577, 7)" tag="0"/>
+		<item text="Node (31369, 32577, 7)" tag="0"/>
+		<item text="Node (31369, 32580, 7)" tag="0"/>
+		<item text="Stand (31370, 32584, 7)" tag="1"/>
+		<item text="Hanna:" tag="255"/>
+		<item text="Node (31369, 32580, 7)" tag="0"/>
+		<item text="Node (31362, 32577, 7)" tag="0"/>
+		<item text="Node (31359, 32570, 7)" tag="0"/>
+		<item text="Node (31355, 32563, 7)" tag="0"/>
+		<item text="Node (31355, 32548, 7)" tag="0"/>
+		<item text="Node (31367, 32545, 7)" tag="0"/>
+		<item text="Node (31377, 32548, 7)" tag="0"/>
+		<item text="Node (31382, 32546, 7)" tag="0"/>
+		<item text="Stand (31382, 32545, 7)" tag="1"/>
+		<item text="Node (31384, 32542, 6)" tag="0"/>
+		<item text="Stand (31386, 32539, 6)" tag="1"/>
+		<item text="Node (31383, 32537, 5)" tag="0"/>
+		<item text="Stand (31383, 32537, 5)" tag="1"/>
+		<item text="Yasir:" tag="255"/>
+		<item text="Node (31386, 32537, 5)" tag="0"/>
+		<item text="Stand (31386, 32539, 5)" tag="1"/>
+		<item text="Node (31384, 32542, 6)" tag="0"/>
+		<item text="Stand (31382, 32545, 6)" tag="1"/>
+		<item text="Node (31376, 32546, 7)" tag="0"/>
+		<item text="Node (31366, 32546, 7)" tag="0"/>
+		<item text="Node (31358, 32547, 7)" tag="0"/>
+		<item text="Node (31354, 32553, 7)" tag="0"/>
+		<item text="Node (31354, 32564, 7)" tag="0"/>
+		<item text="Node (31357, 32571, 7)" tag="0"/>
+		<item text="Node (31359, 32580, 7)" tag="0"/>
+		<item text="Node (31357, 32589, 7)" tag="0"/>
+		<item text="Node (31355, 32593, 7)" tag="0"/>
+		<item text="Stand (31354, 32593, 7)" tag="1"/>
+		<item text="Node (31353, 32597, 6)" tag="0"/>
+		<item text="Node (31353, 32602, 6)" tag="0"/>
+		<item text="Stand (31354, 32602, 6)" tag="1"/>
+		<item text="Travel to V:" tag="255"/>
+		<item text="CH Travel to V:" tag="255"/>
+		<item text="Stand (32955, 32022, 6)" tag="1"/>
+		<item text="Travel to D:" tag="255"/>
+		<item text="CH Travel to D:" tag="255"/>
+		<item text="Ghost Checker:" tag="255"/>
+		<item text="Ghost Ship:" tag="255"/>
+		<item text="Node (33324, 32173, 6)" tag="0"/>
+		<item text="Node (33324, 32178, 6)" tag="0"/>
+		<item text="Ladder (33328, 32181, 6)" tag="2"/>
+		<item text="Stand (33328, 32183, 5)" tag="1"/>
+		<item text="Enter Teleport(South)" tag="246"/>
+		<item text="wait (1000)" tag="254"/>
+		<item text="Skipped Ghost:" tag="255"/>
+		<item text="Node (33290, 32477, 6)" tag="0"/>
+		<item text="Stand (33293, 32473, 6)" tag="1"/>
+		<item text="Way to Bank:" tag="255"/>
+		<item text="Node (33288, 32470, 7)" tag="0"/>
+		<item text="Node (33278, 32469, 7)" tag="0"/>
+		<item text="Node (33270, 32467, 7)" tag="0"/>
+		<item text="Node (33264, 32463, 7)" tag="0"/>
+		<item text="Node (33263, 32452, 7)" tag="0"/>
+		<item text="Node (33262, 32442, 7)" tag="0"/>
+		<item text="Node (33256, 32435, 7)" tag="0"/>
+		<item text="Node (33253, 32423, 7)" tag="0"/>
+		<item text="Node (33252, 32412, 7)" tag="0"/>
+		<item text="Node (33244, 32405, 7)" tag="0"/>
+		<item text="Node (33243, 32392, 7)" tag="0"/>
+		<item text="Node (33235, 32387, 7)" tag="0"/>
+		<item text="Node (33222, 32387, 7)" tag="0"/>
+		<item text="Stand (33221, 32387, 7)" tag="1"/>
+		<item text="NPC_Bank:" tag="255"/>
+		<item text="Node (33216, 32392, 7)" tag="0"/>
+		<item text="Node (33216, 32405, 7)" tag="0"/>
+		<item text="Node (33215, 32420, 7)" tag="0"/>
+		<item text="Node (33221, 32430, 7)" tag="0"/>
+		<item text="Node (33218, 32438, 7)" tag="0"/>
+		<item text="Node (33216, 32448, 7)" tag="0"/>
+		<item text="Node (33214, 32451, 7)" tag="0"/>
+		<item text="Stand (33214, 32453, 7)" tag="1"/>
+		<item text="CH Stamina:" tag="255"/>

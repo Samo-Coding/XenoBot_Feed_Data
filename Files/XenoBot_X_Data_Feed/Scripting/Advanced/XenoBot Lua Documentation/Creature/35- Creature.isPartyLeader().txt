@@ -1,0 +1,3 @@
+Creature:isPartyLeader()
+Returns true if the creature object is the party leader.
+returns boolean

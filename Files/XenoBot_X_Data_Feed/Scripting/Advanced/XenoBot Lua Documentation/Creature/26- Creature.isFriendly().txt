@@ -1,0 +1,3 @@
+Creature:isFriendly()
+Returns true if the creature object is a friendly.
+returns boolean

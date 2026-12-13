@@ -1,0 +1,3 @@
+Self.StopFollow()
+Stops your character from following a creature.
+returns void

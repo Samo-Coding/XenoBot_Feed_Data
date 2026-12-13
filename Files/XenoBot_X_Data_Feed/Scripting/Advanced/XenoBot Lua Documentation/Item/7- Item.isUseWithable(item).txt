@@ -1,0 +1,4 @@
+Item.isUseWithable(item)
+Returns true if the item is able to be used with another object.
+parameter item The item name or ID to check.
+returns boolean

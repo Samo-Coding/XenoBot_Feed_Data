@@ -1,0 +1,406 @@
+<panel name="Walker">
+	<control name="WaypointList">
+		<item text="Start():" tag="255"/>
+		<item text="Node (32262, 31141, 7)" tag="0"/>
+		<item text="Deposit():" tag="255"/>
+		<item text="Node (32274, 31141, 7)" tag="0"/>
+		<item text="Node (32288, 31135, 7)" tag="0"/>
+		<item text="Node (32299, 31130, 7)" tag="0"/>
+		<item text="Stand (32299, 31134, 7)" tag="1"/>
+		<item text="Bank():" tag="255"/>
+		<item text="Stand (32308, 31132, 7)" tag="1"/>
+		<item text="Potions():" tag="255"/>
+		<item text="CheckSofts():" tag="255"/>
+		<item text="NoRefill:" tag="255"/>
+		<item text="Node (32307, 31128, 7)" tag="0"/>
+		<item text="Node (32287, 31127, 7)" tag="0"/>
+		<item text="Node (32251, 31127, 7)" tag="0"/>
+		<item text="Node (32240, 31129, 7)" tag="0"/>
+		<item text="Node (32235, 31112, 7)" tag="0"/>
+		<item text="checkstamina():" tag="255"/>
+		<item text="nostamina:" tag="255"/>
+		<item text="Stand (32235, 31108, 7)" tag="1"/>
+		<item text="Node (32238, 31101, 6)" tag="0"/>
+		<item text="Node (32245, 31081, 6)" tag="0"/>
+		<item text="Node (32246, 31072, 6)" tag="0"/>
+		<item text="Stand (32249, 31066, 6)" tag="1"/>
+		<item text="checkskill():" tag="255"/>
+		<item text="havestamina:" tag="255"/>
+		<item text="GoMines:" tag="255"/>
+		<item text="Stand (32244, 31109, 7)" tag="1"/>
+		<item text="ReopenBps():" tag="255"/>
+		<item text="Stand (32246, 31106, 6)" tag="1"/>
+		<item text="Node (32236, 31100, 5)" tag="0"/>
+		<item text="Node (32236, 31090, 5)" tag="0"/>
+		<item text="Node (32178, 31081, 5)" tag="0"/>
+		<item text="Stand (32146, 31083, 5)" tag="1"/>
+		<item text="LevitateUp:" tag="255"/>
+		<item text="Up():" tag="255"/>
+		<item text="Up():" tag="255"/>
+		<item text="Stand (32144, 31084, 3)" tag="1"/>
+		<item text="CheckStairs1():" tag="255"/>
+		<item text="Stand (32142, 31084, 3)" tag="1"/>
+		<item text="Up():" tag="255"/>
+		<item text="Top:" tag="255"/>
+		<item text="Node (32141, 31102, 2)" tag="0"/>
+		<item text="Node (32165, 31108, 2)" tag="0"/>
+		<item text="Node (32171, 31134, 2)" tag="0"/>
+		<item text="Node (32159, 31152, 2)" tag="0"/>
+		<item text="Node (32151, 31172, 2)" tag="0"/>
+		<item text="Stand (32148, 31180, 2)" tag="1"/>
+		<item text="Node (32153, 31178, 3)" tag="0"/>
+		<item text="Node (32145, 31170, 3)" tag="0"/>
+		<item text="Node (32117, 31164, 3)" tag="0"/>
+		<item text="Stand (32117, 31149, 3)" tag="1"/>
+		<item text="Node (32117, 31160, 4)" tag="0"/>
+		<item text="Node (32104, 31163, 4)" tag="0"/>
+		<item text="Stand (32094, 31157, 4)" tag="1"/>
+		<item text="Node (32097, 31150, 5)" tag="0"/>
+		<item text="Node (32086, 31135, 5)" tag="0"/>
+		<item text="Stand (32087, 31120, 5)" tag="1"/>
+		<item text="Node (32090, 31129, 6)" tag="0"/>
+		<item text="Node (32097, 31145, 6)" tag="0"/>
+		<item text="Node (32100, 31153, 6)" tag="0"/>
+		<item text="Node (32110, 31161, 6)" tag="0"/>
+		<item text="Node (32115, 31179, 6)" tag="0"/>
+		<item text="Node (32126, 31177, 6)" tag="0"/>
+		<item text="Node (32126, 31148, 6)" tag="0"/>
+		<item text="Stand (32124, 31139, 6)" tag="1"/>
+		<item text="Node (32121, 31130, 7)" tag="0"/>
+		<item text="Node (32123, 31095, 7)" tag="0"/>
+		<item text="Stand (32128, 31087, 7)" tag="1"/>
+		<item text="LeverSettings():" tag="255"/>
+		<item text="ThroughDoor1:" tag="255"/>
+		<item text="Node (32129, 31090, 6)" tag="0"/>
+		<item text="Stand (32134, 31094, 6)" tag="1"/>
+		<item text="DoorSouth():" tag="255"/>
+		<item text="Node (32136, 31103, 6)" tag="0"/>
+		<item text="Stand (32146, 31114, 6)" tag="1"/>
+		<item text="Stand (32145, 31119, 7)" tag="1"/>
+		<item text="Stand (32145, 31122, 8)" tag="1"/>
+		<item text="Node (32152, 31125, 9)" tag="0"/>
+		<item text="Stand (32156, 31126, 9)" tag="1"/>
+		<item text="StepEast():" tag="255"/>
+		<item text="Stand (32155, 31125, 10)" tag="1"/>
+		<item text="LeverEast1():" tag="255"/>
+		<item text="Stand (32156, 31126, 10)" tag="1"/>
+		<item text="StepEast():" tag="255"/>
+		<item text="NormalSettings():" tag="255"/>
+		<item text="Hunt:" tag="255"/>
+		<item text="North:" tag="255"/>
+		<item text="Node (32152, 31126, 11)" tag="0"/>
+		<item text="Node (32151, 31098, 11)" tag="0"/>
+		<item text="NorthCheck():" tag="255"/>
+		<item text="Node (32181, 31098, 11)" tag="0"/>
+		<item text="Node (32151, 31098, 11)" tag="0"/>
+		<item text="NorthCheck():" tag="255"/>
+		<item text="Node (32151, 31082, 11)" tag="0"/>
+		<item text="Node (32122, 31083, 11)" tag="0"/>
+		<item text="Node (32122, 31121, 11)" tag="0"/>
+		<item text="Node (32122, 31083, 11)" tag="0"/>
+		<item text="Node (32151, 31082, 11)" tag="0"/>
+		<item text="NorthCheck():" tag="255"/>
+		<item text="Node (32152, 31045, 11)" tag="0"/>
+		<item text="Node (32130, 31045, 11)" tag="0"/>
+		<item text="Node (32152, 31045, 11)" tag="0"/>
+		<item text="Node (32221, 31045, 11)" tag="0"/>
+		<item text="Node (32236, 31045, 11)" tag="0"/>
+		<item text="Node (32221, 31045, 11)" tag="0"/>
+		<item text="Node (32221, 31061, 11)" tag="0"/>
+		<item text="Node (32221, 31045, 11)" tag="0"/>
+		<item text="Node (32152, 31046, 11)" tag="0"/>
+		<item text="Node (32151, 31082, 11)" tag="0"/>
+		<item text="NorthCheck():" tag="255"/>
+		<item text="Node (32151, 31098, 11)" tag="0"/>
+		<item text="Node (32152, 31125, 11)" tag="0"/>
+		<item text="South:" tag="255"/>
+		<item text="Node (32151, 31141, 11)" tag="0"/>
+		<item text="Node (32139, 31134, 11)" tag="0"/>
+		<item text="Node (32152, 31142, 11)" tag="0"/>
+		<item text="SouthCheck1():" tag="255"/>
+		<item text="Node (32155, 31146, 11)" tag="0"/>
+		<item text="Node (32184, 31145, 11)" tag="0"/>
+		<item text="Node (32152, 31146, 11)" tag="0"/>
+		<item text="Node (32152, 31169, 11)" tag="0"/>
+		<item text="SouthCheck1():" tag="255"/>
+		<item text="Node (32152, 31163, 11)" tag="0"/>
+		<item text="Node (32112, 31161, 11)" tag="0"/>
+		<item text="Node (32087, 31161, 11)" tag="0"/>
+		<item text="SouthCheck1():" tag="255"/>
+		<item text="Node (32112, 31161, 11)" tag="0"/>
+		<item text="Node (32112, 31202, 11)" tag="0"/>
+		<item text="ContinuSouth:" tag="255"/>
+		<item text="Node (32151, 31203, 11)" tag="0"/>
+		<item text="Node (32151, 31192, 11)" tag="0"/>
+		<item text="Stand (32106, 31238, 10)" tag="0"/>
+		<item text="Node (32166, 31197, 11)" tag="0"/>
+		<item text="SouthCheck2():" tag="255"/>
+		<item text="Node (32152, 31197, 11)" tag="0"/>
+		<item text="Node (32151, 31245, 11)" tag="0"/>
+		<item text="Stand (32106, 31238, 10)" tag="0"/>
+		<item text="Node (32151, 31236, 11)" tag="0"/>
+		<item text="Node (32126, 31236, 11)" tag="0"/>
+		<item text="SouthCheck2():" tag="255"/>
+		<item text="Node (32127, 31226, 11)" tag="0"/>
+		<item text="Node (32127, 31237, 11)" tag="0"/>
+		<item text="Stand (32106, 31238, 10)" tag="0"/>
+		<item text="Node (32094, 31236, 11)" tag="0"/>
+		<item text="Node (32126, 31237, 11)" tag="0"/>
+		<item text="SouthCheck2():" tag="255"/>
+		<item text="Node (32127, 31276, 11)" tag="0"/>
+		<item text="Node (32127, 31268, 11)" tag="0"/>
+		<item text="Stand (32106, 31238, 10)" tag="0"/>
+		<item text="Node (32140, 31268, 11)" tag="0"/>
+		<item text="Node (32127, 31267, 11)" tag="0"/>
+		<item text="Stand (32106, 31238, 10)" tag="0"/>
+		<item text="Node (32126, 31237, 11)" tag="0"/>
+		<item text="SouthCheck2():" tag="255"/>
+		<item text="Node (32151, 31236, 11)" tag="0"/>
+		<item text="Node (32151, 31203, 11)" tag="0"/>
+		<item text="Stand (32106, 31238, 10)" tag="0"/>
+		<item text="Node (32112, 31202, 11)" tag="0"/>
+		<item text="Node (32112, 31162, 11)" tag="0"/>
+		<item text="SouthCheck2():" tag="255"/>
+		<item text="Node (32152, 31163, 11)" tag="0"/>
+		<item text="Node (32152, 31145, 11)" tag="0"/>
+		<item text="Stand (32106, 31238, 10)" tag="0"/>
+		<item text="Node (32152, 31126, 11)" tag="0"/>
+		<item text="ResetHunt():" tag="255"/>
+		<item text="NorthExit:" tag="255"/>
+		<item text="Node (32151, 31081, 11)" tag="0"/>
+		<item text="Node (32152, 31126, 11)" tag="0"/>
+		<item text="GoLeave():" tag="255"/>
+		<item text="SouthExit1:" tag="255"/>
+		<item text="Node (32152, 31150, 11)" tag="0"/>
+		<item text="Node (32152, 31126, 11)" tag="0"/>
+		<item text="GoLeave():" tag="255"/>
+		<item text="SouthExit2:" tag="255"/>
+		<item text="Node (32151, 31204, 11)" tag="0"/>
+		<item text="Node (32152, 31126, 11)" tag="0"/>
+		<item text="Leave:" tag="255"/>
+		<item text="Stand (32156, 31126, 11)" tag="1"/>
+		<item text="StepEast():" tag="255"/>
+		<item text="Stand (32155, 31125, 10)" tag="1"/>
+		<item text="LeverEast2():" tag="255"/>
+		<item text="Stand (32156, 31126, 10)" tag="1"/>
+		<item text="StepEast():" tag="255"/>
+		<item text="Node (32147, 31119, 9)" tag="0"/>
+		<item text="Stand (32145, 31122, 9)" tag="1"/>
+		<item text="Stand (32145, 31119, 8)" tag="1"/>
+		<item text="Stand (32146, 31114, 7)" tag="1"/>
+		<item text="ThroughDoor2:" tag="255"/>
+		<item text="Node (32135, 31100, 6)" tag="0"/>
+		<item text="Stand (32134, 31096, 6)" tag="1"/>
+		<item text="DoorNorth():" tag="255"/>
+		<item text="Stand (32128, 31087, 6)" tag="1"/>
+		<item text="Node (32123, 31096, 7)" tag="0"/>
+		<item text="Stand (32124, 31139, 7)" tag="1"/>
+		<item text="Node (32126, 31177, 6)" tag="0"/>
+		<item text="Node (32112, 31178, 6)" tag="0"/>
+		<item text="Node (32111, 31164, 6)" tag="0"/>
+		<item text="Node (32097, 31150, 6)" tag="0"/>
+		<item text="Stand (32087, 31120, 6)" tag="1"/>
+		<item text="Node (32087, 31135, 5)" tag="0"/>
+		<item text="Node (32096, 31155, 5)" tag="0"/>
+		<item text="Stand (32094, 31157, 5)" tag="1"/>
+		<item text="Node (32100, 31158, 4)" tag="0"/>
+		<item text="Node (32107, 31165, 4)" tag="0"/>
+		<item text="Node (32118, 31159, 4)" tag="0"/>
+		<item text="Stand (32117, 31149, 4)" tag="1"/>
+		<item text="Node (32117, 31164, 3)" tag="0"/>
+		<item text="Node (32135, 31170, 3)" tag="0"/>
+		<item text="Node (32153, 31179, 3)" tag="0"/>
+		<item text="Stand (32148, 31180, 3)" tag="1"/>
+		<item text="Node (32147, 31174, 2)" tag="0"/>
+		<item text="Node (32159, 31159, 2)" tag="0"/>
+		<item text="Node (32172, 31132, 2)" tag="0"/>
+		<item text="Node (32161, 31104, 2)" tag="0"/>
+		<item text="Node (32140, 31099, 2)" tag="0"/>
+		<item text="Stand (32141, 31085, 2)" tag="1"/>
+		<item text="LevitateDown:" tag="255"/>
+		<item text="Down():" tag="255"/>
+		<item text="Stand (32143, 31083, 3)" tag="1"/>
+		<item text="Stand (32144, 31083, 3)" tag="1"/>
+		<item text="Down():" tag="255"/>
+		<item text="CheckStairs2():" tag="255"/>
+		<item text="Down():" tag="255"/>
+		<item text="Bottom:" tag="255"/>
+		<item text="Node (32180, 31081, 5)" tag="0"/>
+		<item text="Node (32233, 31077, 5)" tag="0"/>
+		<item text="Stand (32247, 31106, 5)" tag="1"/>
+		<item text="Stand (32246, 31112, 6)" tag="1"/>
+		<item text="Node (32241, 31120, 7)" tag="0"/>
+		<item text="Node (32241, 31140, 7)" tag="0"/>
+		<item text="Node (32257, 31141, 7)" tag="0"/>
+		<item text="Restart():" tag="255"/>
+		<item text="RefillSofts:" tag="255"/>
+		<item text="Node (32307, 31128, 7)" tag="0"/>
+		<item text="Node (32325, 31117, 7)" tag="0"/>
+		<item text="Node (32341, 31116, 7)" tag="0"/>
+		<item text="Ladder (32341, 31112, 7)" tag="2"/>
+		<item text="Node (32342, 31108, 6)" tag="0"/>
+		<item text="ToVenore():" tag="255"/>
+		<item text="ToSoftboots:" tag="255"/>
+		<item text="Node (32955, 32032, 6)" tag="0"/>
+		<item text="Node (32955, 32075, 6)" tag="0"/>
+		<item text="Node (32953, 32095, 6)" tag="0"/>
+		<item text="Node (32949, 32106, 6)" tag="0"/>
+		<item text="Stand (32953, 32108, 6)" tag="1"/>
+		<item text="Softboots():" tag="255"/>
+		<item text="Node (32949, 32103, 6)" tag="0"/>
+		<item text="Node (32954, 32095, 6)" tag="0"/>
+		<item text="Node (32955, 32032, 6)" tag="0"/>
+		<item text="Stand (32955, 32022, 6)" tag="1"/>
+		<item text="ToSvargrond():" tag="255"/>
+		<item text="Stand (32341, 31112, 6)" tag="1"/>
+		<item text="Node (32340, 31116, 7)" tag="0"/>
+		<item text="Node (32325, 31117, 7)" tag="0"/>
+		<item text="Node (32314, 31121, 7)" tag="0"/>
+		<item text="SoftsRefilled():" tag="255"/>
+		<item text="UpStairs:" tag="255"/>
+		<item text="Stand (32148, 31086, 5)" tag="1"/>
+		<item text="Stand (32145, 31086, 4)" tag="1"/>
+		<item text="Stand (32142, 31085, 3)" tag="1"/>
+		<item text="Up():" tag="255"/>
+		<item text="AtTop():" tag="255"/>
+		<item text="DownStairs:" tag="255"/>
+		<item text="Stand (32145, 31086, 3)" tag="1"/>
+		<item text="Stand (32148, 31086, 4)" tag="1"/>
+		<item text="AtBottom():" tag="255"/>
+	</control>
+</panel>
+<panel name="Looter">
+	<control name="LootList" first="0" unlisted="0">
+		<item ID="3366" action="3"/>
+		<item ID="3414" action="3"/>
+		<item ID="3057" action="3"/>
+		<item ID="5741" action="3"/>
+		<item ID="7393" action="3"/>
+		<item ID="7382" action="3"/>
+		<item ID="3554" action="3"/>
+		<item ID="3364" action="3"/>
+		<item ID="3420" action="3"/>
+		<item ID="3079" action="3"/>
+		<item ID="3332" action="3"/>
+		<item ID="3281" action="3"/>
+		<item ID="7419" action="3"/>
+		<item ID="7451" action="3"/>
+		<item ID="3567" action="3"/>
+		<item ID="7396" action="3"/>
+		<item ID="5887" action="2"/>
+		<item ID="3342" action="3"/>
+		<item ID="7427" action="3"/>
+		<item ID="7407" action="3"/>
+		<item ID="7426" action="3"/>
+		<item ID="3320" action="3"/>
+		<item ID="2958" action="3"/>
+		<item ID="3428" action="3"/>
+		<item ID="3063" action="3"/>
+		<item ID="11652" action="2"/>
+		<item ID="3324" action="3"/>
+		<item ID="8043" action="3"/>
+		<item ID="3371" action="3"/>
+		<item ID="5801" action="0"/>
+		<item ID="3370" action="3"/>
+		<item ID="7424" action="3"/>
+		<item ID="5879" action="2"/>
+		<item ID="7413" action="3"/>
+		<item ID="5668" action="4"/>
+		<item ID="6525" action="4"/>
+		<item ID="3067" action="3"/>
+		<item ID="7387" action="3"/>
+		<item ID="3071" action="3"/>
+		<item ID="5889" action="2"/>
+		<item ID="829" action="3"/>
+		<item ID="3055" action="3"/>
+		<item ID="3385" action="3"/>
+		<item ID="7437" action="3"/>
+		<item ID="9027" action="4"/>
+		<item ID="3065" action="3"/>
+		<item ID="3016" action="5"/>
+		<item ID="7290" action="4"/>
+		<item ID="5930" action="2"/>
+		<item ID="5893" action="2"/>
+		<item ID="3279" action="3"/>
+		<item ID="3284" action="3"/>
+		<item ID="3356" action="4"/>
+		<item ID="6299" action="5"/>
+		<item ID="6499" action="2"/>
+		<item ID="5954" action="2"/>
+		<item ID="3432" action="4"/>
+		<item ID="6090" action="4"/>
+		<item ID="3010" action="2"/>
+		<item ID="3060" action="4"/>
+		<item ID="7449" action="4"/>
+		<item ID="3081" action="5"/>
+		<item ID="5810" action="4"/>
+		<item ID="5888" action="2"/>
+		<item ID="10316" action="2"/>
+		<item ID="10312" action="2"/>
+		<item ID="6089" action="4"/>
+		<item ID="10306" action="2"/>
+		<item ID="10298" action="2"/>
+		<item ID="3034" action="2"/>
+		<item ID="7643" action="2"/>
+		<item ID="3028" action="2"/>
+		<item ID="3027" action="2"/>
+		<item ID="6088" action="4"/>
+		<item ID="3048" action="5"/>
+		<item ID="3029" action="2"/>
+		<item ID="3032" action="2"/>
+		<item ID="3049" action="5"/>
+		<item ID="3033" action="2"/>
+		<item ID="239" action="0"/>
+		<item ID="3026" action="2"/>
+		<item ID="238" action="2"/>
+		<item ID="3053" action="5"/>
+		<item ID="3084" action="5"/>
+		<item ID="3098" action="5"/>
+		<item ID="3085" action="5"/>
+		<item ID="3092" action="5"/>
+		<item ID="236" action="2"/>
+		<item ID="3035" action="0"/>
+		<item ID="7368" action="2"/>
+		<item ID="237" action="2"/>
+		<item ID="3052" action="5"/>
+		<item ID="5944" action="2"/>
+		<item ID="3306" action="4"/>
+		<item ID="3031" action="6"/>
+		<item ID="6558" action="2"/>
+		<item ID="3566" action="4"/>
+		<item ID="3039" action="4"/>
+	</control>
+</panel>
+<panel name="Targeting">
+	<control name="TargetingList">
+		<item type="Nightmare" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="3" prox="7" count="1"/>
+		<item type="Destroyer" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Enlightened of the Cult" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="4" prox="7" count="1"/>
+		<item type="Crystal Spider" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Adept of the Cult" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="0" prox="7" count="1"/>
+		<item type="Lost Soul" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="4" prox="7" count="1"/>
+		<item type="Frost Troll" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Bandit" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Novice of the Cult" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="0" prox="1" count="1"/>
+		<item type="Gargoyle" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="0" prox="1" count="1"/>
+		<item type="Stone Golem" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="0" prox="1" count="1"/>
+		<item type="Mammoth" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="0" prox="1" count="1"/>
+		<item type="Badger" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="0" prox="1" count="1"/>
+		<item type="Penguin" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Ice Golem" spl="exori vis" rne="3158" chs="1" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Ghoul" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="0" prox="1" count="1"/>
+		<item type="Crypt Shambler" spl="exori vis" rne="3158" chs="5" atk="0" max="100" min="0" prio="0" prox="1" count="1"/>
+		<item type="Nightmare" spl="utani hur" rne="3158" chs="0" atk="1" max="10" min="0" prio="4" prox="7" count="1"/>
+		<item type="Lost Soul" spl="utani hur" rne="3158" chs="0" atk="1" max="10" min="0" prio="4" prox="7" count="1"/>
+	</control>
+</panel>
+<panel name="Walker Options">
+	<control name="ropeOption" value="0"/>
+	<control name="shovelOption" value="0"/>
+</panel>
+<panel name="Pathfinder">
+	<control name="walkOnFireEnable" value="0"/>
+	<control name="walkOnFurnitureEnable" value="0"/>
+	<control name="showDiagnoticEnable" value="0"/>
+	<control name="walkWithMapclicks" value="0"/>
+</panel>

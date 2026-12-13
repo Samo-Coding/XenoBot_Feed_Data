@@ -1,0 +1,3 @@
+Creature:isNpc()
+Returns true if the creature object is a NPC.
+returns boolean

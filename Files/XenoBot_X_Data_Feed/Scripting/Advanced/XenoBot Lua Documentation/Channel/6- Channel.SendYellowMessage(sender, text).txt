@@ -1,0 +1,4 @@
+Channel:SendYellowMessage(sender, text)
+Displays an yellow message in the channel.
+parameter sender The text to show where character's names are displayed.
+parameter text The message to display. returns void

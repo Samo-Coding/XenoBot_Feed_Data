@@ -1,0 +1,4 @@
+Self.GetCreatureKills(creature)
+Returns the amount of killed creatures so far.
+parameter creature The creature name to count, if not set it'll return all creatures killed. (optional)
+returns integer

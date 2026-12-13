@@ -1,0 +1,4 @@
+Item.MakeDualInputTableIntoIDTable(input)
+Returns a table with items ID of the selected input type.
+parameter input The item name or ID to check.
+returns table

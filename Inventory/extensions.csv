@@ -1,0 +1,18 @@
+ext,included_in_archive,count,bytes
+.lua,YES,2029,72571604
+.xbst,YES,660,98144274
+.txt,YES,547,224508
+.xblua,YES,129,1391085
+.xml,YES,110,9348872
+.rar,NO,58,30127768
+.dll,YES,39,51857144
+.wav,NO,33,17106270
+.jpg,NO,23,4259113
+<no extension>,NO,20,684
+.ini,YES,15,105458
+.exe,NO,9,4656128
+.csv,NO,2,7956
+.png,NO,2,123982
+.msi,NO,1,5920768
+.url,YES,1,161
+.zip,NO,1,14636515

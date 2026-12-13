@@ -1,0 +1,4 @@
+LocalSpeechProxy:Execute(key, callback)
+Registers the local speech proxy callback.
+parameter key The speech type key.
+parameter callback The callback function to run on the proxy loop. returns function

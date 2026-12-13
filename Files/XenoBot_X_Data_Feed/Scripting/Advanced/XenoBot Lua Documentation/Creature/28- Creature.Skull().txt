@@ -1,0 +1,18 @@
+Creature:Skull()
+Returns the creature's skull type.
+returns integer
+Skull types :
+
+SKULL_NONE = 0
+
+SKULL_GREEN = 2
+
+SKULL_WHITE = 3
+
+SKULL_RED = 4
+
+SKULL_ORANGE = ?
+
+SKULL_YELLOW = ?
+
+SKULL_BLACK = ?

@@ -1,0 +1,3 @@
+Self.isParalyzed()
+Returns true if you are paralyzed, false otherwise.
+returns boolean

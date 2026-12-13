@@ -1,0 +1,9 @@
+Walker.ConditionalGoto(condition, truelabel, falselabel)
+If condition is true then goes to the truelabel if not then it goes to the falselabel.
+parameter condition The condition to go trough labels.
+
+parameter truelabel The label to go if the condition is true.
+
+parameter falselabel The label to go if the condition is false or null.
+
+returns void

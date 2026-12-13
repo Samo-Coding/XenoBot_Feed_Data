@@ -1,0 +1,12 @@
+Travel to B: 32679, 32777, 7
+Travel to E: 32629, 32770, 7
+Travel to P: 32954, 32022, 6
+Travel to P_2: 32310, 32209, 6
+Travel to T: 32528, 32784, 6
+Travel to V: 32529, 32784, 6
+
+
+
+
+
+

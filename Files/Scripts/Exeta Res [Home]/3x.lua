@@ -1,0 +1,37 @@
+-- - - - - - - -- ~---------------------~ 3x Exeta Res ~-------------|-~__________________________________________________|
+Exeta_Res      = false                                               --~ Auto Casting "Exeta Res", Enabled By Default
+Hotkey_Enabled = 36                                                  --~ {Home.Button} NO.36 {Registered.Hotkey}
+
+--*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.|
+
+---------------------------------------------------~ Hotkeys Register ~---------------------------------------------------|
+if not Hotkeys.Register(Hotkey_Enabled)
+    then
+    print ("XenoBot couldn't enable hotkey\nmake sure that\nHotkey_Enabled (" .. Hotkey_Enabled .. ") is Valid")
+end
+---------------------------------------------------~ Hotkeys Register Function ~------------------------------------------|
+function pressHandler(key, control, shift)
+    if Exeta_Res
+        then
+        print ("OFF ..  '(3x) Exeta Res'")
+
+        Exeta_Res = false
+
+    else
+        print ("ON ..  '(3x) Exeta Res'")
+
+        Exeta_Res = true
+    end
+end
+Hotkeys.AddPressHandler(pressHandler)
+
+---------------------------------------------------~ 3x Exeta Res ~-------------------------------------------------------|
+Module.New('3x Exeta Res', function(Module)
+	if Exeta_Res
+		and not Self.isInPz()
+		then
+		Self.Cast("Exeta Res", 30)
+
+		Module:Delay (3000)
+	end
+	end)

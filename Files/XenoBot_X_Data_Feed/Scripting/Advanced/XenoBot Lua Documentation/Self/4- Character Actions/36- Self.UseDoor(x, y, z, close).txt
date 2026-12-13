@@ -1,0 +1,11 @@
+Self.UseDoor(x, y, z, close)
+Uses a door on the position.
+parameter x The X coordinate or the door.
+
+parameter y The Y coordinate or the door.
+
+parameter z The Z coordinate or the door.
+
+parameter close True if you want to close a door, false or nothing if you want to open. (optional)
+
+returns boolean

@@ -1,0 +1,3 @@
+LookMessageProxy:Key()
+Returns the key that the look message proxy was registered under.
+returns integer

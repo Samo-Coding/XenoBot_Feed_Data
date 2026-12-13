@@ -1,0 +1,3 @@
+Creature:isRedSkull()
+Returns true if the creature object is red skulled.
+returns boolean

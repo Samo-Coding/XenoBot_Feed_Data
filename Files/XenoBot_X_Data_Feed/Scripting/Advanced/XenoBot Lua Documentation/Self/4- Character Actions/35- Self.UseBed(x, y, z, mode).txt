@@ -1,0 +1,11 @@
+Self.UseBed(x, y, z, mode)
+Uses the bed to sleep and train offline.
+parameter x The X coordinate or the bed.
+
+parameter y The Y coordinate or the bed.
+
+parameter z The Z coordinate or the bed.
+
+parameter mode The offline training mode. It can be TRAINING_SWORD, TRAINING_AXE, TRAINING_CLUB, TRAINING_DIST or TRAINING_MAGIC.
+
+returns integer

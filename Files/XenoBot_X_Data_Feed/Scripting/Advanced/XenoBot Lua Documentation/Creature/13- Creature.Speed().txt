@@ -1,0 +1,3 @@
+Creature:Speed()
+Returns the creature's speed.
+returns integer

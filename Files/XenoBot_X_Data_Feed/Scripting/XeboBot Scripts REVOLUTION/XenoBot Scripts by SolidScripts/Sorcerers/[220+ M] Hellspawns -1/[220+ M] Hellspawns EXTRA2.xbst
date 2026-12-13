@@ -1,0 +1,11 @@
+<panel name="Targeting">
+	<control name="TargetingList">
+		<item type="Hellspawn" chs="3" max="100" min="0" prio="10" prox="7" count="2"/>
+		<item type="Hellspawn" chs="2" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Plaguesmith" chs="2" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Gozzler" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Ghoul" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Skeleton" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Necromancer" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+	</control>
+</panel>

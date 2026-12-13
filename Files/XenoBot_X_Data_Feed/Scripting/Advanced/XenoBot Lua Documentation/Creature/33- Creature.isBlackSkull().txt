@@ -1,0 +1,3 @@
+Creature:isBlackSkull()
+Returns true if the creature object is black skulled.
+returns boolean

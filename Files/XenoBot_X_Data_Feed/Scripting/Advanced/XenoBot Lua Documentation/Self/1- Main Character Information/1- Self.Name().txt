@@ -1,0 +1,3 @@
+Self.Name()
+Returns the name of your character.
+returns string

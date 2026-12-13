@@ -1,0 +1,3 @@
+Self.CloseContainers()
+Closes all opened container windows.
+returns void

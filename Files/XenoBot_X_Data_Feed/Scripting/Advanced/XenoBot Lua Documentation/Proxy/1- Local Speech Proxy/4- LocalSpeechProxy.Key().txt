@@ -1,0 +1,3 @@
+LocalSpeechProxy:Key()
+Returns the key that the local speech proxy was registered under.
+returns integer

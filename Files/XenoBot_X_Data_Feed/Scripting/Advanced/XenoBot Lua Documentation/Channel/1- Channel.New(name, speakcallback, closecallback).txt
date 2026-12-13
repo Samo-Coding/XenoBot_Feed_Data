@@ -1,0 +1,4 @@
+Channel.New(name, speakcallback, closecallback)
+Opens a new channel window with a specified name and callbacks.
+parameter name The channel name.
+parameter speakcallback The function to trigger on user input. parameter closecallback The function to trigger when the user closes the channel. returns Channel Object

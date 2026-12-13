@@ -1,0 +1,9 @@
+BattleMessageProxy.New(key)
+Registers the battle message proxy callback.
+parameter key The speech type key.
+
+returns Battle Message Object {proxy object, text}
+
+Alternate Invocation:
+
+BattleSpeechProxy(key)

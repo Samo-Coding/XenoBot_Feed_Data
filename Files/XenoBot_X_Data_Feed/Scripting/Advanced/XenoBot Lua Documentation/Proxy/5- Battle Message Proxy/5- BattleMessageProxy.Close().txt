@@ -1,0 +1,3 @@
+BattleMessageProxy:Close()
+Stops the battle message proxy permanently.
+returns void

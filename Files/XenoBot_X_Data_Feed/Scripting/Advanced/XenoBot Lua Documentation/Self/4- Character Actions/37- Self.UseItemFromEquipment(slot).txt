@@ -1,0 +1,4 @@
+Self.UseItemFromEquipment(slot)
+Uses an item from the equipment slots.
+parameter slot The slot you want to use the item.
+returns integer

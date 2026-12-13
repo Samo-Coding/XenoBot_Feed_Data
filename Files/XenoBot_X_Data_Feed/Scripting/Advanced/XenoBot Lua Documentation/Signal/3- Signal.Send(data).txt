@@ -1,0 +1,4 @@
+Signal:Send(data)
+Sends data trough the signal loop.
+parameter data The signal data to send.
+returns void

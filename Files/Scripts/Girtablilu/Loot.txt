@@ -1,0 +1,37 @@
+Gold Coin
+Platinum Coin
+------------------------------------------------------------------------------------------------------------------------------
+Northwind Rod - Yaman
+Necrotic Rod - Yaman
+Underworld Rod - Yaman
+Springsprout Rod - Yaman
+------------------------------------------------------------------------------------------------------------------------------
+Wand of Decay - Haroun
+Wand of Defiance - Haroun
+Wand of Voodoo - Haroun
+Wand of Cosmic Energy - Haroun
+------------------------------------------------------------------------------------------------------------------------------
+Ice Rapier - Nah Bob
+Blue Robe - Nah Bob
+------------------------------------------------------------------------------------------------------------------------------
+Magma Coat - Rashid
+Epee - Rashid
+Diamond Sceptre - Rashid
+Dragonbone Staff - Rashid
+Glacier Robe - Rashid
+Focus Cape - Rashid
+------------------------------------------------------------------------------------------------------------------------------
+Old Girtablilu Carapace - Yasir
+Scorpion Charm - Yasir
+Girtablilu Warrior Carapace - Yasir
+------------------------------------------------------------------------------------------------------------------------------
+Gold Ingot - Hanna
+Violet Crystal Shard - Hanna
+Green Crystal Fragment - Hanna
+Small Diamond - Hanna
+Cyan Crystal Fragment - Hanna
+Green Crystal Shard - Hanna
+Blue Crystal Shard - Hanna
+Red Crystal Fragment - Hanna
+Violet Crystal Shard - Hanna
+------------------------------------------------------------------------------------------------------------------------------

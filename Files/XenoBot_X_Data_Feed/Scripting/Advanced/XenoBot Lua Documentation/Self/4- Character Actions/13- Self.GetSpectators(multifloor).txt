@@ -1,0 +1,4 @@
+Self.GetSpectators(multifloor)
+Returns a list of all valid creatures on the screen range.
+parameter multifloor True to consider creatures from other floors, false or nothing to consider creatures on the same floor. (optional)
+returns table

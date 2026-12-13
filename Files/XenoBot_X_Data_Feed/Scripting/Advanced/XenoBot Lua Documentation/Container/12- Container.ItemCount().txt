@@ -1,0 +1,3 @@
+Container:ItemCount()
+Returns the amount of occupied slots in the container.
+returns integer

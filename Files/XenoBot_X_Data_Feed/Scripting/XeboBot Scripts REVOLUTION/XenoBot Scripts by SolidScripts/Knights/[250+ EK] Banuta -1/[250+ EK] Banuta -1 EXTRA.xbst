@@ -1,0 +1,7 @@
+<panel name="Targeting">
+	<control name="TargetingList">
+		<item type="Serpent Spawn" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Medusa" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Hydra" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+	</control>
+</panel>

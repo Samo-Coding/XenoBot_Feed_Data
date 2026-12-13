@@ -1,0 +1,11 @@
+Self.UseLever(x, y, z, item)
+Uses a lever on the position.
+parameter x The X coordinate or the lever.
+
+parameter y The Y coordinate or the lever.
+
+parameter z The Z coordinate or the lever.
+
+parameter item The item ID of the lever. (optional)
+
+returns boolean

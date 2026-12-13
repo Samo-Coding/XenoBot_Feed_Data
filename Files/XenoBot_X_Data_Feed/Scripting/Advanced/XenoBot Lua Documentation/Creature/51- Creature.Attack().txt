@@ -1,0 +1,3 @@
+Creature:Attack()
+Sets the creature as the target.
+returns boolean

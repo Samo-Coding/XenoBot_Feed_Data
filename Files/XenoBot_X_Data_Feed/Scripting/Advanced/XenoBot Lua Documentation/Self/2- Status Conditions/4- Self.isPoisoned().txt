@@ -1,0 +1,3 @@
+Self.isPoisoned()
+Returns true if you are poisoned, false otherwise.
+returns boolean

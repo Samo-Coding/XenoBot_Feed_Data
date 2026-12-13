@@ -1,0 +1,64 @@
+!autoloot add,Gold Coin
+!autoloot add,Platinum Coin
+---------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Unholy Bone
+!autoloot add,Death Ring
+!autoloot add,Haunted Blade
+!autoloot add,White Pearl
+!autoloot add,Skeleton Decoration
+!autoloot add,Skull Staff
+!autoloot add,Skull Helmet
+!autoloot add,Black Pearl
+!autoloot add,Ruby Necklace
+!autoloot add,Tower Shield
+!autoloot add,Cat's Paw
+!autoloot add,Vile Axe
+!autoloot add,Golden Legs
+!autoloot add,Steel Boots
+!autoloot add,Gold Ingot
+!autoloot add,Butcher's Axe
+!autoloot add,Blue Robe
+!autoloot add,Sweet Smelling Bait
+!autoloot add,Hair of a Banshee
+!autoloot add,Petrified Scream
+!autoloot add,Silver Brooch
+!autoloot add,Terra Mantle
+---------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Demon Horn
+!autoloot add,Small Emerald
+!autoloot add,Fire Axe
+!autoloot add,Ice Rapier
+!autoloot add,Platinum Amulet
+!autoloot add,Magic Plate Armor
+!autoloot add,Gold Ring
+!autoloot add,Mastermind Shield
+!autoloot add,Giant Sword
+!autoloot add,Golden Legs
+!autoloot add,Demonrage Sword
+!autoloot add,Demon Shield
+---------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Hammer of Wrath
+!autoloot add,Terra Legs
+!autoloot add,Bundle of Cursed Straw
+!autoloot add,Seeds
+!autoloot add,Glob of Acid Slime
+!autoloot add,Glob of Tar
+!autoloot add,Small Diamond
+!autoloot add,Small Amethyst
+!autoloot add,War Horn
+!autoloot add,Hailstorm Rod
+!autoloot add,Green Gem
+!autoloot add,Red Gem
+!autoloot add,Violet Gem
+!autoloot add,White Gem
+!autoloot add,Yellow Gem
+!autoloot add,Blue Gem
+!autoloot add,Small Ruby
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Giant Shimmering Pearl
+!autoloot add,Emerald Bangle
+---------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Great Mana Potion
+!autoloot add,Great Spirit Potion
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Demonic Essence

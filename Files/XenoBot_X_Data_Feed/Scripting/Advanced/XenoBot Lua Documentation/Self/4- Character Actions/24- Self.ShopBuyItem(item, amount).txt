@@ -1,0 +1,7 @@
+Self.ShopBuyItem(item, amount)
+Buy the amount of items you want.
+parameter item The item name or ID you want to buy.
+
+parameter amount The amount of items you want to buy.
+
+returns integer, integer

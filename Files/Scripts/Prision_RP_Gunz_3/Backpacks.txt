@@ -1,0 +1,10 @@
+--________________________________________________________________________________________________________________________|
+--~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=|         Backpacks Setup        |=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=|
+Main_BP = "Crystal Backpack"                                         --~ A1_:  Main
+A2_BP   = "Brocade Backpack"                                         --~ A2_:  Dwarven Rings
+A3_BP   = "Jewelled Backpack"                                        --~ A3_:  Energy Rings
+A4_BP   = "Backpack of Holding"                                      --~ A4_:  Diamond Arrows_1
+A5_BP   = "Energetic Backpack"                                       --~ A5_:  Diamond Arrows_2
+A6_BP   = "Mushroom Backpack"                                     --~ A6_:  Spectral Bolts
+A7_BP   = "Beach Backpack"                                             --~ A7_:  Potions
+Num_BPs = 7                                                          --~ Number of Backpacks

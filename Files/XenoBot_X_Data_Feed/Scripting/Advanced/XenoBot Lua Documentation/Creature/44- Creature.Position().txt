@@ -1,0 +1,6 @@
+Creature:Position()
+Returns the creature's position in x,y,z.
+returns table
+Example: To retrieve a creatures X, Y position and store it in variables:
+local posX = Creature:Position()["x"]
+local posY = Creature:Position()["y"]

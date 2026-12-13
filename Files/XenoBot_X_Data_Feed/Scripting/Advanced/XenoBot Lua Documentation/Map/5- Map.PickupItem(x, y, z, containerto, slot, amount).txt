@@ -1,0 +1,15 @@
+Map.PickupItem(x, y, z, containerto, slot, amount)
+Picks up an item from a specific position of the map to a certain container.
+parameter x The X coordinate of the position.
+
+parameter y The Y coordinate of the position.
+
+parameter z The Z coordinate of the position.
+
+parameter container The container index you want to move the item to.
+
+parameter slot The specific slot you want to move the item to in the container.
+
+parameter amount The amount of item stack to move, default is entire stack. (optional)
+
+returns integer

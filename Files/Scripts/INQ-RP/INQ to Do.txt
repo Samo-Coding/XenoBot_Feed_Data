@@ -1,0 +1,6 @@
+Add or Label == "Leaving_2"
+            Label == "Leaving_3"
+            
+Luring Script
+
+Remove Runes Totally

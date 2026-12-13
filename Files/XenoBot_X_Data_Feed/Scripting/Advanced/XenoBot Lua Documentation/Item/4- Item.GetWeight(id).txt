@@ -1,0 +1,7 @@
+Item.GetWeight(id)
+
+Returns the item's weight by providing its ID.
+
+parameter id The item ID to search for.
+
+returns integer (ceiling to floor)

@@ -1,0 +1,4 @@
+Self.MeetsSpellRequirements(spell)
+Returns true if you meet the spell requirements to cast it, false if not.
+parameter spell The spell you want to check.
+returns boolean

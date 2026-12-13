@@ -1,0 +1,5 @@
+Self.ShopSellItem(item, amount)
+Sell the amount of the item you have.
+parameter item The item name or ID you want to sell out.
+parameter amount The item amount you want to sell out.
+returns integer, integer

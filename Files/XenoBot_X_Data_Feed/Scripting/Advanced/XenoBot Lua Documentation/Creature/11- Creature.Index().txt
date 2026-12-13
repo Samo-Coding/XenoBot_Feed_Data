@@ -1,0 +1,3 @@
+Creature:Index()
+Returns the creature object's creature index.
+returns integer

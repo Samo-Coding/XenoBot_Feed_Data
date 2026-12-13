@@ -1,0 +1,3 @@
+EffectMessageProxy:Close()
+Stops the effect message proxy permanently.
+returns void

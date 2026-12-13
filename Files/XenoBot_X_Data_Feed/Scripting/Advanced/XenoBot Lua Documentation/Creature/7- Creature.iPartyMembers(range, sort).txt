@@ -1,0 +1,7 @@
+Creature.iPartyMembers([range, sort])
+Returns an iteration loop between all party members found within the range distance.
+parameter range The minimum range radius to include creatures, default is any range. (optional)
+
+parameter sort The function to sort iteration order. (optional)
+
+returns Creature Name, Creature Object

@@ -1,0 +1,3 @@
+Signal:Execute()
+Manually triggers the signal.
+returns function

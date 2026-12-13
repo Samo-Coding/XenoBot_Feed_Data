@@ -1,0 +1,4 @@
+Self.UseItemWithMyPosition(item)
+Uses an item on the top item in your position.
+parameter item The item you want to use on your position. 
+returns integer

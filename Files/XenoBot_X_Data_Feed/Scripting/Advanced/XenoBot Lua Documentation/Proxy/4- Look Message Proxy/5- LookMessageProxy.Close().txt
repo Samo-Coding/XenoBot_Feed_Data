@@ -1,0 +1,3 @@
+LookMessageProxy:Close()
+Stops the look message proxy permanently.
+returns void

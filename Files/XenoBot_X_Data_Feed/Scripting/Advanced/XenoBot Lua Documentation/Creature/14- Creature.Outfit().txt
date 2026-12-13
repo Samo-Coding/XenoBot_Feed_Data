@@ -1,0 +1,3 @@
+Creature:Outfit()
+Returns the creature's outfit in a table.
+returns table

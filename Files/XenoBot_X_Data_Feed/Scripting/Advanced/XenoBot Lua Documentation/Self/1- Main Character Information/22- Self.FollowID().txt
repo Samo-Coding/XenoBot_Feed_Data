@@ -1,0 +1,3 @@
+Self.FollowID()
+Returns the creature ID that your character is currently following.
+returns integer

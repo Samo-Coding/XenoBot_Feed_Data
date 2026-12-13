@@ -1,0 +1,4 @@
+Self.ShopGetItemPurchasePrice(item)
+Returns the price that the item can be bought on the NPC trade window.
+parameter item The item name or ID you want to get the price.
+returns integer

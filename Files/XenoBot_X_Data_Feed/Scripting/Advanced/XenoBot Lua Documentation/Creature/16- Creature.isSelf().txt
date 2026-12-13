@@ -1,0 +1,3 @@
+Creature:isSelf()
+Returns true if you are the creature object.
+returns boolean

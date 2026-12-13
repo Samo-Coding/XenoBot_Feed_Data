@@ -1,0 +1,4 @@
+HUD:SetItemID(id)
+Adjust an existing display's item id.
+parameter id The item ID to draw on the screen.
+returns boolean

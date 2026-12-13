@@ -1,0 +1,9 @@
+Map.IsTileWalkable(x, y, z)
+Returns true if the tile at the certain position is walkable, false if not.
+parameter x The X coordinate of the position.
+
+parameter y The Y coordinate of the position.
+
+parameter z The Z coordinate of the position.
+
+returns boolean

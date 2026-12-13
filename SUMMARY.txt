@@ -1,0 +1,14 @@
+XenoBot archive SUMMARY
+============================================
+Source:            C:\Users\moham\OneDrive\Documents\XenoBot
+Copy:              D:\XenoBot_Output_Original_Copy\Files
+Generated:         2026-12-13T18:33:56
+Allowed extensions: .bmp, .db, .dll, .ini, .log, .lua, .txt, .url, .xblua, .xbst, .xml
+
+Files included (src): 3530
+Bytes included (src): 233,643,106
+Files copied:         3530
+Bytes copied:         233,643,106
+Files excluded:       149
+
+RESULT: PASS — copy matches filtered source exactly

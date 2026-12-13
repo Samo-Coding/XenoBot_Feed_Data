@@ -1,0 +1,3 @@
+Self.UseItemFromMyPosition()
+Uses the top usable item in your position.
+returns integer

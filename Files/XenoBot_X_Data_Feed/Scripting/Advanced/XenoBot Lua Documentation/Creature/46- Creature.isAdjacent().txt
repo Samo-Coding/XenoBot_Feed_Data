@@ -1,0 +1,3 @@
+Creature:isAdjacent()
+Returns true if the creature is right next to you.
+returns boolean

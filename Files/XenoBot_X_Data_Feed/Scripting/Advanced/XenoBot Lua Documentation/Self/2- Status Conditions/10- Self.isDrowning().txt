@@ -1,0 +1,3 @@
+Self.isDrowning()
+Returns true if you are drowning, false otherwise.
+returns boolean

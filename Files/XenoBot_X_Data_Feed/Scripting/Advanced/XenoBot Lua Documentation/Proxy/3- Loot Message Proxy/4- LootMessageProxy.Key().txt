@@ -1,0 +1,3 @@
+LootMessageProxy:Key()
+Returns the key that the loot message proxy was registered under.
+returns integer

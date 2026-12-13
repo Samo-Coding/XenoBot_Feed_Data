@@ -1,0 +1,7 @@
+isPositionAdjacent(position, destination)
+Returns true if the destination is adjacent to your position.
+parameter position The initial position table.
+
+parameter destination The destination position table to compare.
+
+returns boolean

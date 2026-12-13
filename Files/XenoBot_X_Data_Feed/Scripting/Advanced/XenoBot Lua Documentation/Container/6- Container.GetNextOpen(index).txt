@@ -1,0 +1,4 @@
+Container.GetNextOpen(index)
+Creates a container object from the next open container based on an index.
+parameter index The container base index.
+returns Container Object

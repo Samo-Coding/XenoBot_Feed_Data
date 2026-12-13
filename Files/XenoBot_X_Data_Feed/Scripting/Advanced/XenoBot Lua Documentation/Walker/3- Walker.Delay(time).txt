@@ -1,0 +1,4 @@
+Walker.Delay(time)
+Pause the walker during the time you set.
+parameter time The time in milliseconds to delay walker.
+returns void

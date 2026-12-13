@@ -1,0 +1,4 @@
+Travel to A: 32310, 32209, 6
+Travel to T: 32818, 31278, 5
+Travel to T_2: 32955, 32022, 6
+Travel to Y: 31353, 32602, 6

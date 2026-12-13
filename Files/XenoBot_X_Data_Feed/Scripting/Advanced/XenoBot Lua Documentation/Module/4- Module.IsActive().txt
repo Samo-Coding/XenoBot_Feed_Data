@@ -1,0 +1,3 @@
+Module:IsActive()
+Returns whether or not the module function is currently running.
+returns boolean

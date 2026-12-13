@@ -1,0 +1,9 @@
+Self.DistanceFromPosition(x, y, z)
+Returns the distance from your character position to the destiny position.
+parameter x The X coordinate of the position.
+
+parameter y The Y coordinate of the position.
+
+parameter z The Z coordinate of the position.
+
+returns integer

@@ -1,0 +1,4 @@
+Item.isStackable(item)
+Returns true if the item is stackable, false if not.
+parameter item The item name or ID to check.
+returns boolean

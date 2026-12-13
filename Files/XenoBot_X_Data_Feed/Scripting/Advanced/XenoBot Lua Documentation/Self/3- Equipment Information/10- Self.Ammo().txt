@@ -1,0 +1,3 @@
+Self.Ammo()
+Returns the data structure of the item in your ammunition slot. You can access it's id or count by appending the .id or .countproperties.
+returns table

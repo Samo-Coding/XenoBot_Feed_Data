@@ -1,0 +1,7 @@
+wait(time1, time2)
+Delay the script environment for a specified time.
+parameter time1 The time in milliseconds to delay.
+
+parameter time2 The second time to create a random delay between time1 and time2. (optional)
+
+returns void

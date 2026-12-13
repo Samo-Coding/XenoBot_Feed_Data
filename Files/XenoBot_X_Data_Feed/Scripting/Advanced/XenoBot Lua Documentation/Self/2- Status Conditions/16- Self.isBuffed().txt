@@ -1,0 +1,3 @@
+Self.isBuffed()
+Returns true if you are strenghtened, false otherwise.
+returns boolean

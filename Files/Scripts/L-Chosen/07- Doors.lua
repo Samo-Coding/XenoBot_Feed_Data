@@ -1,0 +1,106 @@
+--============================================[ Door 1 ]============================|==================================================|
+Door_1_X_Axis, Door_1_Y_Axis, Door_1_Z_Axis = 33231, 32412, 7                       --~ { Door_1 (X, Y, Z) Axis }
+--============================================[ Door 2 ]============================|==================================================|
+Door_2_X_Axis, Door_2_Y_Axis, Door_2_Z_Axis = 33231, 32406, 7                       --~ { Door_2 (X, Y, Z) Axis }
+--============================================[ Door 3 ]============================|==================================================|
+Door_3_X_Axis, Door_3_Y_Axis, Door_3_Z_Axis = 33236, 32398, 7                       --~ { Door_3 (X, Y, Z) Axis }
+--============================================[ Door 4 ]============================|==================================================|
+Door_4_X_Axis, Door_4_Y_Axis, Door_4_Z_Axis = 33239, 32399, 7                       --~ { Door_4 (X, Y, Z) Axis }
+--============================================[ Door 5 ]============================|==================================================|
+Door_5_X_Axis, Door_5_Y_Axis, Door_5_Z_Axis = 33224, 32398, 7                       --~ { Door_5 (X, Y, Z) Axis }
+--============================================[ Door 6 ]============================|==================================================|
+Door_6_X_Axis, Door_6_Y_Axis, Door_6_Z_Axis = 33061, 31529, 10                      --~ { Door_6 (X, Y, Z) Axis }
+--============================================[ Door 7 ]============================|==================================================|
+Door_7_X_Axis, Door_7_Y_Axis, Door_7_Z_Axis = 33032, 31530, 10                      --~ { Door_7 (X, Y, Z) Axis }
+--________________________________________________________________________________________________________________________|
+--=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~ Fixed.Registration.Input ~--|~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=|
+registerEventListener(WALKER_SELECTLABEL, "onWalkerSelectLabel")     --~ Walker Labels Execution and Scripter Association
+--_________________________________________________~ Labels ~______________________________________________________________|
+function onWalkerSelectLabel(Label)
+--_________________________________________________________________________--
+------------> F ~--------------| Door 1  |--------------------------------|
+    if Label == "Door 1"
+    	then
+
+    	if not Map.IsTileWalkable(Door_1_X_Axis, Door_1_Y_Axis, Door_1_Z_Axis)
+    		then
+    		print ("Opening Door  [ 1 ] ..")
+
+    		Self.UseItemFromGround(Door_1_X_Axis, Door_1_Y_Axis, Door_1_Z_Axis)
+        else
+            print ("The Door [ 1 ] is Already Opened Successfully")
+        end
+------------> F ~--------------| Door 2  |--------------------------------|
+        elseif Label == "Door 2"
+            then
+
+            if not Map.IsTileWalkable(Door_2_X_Axis, Door_2_Y_Axis, Door_2_Z_Axis)
+                then
+                print ("Opening Door  [ 2 ] ..")
+
+                Self.UseItemFromGround(Door_2_X_Axis, Door_2_Y_Axis, Door_2_Z_Axis)
+            else
+                print ("The Door [ 2 ] is Already Opened Successfully")
+            end
+------------> F ~--------------| Door 3  |--------------------------------|
+        elseif Label == "Door 3"
+            then
+
+            if not Map.IsTileWalkable(Door_3_X_Axis, Door_3_Y_Axis, Door_3_Z_Axis)
+                then
+                print ("Opening Door  [ 3 ] ..")
+
+                Self.UseItemFromGround(Door_3_X_Axis, Door_3_Y_Axis, Door_3_Z_Axis)
+            else
+                print ("The Door [ 3 ] is Already Opened Successfully")
+            end
+------------> F ~--------------| Door 4  |--------------------------------|
+        elseif Label == "Door 4"
+            then
+
+            if not Map.IsTileWalkable(Door_4_X_Axis, Door_4_Y_Axis, Door_4_Z_Axis)
+                then
+                print ("Opening Door  [ 4 ] ..")
+
+                Self.UseItemFromGround(Door_4_X_Axis, Door_4_Y_Axis, Door_4_Z_Axis)
+            else
+                print ("The Door [ 4 ] is Already Opened Successfully")
+            end
+------------> F ~--------------| Door 5  |--------------------------------|
+        elseif Label == "Door 5"
+            then
+
+            if not Map.IsTileWalkable(Door_5_X_Axis, Door_5_Y_Axis, Door_5_Z_Axis)
+                then
+                print ("Opening Door  [ 5 ] ..")
+
+                Self.UseItemFromGround(Door_5_X_Axis, Door_5_Y_Axis, Door_5_Z_Axis)
+            else
+                print ("The Door [ 5 ] is Already Opened Successfully")
+            end
+------------> F ~--------------| Door 6  |--------------------------------|
+        elseif Label == "Door 6"
+            then
+
+            if not Map.IsTileWalkable(Door_6_X_Axis, Door_6_Y_Axis, Door_6_Z_Axis)
+                then
+                print ("Opening Door  [ 6 ] ..")
+
+                Self.UseItemFromGround(Door_6_X_Axis, Door_6_Y_Axis, Door_6_Z_Axis)
+            else
+                print ("The Door [ 6 ] is Already Opened Successfully")
+            end
+------------> F ~--------------| Door 7  |--------------------------------|
+        elseif Label == "Door 7"
+            then
+
+            if not Map.IsTileWalkable(Door_7_X_Axis, Door_7_Y_Axis, Door_7_Z_Axis)
+                then
+                print ("Opening Door  [ 7 ] ..")
+
+                Self.UseItemFromGround(Door_7_X_Axis, Door_7_Y_Axis, Door_7_Z_Axis)
+            else
+                print ("The Door [ 7 ] is Already Opened Successfully")
+            end
+        end
+    end

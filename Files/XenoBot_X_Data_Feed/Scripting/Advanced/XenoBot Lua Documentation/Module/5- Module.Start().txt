@@ -1,0 +1,4 @@
+Module:Start(name)
+Sets the module to active to start executing the function.
+parameter name The module name.
+returns void

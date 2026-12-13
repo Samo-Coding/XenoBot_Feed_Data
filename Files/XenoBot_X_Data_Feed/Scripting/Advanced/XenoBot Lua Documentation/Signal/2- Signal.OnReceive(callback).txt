@@ -1,0 +1,4 @@
+Signal:OnReceive(callback)
+Sets the callback function to run trough the signal loop.
+parameter callback The callback function to receive signal output.
+returns void

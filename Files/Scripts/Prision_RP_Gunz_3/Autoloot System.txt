@@ -1,0 +1,81 @@
+!autoloot add,Gold Coin
+!autoloot add,Platinum Coin
+!autoloot add,Haunted Blade
+!autoloot add,Skull Staff
+!autoloot add,Onyx Flail
+!autoloot add,Hailstorm Rod
+!autoloot add,Wand of Inferno
+!autoloot add,Wand of Cosmic Energy
+!autoloot add,Crusader Helmet
+!autoloot add,Fire Sword
+!autoloot add,Crown Armor
+!autoloot add,Crown Shield
+!autoloot add,Ice Rapier
+!autoloot add,Butcher's Axe
+!autoloot add,Boots of Haste
+!autoloot add,Death Ring
+!autoloot add,Mercenary Sword
+!autoloot add,Skull Helmet
+!autoloot add,War Axe
+!autoloot add,Ruby Necklace
+!autoloot add,Emerald Bangle
+!autoloot add,Steel Boots
+!autoloot add,War Horn
+!autoloot add,Hammer of Wrath
+!autoloot add,Silver Brooch
+!autoloot add,Vile Axe
+!autoloot add,Golden Legs
+!autoloot add,Demon Shield
+!autoloot add,Platinum Amulet
+!autoloot add,Demonrage Sword
+!autoloot add,Gold Ring
+!autoloot add,Terra Legs
+!autoloot add,Terra Mantle
+!autoloot add,Amber Staff
+!autoloot add,Magma Legs
+!autoloot add,Magma Boots
+!autoloot add,Magma Coat
+!autoloot add,Ruthless Axe
+!autoloot add,Magma Amulet
+!autoloot add,Magma Monocle
+!autoloot add,Demonbone Amulet
+!autoloot add,Spiked Squelcher
+!autoloot add,Golden Armor
+!autoloot add,Mastermind Shield
+!autoloot add,Heavy Mace
+!autoloot add,Unholy Bone
+!autoloot add,Scythe Leg
+!autoloot add,Skeleton Decoration
+!autoloot add,Cat's Paw
+!autoloot add,Demon Dust
+!autoloot add,Bundle of Cursed Straw
+!autoloot add,Seeds
+!autoloot add,Hardened Bone
+!autoloot add,Fiery Heart
+!autoloot add,Hellhound Slobber
+!autoloot add,Blazing Bone
+!autoloot add,Small Diamond
+!autoloot add,White Pearl
+!autoloot add,Black Pearl
+!autoloot add,Small Amethyst
+!autoloot add,Gold Ingot
+!autoloot add,Small Sapphire
+!autoloot add,Small Topaz
+!autoloot add,Small Ruby
+!autoloot add,Small Emerald
+!autoloot add,Skullcracker Armor
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Giant Sword
+!autoloot add,Essence of a bad dream
+!autoloot add,Yellow piece of cloth
+!autoloot add,Blue piece of cloth
+!autoloot add,Red piece of cloth
+!autoloot add,White piece of cloth
+!autoloot add,Green piece of cloth
+!autoloot add,Brown piece of cloth
+!autoloot add,Blue Gem
+!autoloot add,Green Gem
+!autoloot add,Yellow Gem
+!autoloot add,White Gem
+!autoloot add,Red Gem
+!autoloot add,Violet Gem

@@ -1,0 +1,7 @@
+Self.ShopBuyItemsUpTo(item, amount)
+Buy the amount of items you need to fill up the current amount.
+parameter item The item name or ID you want to buy.
+
+parameter amount The amount of items you want to fill up to.
+
+returns integer, integer

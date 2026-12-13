@@ -1,0 +1,23 @@
+!quickloot add, Gold Coin
+!quickloot add, Platinum Coin
+!quickloot add, Strand of Medusa Hair
+!quickloot add, Small Emerald
+!quickloot add, Small Sapphire
+!quickloot add, Winged Tail
+!quickloot add, Snake Skin
+!quickloot add, Hydra Head
+!quickloot add, Hardened Bone
+!quickloot add, Spider Silk
+!quickloot add, Terra Legs
+!quickloot add, Terra Mantle
+!quickloot add, Royal Helmet
+!quickloot add, Boots of Haste
+!quickloot add, Spellbook of Mind Control
+!quickloot add, Medusa Shield
+!quickloot add, Terra Amulet
+!quickloot add, Sacred Tree Amulet
+!quickloot add, Tower Shield
+!quickloot add, Crown Armor
+!quickloot add, Swamplair Armor
+!quickloot add, Mercenary Sword
+!quickloot add, Warrior Helmet

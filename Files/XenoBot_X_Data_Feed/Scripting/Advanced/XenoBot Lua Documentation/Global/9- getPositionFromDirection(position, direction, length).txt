@@ -1,0 +1,9 @@
+getPositionFromDirection(position, direction, length)
+Returns the position coordinates from the direction and range.
+parameter position The initial position table.
+
+parameter direction The direction to search for.
+
+parameter length The range distance from the initial position.
+
+returns table

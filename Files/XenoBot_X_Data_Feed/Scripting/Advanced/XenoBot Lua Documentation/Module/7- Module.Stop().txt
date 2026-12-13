@@ -1,0 +1,3 @@
+Module:Stop()
+Stops the module permanently.
+returns void

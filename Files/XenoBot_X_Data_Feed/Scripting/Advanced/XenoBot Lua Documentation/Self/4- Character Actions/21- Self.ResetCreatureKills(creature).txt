@@ -1,0 +1,4 @@
+Self.ResetCreatureKills(creature)
+Resets the amount of killed creatures.
+parameter creature The specific creature name to count, nothing will count all killed creatures. (optional)
+returns void

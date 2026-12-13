@@ -1,0 +1,9 @@
+Map.GetTopTargetObject(x, y, z)
+Returns the item data of the top target object located at a specific position.
+parameter x The X coordinate of the position.
+
+parameter y The Y coordinate of the position.
+
+parameter z The Z coordinate of the position.
+
+returns table

@@ -1,0 +1,4 @@
+Self.LookPos(range)
+Returns the tile position from your character's look direction.
+parameter range Distance of the tile position.
+returns table

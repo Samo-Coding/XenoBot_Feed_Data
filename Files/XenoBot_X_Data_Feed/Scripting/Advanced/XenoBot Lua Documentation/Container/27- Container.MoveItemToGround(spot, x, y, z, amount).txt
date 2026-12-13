@@ -1,0 +1,13 @@
+Container:MoveItemToGround(spot, x, y, z, amount)
+Moves an item in the container to a specific position.
+parameter slot The container slot item to throw.
+
+parameter x The X coordinate of the position.
+
+parameter y The Y coordinate of the position.
+
+parameter z The Z coordinate of the position.
+
+parameter amount The amount of items to throw.
+
+returns boolean

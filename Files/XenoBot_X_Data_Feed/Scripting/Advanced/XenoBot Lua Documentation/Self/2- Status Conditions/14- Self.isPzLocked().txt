@@ -1,0 +1,3 @@
+Self.isPzLocked()
+Returns true if you are with protection zone block status, false otherwise.
+returns boolean

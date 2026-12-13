@@ -1,0 +1,9 @@
+Self.ItemCount(item, container, equipment)
+Returns the amount of items you have.
+parameter item The item name or ID you want to count.
+
+parameter container The specific container to count items. (optional)
+
+parameter equipment True if you want to count equipment items, false or nothing if not. (optional)
+
+returns integer

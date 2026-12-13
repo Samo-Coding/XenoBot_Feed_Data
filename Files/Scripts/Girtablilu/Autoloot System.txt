@@ -1,0 +1,37 @@
+!autoloot add,Gold Coin
+!autoloot add,Platinum Coin
+------------------------------------------------------------------------------------------------------------------------------
+_!autoloot remove,Northwind Rod
+_!autoloot remove,Necrotic Rod
+_!autoloot remove,Underworld Rod
+_!autoloot remove,Springsprout Rod
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Wand of Defiance
+_!autoloot remove,Wand of Decay
+_!autoloot remove,Wand of Voodoo
+_!autoloot remove,Wand of Cosmic Energy
+------------------------------------------------------------------------------------------------------------------------------
+_!autoloot remove,Ice Rapier
+!autoloot add,Blue Robe
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Magma Coat
+!autoloot add,Epee
+!autoloot add,Diamond Sceptre
+!autoloot add,Dragonbone Staff
+!autoloot add,Glacier Robe
+!autoloot add,Focus Cape
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Old Girtablilu Carapace
+!autoloot add,Scorpion Charm
+!autoloot add,Girtablilu Warrior Carapace
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Gold Ingot
+!autoloot add,Violet Crystal Shard
+!autoloot add,Green Crystal Fragment
+!autoloot add,Small Diamond
+!autoloot add,Cyan Crystal Fragment
+!autoloot add,Green Crystal Shard
+!autoloot add,Blue Crystal Shard
+!autoloot add,Red Crystal Fragment
+!autoloot add,Violet Crystal Shard
+------------------------------------------------------------------------------------------------------------------------------

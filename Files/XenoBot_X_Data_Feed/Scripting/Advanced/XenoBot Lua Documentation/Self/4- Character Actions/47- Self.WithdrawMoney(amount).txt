@@ -1,0 +1,4 @@
+Self.WithdrawMoney(amount)
+Talks to the NPC and withdraws the amount of money.
+parameter amount The amount of gold to withdraw.
+returns void

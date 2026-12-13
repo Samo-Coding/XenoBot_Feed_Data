@@ -1,0 +1,672 @@
+<panel name="Self Healer">
+	<control name="SpellList">
+		<item spell="Exura Gran San" mana="250" vcomp="0" vsign="1" vrandom="0" vvalue="55" enabled="1"/>
+		<item spell="Exura San" mana="180" vcomp="0" vsign="1" vrandom="0" vvalue="75" enabled="1"/>
+		<item spell="Exura" mana="40" vcomp="0" vsign="1" vrandom="0" vvalue="90" enabled="1"/>
+	</control>
+	<control name="ItemList">
+		<item id="7642" vcomp="0" vsign="1" vrandom="0" vvalue="45" enabled="1"/>
+		<item id="237" vcomp="0" vsign="3" vrandom="0" vvalue="60" enabled="1"/>
+		<item id="236" vcomp="0" vsign="1" vrandom="0" vvalue="40" enabled="1"/>
+	</control>
+</panel>
+<panel name="Support">
+	<control name="HiHealSpell" value="Utura gran"/>
+	<control name="HiHealHealth" value="90"/>
+	<control name="HiHealRange" value="1"/>
+	<control name="HiHealMana" value="200"/>
+	<control name="HiHealEnable" value="0"/>
+	<control name="LoHealSpell" value="Exura Gran San"/>
+	<control name="LoHealHealth" value="55"/>
+	<control name="LoHealPerc" value="1"/>
+	<control name="LoHealMana" value="250"/>
+	<control name="LoHealEnable" value="0"/>
+	<control name="PotHealID" value="236"/>
+	<control name="PotHealHealth" value="40"/>
+	<control name="PotHealRange" value="1"/>
+	<control name="PotHealEnable" value="0"/>
+	<control name="ManaRestoreID" value="237"/>
+	<control name="ManaRestoreMana" value="1000"/>
+	<control name="ManaRestoreEnable" value="0"/>
+</panel>
+<panel name="Frag Helper">
+	<control name="HoldTarg" value="0"/>
+	<control name="ComboEnable" value="0"/>
+</panel>
+<panel name="Tools">
+	<control name="LightEnable" value="0"/>
+	<control name="XRayEnable" value="0"/>
+	<control name="ShowLookIDs" value="1"/>
+	<control name="ShowManaBar" value="0"/>
+	<control name="ShowBPInfo" value="1"/>
+	<control name="EnableAntiIdle" value="0"/>
+	<control name="EnableEatFood" value="1"/>
+	<control name="EnableAdvancedInfo" value="0"/>
+</panel>
+<panel name="Combo Options">
+	<control name="ComboSayLeader" value=""/>
+	<control name="ComboSayPhrase" value=""/>
+	<control name="ComboSayEnable" value="0"/>
+	<control name="ComboShotLeader" value=""/>
+	<control name="ComboShotType" value="0"/>
+	<control name="ComboShotEnable" value="0"/>
+	<control name="ComboExivaLeader" value=""/>
+	<control name="ComboExivaEnable" value="0"/>
+	<control name="ComboParaWatch" value="0"/>
+	<control name="ComboParaEnable" value="0"/>
+	<control name="ComboPartyWatch" value="0"/>
+	<control name="ComboPartyEnable" value="0"/>
+	<control name="ComboAttackSpell" value="Exevo Gran Mas Frigo"/>
+	<control name="ComboAttackSpellEnable" value="0"/>
+	<control name="ComboAttackRuneID" value="3155"/>
+	<control name="ComboAttackRuneEnable" value="0"/>
+	<control name="ComboFocusType" value="0"/>
+</panel>
+<panel name="HUD">
+	<control name="HUDItemList">
+		<item textColor="9" x="5" y="5" pos="4" checked="0"/>
+		<item textColor="8" x="5" y="5" pos="6" checked="0"/>
+		<item textColor="7" x="5" y="5" pos="0" checked="0"/>
+		<item textColor="6" x="5" y="5" pos="8" checked="0"/>
+		<item textColor="4" x="5" y="5" pos="10" checked="0"/>
+		<item textColor="1" x="5" y="5" pos="3" checked="0"/>
+		<item textColor="7" x="5" y="5" pos="2" checked="1"/>
+		<item textColor="0" x="0" y="0" pos="0" checked="0"/>
+	</control>
+	<control name="HPPercOnClick" value="1"/>
+	<control name="MPPercOnClick" value="0"/>
+	<control name="MPPercClickEnable" value="0"/>
+	<control name="MPPercClickEnable" value="0"/>
+</panel>
+<panel name="Recent Loot">
+	<control name="LootMonsterList">
+	</control>
+	<control name="DisplaySelectLoot" value="0"/>
+	<control name="HideNothingLoot" value="0"/>
+</panel>
+<panel name="Spell Timers">
+	<control name="ShowHasteTimer" value="1"/>
+	<control name="ShowManaTimer" value="1"/>
+	<control name="ShowInvisibleTimer" value="1"/>
+	<control name="ShowBuffTimers" value="1"/>
+</panel>
+<panel name="Kill Counters">
+	<control name="KillCounterBox">
+	</control>
+	<control name="DisplaySelectCounters" value="0"/>
+	<control name="DisplayCountRatios" value="0"/>
+</panel>
+<panel name="Battle Information">
+	<control name="ShowTakenDamage" value="1"/>
+	<control name="ShowTakenAvgDamage" value="1"/>
+	<control name="ShowTakenBurstDamage" value="1"/>
+	<control name="ShowDealtDamage" value="1"/>
+	<control name="ShowTarget" value="1"/>
+	<control name="ShowFollow" value="1"/>
+	<control name="ShowExiva" value="1"/>
+</panel>
+<panel name="Experience Information">
+	<control name="ShowHourlyExp" value="1"/>
+	<control name="ShowExpTogo" value="1"/>
+	<control name="ShowTimeLeft" value="1"/>
+</panel>
+<panel name="Condition Manager">
+	<control name="PoisonCureLimit" value="8"/>
+	<control name="PoisonCureMana" value="20"/>
+	<control name="PoisonCureEnable" value="0"/>
+	<control name="DeathCureLimit" value="1"/>
+	<control name="DeathCureMana" value="40"/>
+	<control name="DeathCureEnable" value="0"/>
+	<control name="PhysicalCureLimit" value="1"/>
+	<control name="PhysicalCureMana" value="30"/>
+	<control name="PhysicalCureEnable" value="0"/>
+	<control name="FireCureLimit" value="1"/>
+	<control name="FireCureMana" value="30"/>
+	<control name="FireCureEnable" value="0"/>
+	<control name="EnergyCureLimit" value="1"/>
+	<control name="EnergyCureMana" value="30"/>
+	<control name="EnergyCureEnable" value="0"/>
+	<control name="ParaCureEnable" value="1"/>
+	<control name="ParaCureMana" value="50"/>
+	<control name="ParaCureSpell" value="exura gran"/>
+	<control name="HasteCastMana" value="2000"/>
+	<control name="HasteCastSpell" value="Utani Hur"/>
+	<control name="HasteCastEnable" value="1"/>
+	<control name="InvisibleCastMana" value="50"/>
+	<control name="InvisibleCastEnable" value="0"/>
+	<control name="ShieldCastMana" value="50"/>
+	<control name="ShieldCastEnable" value="0"/>
+	<control name="RecoveryCastEnable" value="0"/>
+	<control name="RecoveryCastType" value="0"/>
+	<control name="RecoveryCastMana" value="50"/>
+	<control name="RecoveryCheckPzEnable" value="1"/>
+</panel>
+<panel name="Equipment Manager">
+	<control name="AmmoRefillID" value="15793"/>
+	<control name="AmmoRefillEnable" value="1"/>
+	<control name="WeaponRefillID" value="7368"/>
+	<control name="WeaponRefillEnable" value="0"/>
+</panel>
+<panel name="Targeting">
+	<control name="TargetingList">
+		<item type="Lizard Zaogun" spl="exori san" rne="3158" chs="3" atk="1" max="100" min="0" prio="6" prox="7" count="1"/>
+		<item type="Lizard High Guard" spl="exori san" rne="3158" chs="3" atk="1" max="100" min="0" prio="6" prox="7" count="1"/>
+		<item type="Dragon Hatchling" spl="exori san" rne="3158" chs="0" atk="1" max="100" min="0" prio="10" prox="1" count="2"/>
+		<item type="Lizard Legionnaire" spl="exori vis" rne="3158" chs="0" atk="0" max="5" min="0" prio="4" prox="7" count="1"/>
+		<item type="Lizard Dragon Priest" spl="exori con" rne="3158" chs="5" atk="1" max="100" min="6" prio="4" prox="7" count="1"/>
+		<item type="Dragon Hatchling" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="1" count="4"/>
+		<item type="Lizard Legionnaire" spl="exori san" rne="3158" chs="5" atk="1" max="100" min="6" prio="2" prox="7" count="1"/>
+		<item type="Killer Caiman" spl="exori san" rne="3158" chs="2" atk="0" max="100" min="0" prio="4" prox="7" count="1"/>
+		<item type="Lizard Dragon Priest" spl="exori con" rne="3158" chs="0" atk="1" max="5" min="0" prio="3" prox="7" count="1"/>
+		<item type="Dragon" spl="exori san" rne="3158" chs="2" atk="1" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Lancer Beetle" spl="exori san" rne="3158" chs="5" atk="1" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Mutated Tiger" spl="exori san" rne="3158" chs="2" atk="1" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Death Blob" spl="exori san" rne="3158" chs="3" atk="1" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Insect Swarm" spl="exori san" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Gnarlhound" spl="exori san" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Orc" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Orc Warrior" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+	</control>
+</panel>
+<panel name="Walker">
+	<control name="WaypointList">
+		<item text="STARTOFSCRIPT:D:" tag="255"/>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="checkstuff:" tag="255"/>
+		<item text="Node (33048, 31531, 10)" tag="0"/>
+		<item text="ToHunt:" tag="255"/>
+		<item text="Stand (33061, 31530, 10)" tag="1"/>
+		<item text="baseout:" tag="255"/>
+		<item text="Stand (33061, 31530, 10)" tag="1"/>
+		<item text="if not Map.IsTileWalkable(33061, 31529, 10) then Self.UseDoor(33061, 31529, 10) end wait(500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y > 31528) then gotoLabel("baseout") end]]></item>
+		<item text="Stand (33061, 31527, 10)" tag="1"/>
+		<item text="goingup:" tag="255"/>
+		<item text="Stand (33061, 31527, 10)" tag="1"/>
+		<item text="Self.UseItemFromGround(33062, 31527, 10)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 4) then gotoLabel("goingup") end]]></item>
+		<item text="checkshortcut:" tag="255"/>
+		<item text="noshortcut:" tag="255"/>
+		<item text="Node (32998, 31553, 4)" tag="0"/>
+		<item text="Stand (33004, 31557, 4)" tag="1"/>
+		<item text="hurup:" tag="255"/>
+		<item text="Stand (33008, 31555, 5)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Turn("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Cast("Exani Hur Up") wait(500)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 4) then gotoLabel("hurup") end]]></item>
+		<item text="Stand (33013, 31555, 4)" tag="1"/>
+		<item text="Node (33019, 31554, 5)" tag="0"/>
+		<item text="Node (33023, 31549, 5)" tag="0"/>
+		<item text="Stand (33026, 31549, 5)" tag="1"/>
+		<item text="hurdown1:" tag="255"/>
+		<item text="Stand (33026, 31549, 5)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Turn("east")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("east") wait(500)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Cast("Exani Hur Down") wait(500)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 6) then gotoLabel("hurdown1") end]]></item>
+		<item text="Node (33035, 31547, 6)" tag="0"/>
+		<item text="Node (33042, 31549, 6)" tag="0"/>
+		<item text="Node (33057, 31550, 6)" tag="0"/>
+		<item text="Stand (33081, 31532, 6)" tag="1"/>
+		<item text="node (33086, 31531, 7)" tag="0"/>
+		<item text="node (33103, 31479, 7)" tag="0"/>
+		<item text="node (33105, 31411, 7)" tag="0"/>
+		<item text="node (33163, 31381, 7)" tag="0"/>
+		<item text="Stand (33199, 31348, 7)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[gotoLabel("ZaoPortal2")]]></item>
+		<item text="shortcut:" tag="255"/>
+		<item text="Stand (32990, 31548, 4)" tag="1"/>
+		<item text="shortcutdoor:" tag="255"/>
+		<item text="Stand (32990, 31548, 4)" tag="1"/>
+		<item text="if not Map.IsTileWalkable(32990, 31547, 4) then Self.UseDoor(32990, 31547, 4) end wait(500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y > 31546) then gotoLabel("shotcutdoor") end]]></item>
+		<item text="Node (32990, 31542, 4)" tag="0"/>
+		<item text="Stand (32991, 31539, 4)" tag="1"/>
+		<item text="shortcutlever:" tag="255"/>
+		<item text="Stand (32991, 31539, 4)" tag="1"/>
+		<item text="Self.UseItemFromGround(32992, 31539, 4)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 1) then gotoLabel("shortcutlever") end]]></item>
+		<item text="CheckSB:" tag="255"/>
+		<item text="RefillSB:" tag="255"/>
+		<item text="ToEdron1:" tag="255"/>
+		<item text="Stand (32983, 31539, 1)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.SayToNpc({"Hi", "Edron", "Yes"} ,65) wait(2000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 3) then gotoLabel("ToEdron1") end]]></item>
+		<item text="Stand (33189, 31785, 3)" tag="1"/>
+		<item text="Stand (33191, 31781, 4)" tag="1"/>
+		<item text="Stand (33195, 31785, 5)" tag="1"/>
+		<item text="Node (33203, 31783, 6)" tag="0"/>
+		<item text="Stand (33214, 31786, 6)" tag="1"/>
+		<item text="Stand (33209, 31789, 6)" tag="1"/>
+		<item text="Node (33198, 31789, 7)" tag="0"/>
+		<item text="Node (33191, 31782, 7)" tag="0"/>
+		<item text="Node (33182, 31777, 7)" tag="0"/>
+		<item text="Ladder (33175, 31775, 7)" tag="2"/>
+		<item text="Node (33176, 31772, 6)" tag="0"/>
+		<item text="Node (33176, 31764, 6)" tag="0"/>
+		<item text="ToVenore1:" tag="255"/>
+		<item text="Stand (33175, 31764, 6)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.SayToNpc({"Hi", "Venore", "Yes"} ,65) wait(2000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().x >33000) then gotoLabel("ToVenore1") end]]></item>
+		<item text="Node (32955, 32028, 6)" tag="0"/>
+		<item text="Node (32955, 32034, 6)" tag="0"/>
+		<item text="Node (32955, 32041, 6)" tag="0"/>
+		<item text="Node (32954, 32047, 6)" tag="0"/>
+		<item text="Node (32954, 32054, 6)" tag="0"/>
+		<item text="Node (32954, 32059, 6)" tag="0"/>
+		<item text="Node (32954, 32066, 6)" tag="0"/>
+		<item text="Node (32954, 32073, 6)" tag="0"/>
+		<item text="Node (32954, 32081, 6)" tag="0"/>
+		<item text="Node (32954, 32089, 6)" tag="0"/>
+		<item text="Node (32951, 32096, 6)" tag="0"/>
+		<item text="Node (32949, 32101, 6)" tag="0"/>
+		<item text="repairmode:" tag="255"/>
+		<item text="Stand (32953, 32108, 6)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.SayToNpc({"Hi", "Repair", "yes"}, 65)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.ItemCount(6530) > 0) then gotoLabel("repairmode") end]]></item>
+		<item text="Node (32949, 32100, 6)" tag="0"/>
+		<item text="Node (32954, 32089, 6)" tag="0"/>
+		<item text="Node (32954, 32079, 6)" tag="0"/>
+		<item text="Node (32954, 32069, 6)" tag="0"/>
+		<item text="Node (32954, 32062, 6)" tag="0"/>
+		<item text="Node (32954, 32054, 6)" tag="0"/>
+		<item text="Node (32954, 32046, 6)" tag="0"/>
+		<item text="Node (32954, 32038, 6)" tag="0"/>
+		<item text="Node (32954, 32031, 6)" tag="0"/>
+		<item text="Node (32954, 32025, 6)" tag="0"/>
+		<item text="ToEdron2:" tag="255"/>
+		<item text="Stand (32954, 32023, 6)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.SayToNpc({"Hi", "Edron", "Yes"} ,65) wait(2000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y > 32000) then gotoLabel("ToEdron2") end]]></item>
+		<item text="Node (33176, 31772, 6)" tag="0"/>
+		<item text="Stand (33175, 31775, 6)" tag="1"/>
+		<item text="Node (33187, 31778, 7)" tag="0"/>
+		<item text="Node (33191, 31785, 7)" tag="0"/>
+		<item text="Node (33205, 31789, 7)" tag="0"/>
+		<item text="Ladder (33209, 31789, 7)" tag="2"/>
+		<item text="Stand (33214, 31786, 6)" tag="1"/>
+		<item text="Stand (33212, 31784, 6)" tag="1"/>
+		<item text="Node (33200, 31783, 6)" tag="0"/>
+		<item text="Ladder (33195, 31785, 6)" tag="2"/>
+		<item text="Ladder (33192, 31781, 5)" tag="2"/>
+		<item text="Ladder (33189, 31785, 4)" tag="2"/>
+		<item text="Node (33194, 31783, 3)" tag="0"/>
+		<item text="ToFarmine:" tag="255"/>
+		<item text="Node (33194, 31783, 3)" tag="0"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.SayToNpc({"Hi", "Zao", "Yes"} ,65) wait(2000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 1) then gotoLabel("ToFarmine") end]]></item>
+		<item text="NoSofts:" tag="255"/>
+		<item text="Stand (32991, 31542, 1)" tag="1"/>
+		<item text="Stand (32991, 31543, 1)" tag="1"/>
+		<item text="Stand (32999, 31544, 2)" tag="1"/>
+		<item text="Stand (33004, 31543, 1)" tag="1"/>
+		<item text="Stand (33004, 31541, 0)" tag="1"/>
+		<item text="zaoportal1:" tag="255"/>
+		<item text="Stand (33004, 31541, 0)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().x ~= 33197) then gotoLabel("zaoportal1") end]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y ~= 31347) then gotoLabel("zaoportal1") end]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 6) then gotoLabel("zaoportal1") end]]></item>
+		<item text="Stand (33198, 31346, 6)" tag="1"/>
+		<item text="zaoportal2:" tag="255"/>
+		<item text="Stand (33198, 31346, 6)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().x ~= 33144) then gotoLabel("zaoportal2") end]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y ~= 31248) then gotoLabel("zaoportal2") end]]></item>
+		<item text="Stand (33146, 31249, 6)" tag="1"/>
+		<item text="LooterOn:" tag="255"/>
+		<item text="Node (33160, 31252, 7)" tag="0"/>
+		<item text="keepHunting:" tag="255"/>
+		<item text="Node (33176, 31254, 7)" tag="0"/>
+		<item text="Node (33190, 31245, 7)" tag="0"/>
+		<item text="Node (33198, 31252, 7)" tag="0"/>
+		<item text="Node (33211, 31251, 7)" tag="0"/>
+		<item text="Node (33233, 31249, 7)" tag="0"/>
+		<item text="Node (33251, 31249, 7)" tag="0"/>
+		<item text="Node (33271, 31255, 7)" tag="0"/>
+		<item text="Node (33284, 31245, 7)" tag="0"/>
+		<item text="Node (33285, 31236, 7)" tag="0"/>
+		<item text="CheckVillage:" tag="255"/>
+		<item text="Village:" tag="255"/>
+		<item text="Node (33280, 31230, 7)" tag="0"/>
+		<item text="Node (33280, 31224, 7)" tag="0"/>
+		<item text="Node (33275, 31222, 7)" tag="0"/>
+		<item text="Node (33280, 31214, 7)" tag="0"/>
+		<item text="Node (33286, 31208, 7)" tag="0"/>
+		<item text="AREYOUBEAST:" tag="255"/>
+		<item text="BeastMode:" tag="255"/>
+		<item text="Node (33295, 31202, 7)" tag="0"/>
+		<item text="Node (33302, 31198, 7)" tag="0"/>
+		<item text="Node (33307, 31189, 7)" tag="0"/>
+		<item text="Node (33311, 31181, 7)" tag="0"/>
+		<item text="Node (33324, 31183, 7)" tag="0"/>
+		<item text="Node (33345, 31183, 7)" tag="0"/>
+		<item text="Node (33348, 31180, 7)" tag="0"/>
+		<item text="Node (33336, 31171, 7)" tag="0"/>
+		<item text="Node (33312, 31170, 7)" tag="0"/>
+		<item text="Node (33305, 31159, 7)" tag="0"/>
+		<item text="Node (33304, 31155, 7)" tag="0"/>
+		<item text="Node (33291, 31156, 7)" tag="0"/>
+		<item text="Node (33278, 31158, 7)" tag="0"/>
+		<item text="Node (33275, 31162, 7)" tag="0"/>
+		<item text="Node (33270, 31147, 7)" tag="0"/>
+		<item text="Node (33266, 31161, 7)" tag="0"/>
+		<item text="Node (33255, 31158, 7)" tag="0"/>
+		<item text="Node (33249, 31165, 7)" tag="0"/>
+		<item text="Node (33241, 31163, 7)" tag="0"/>
+		<item text="Node (33232, 31162, 7)" tag="0"/>
+		<item text="Node (33236, 31169, 7)" tag="0"/>
+		<item text="Node (33253, 31176, 7)" tag="0"/>
+		<item text="Node (33263, 31177, 7)" tag="0"/>
+		<item text="Node (33279, 31183, 7)" tag="0"/>
+		<item text="Node (33279, 31193, 7)" tag="0"/>
+		<item text="Node (33280, 31200, 7)" tag="0"/>
+		<item text="PussyMode:" tag="255"/>
+		<item text="Node (33285, 31213, 7)" tag="0"/>
+		<item text="Node (33293, 31210, 7)" tag="0"/>
+		<item text="Node (33298, 31220, 7)" tag="0"/>
+		<item text="Node (33286, 31224, 7)" tag="0"/>
+		<item text="Node (33280, 31230, 7)" tag="0"/>
+		<item text="Node (33272, 31232, 7)" tag="0"/>
+		<item text="NoVillage:" tag="255"/>
+		<item text="Node (33269, 31232, 7)" tag="0"/>
+		<item text="Node (33258, 31232, 7)" tag="0"/>
+		<item text="Node (33245, 31228, 7)" tag="0"/>
+		<item text="Node (33244, 31224, 7)" tag="0"/>
+		<item text="Node (33240, 31218, 7)" tag="0"/>
+		<item text="Node (33233, 31213, 7)" tag="0"/>
+		<item text="Node (33220, 31218, 7)" tag="0"/>
+		<item text="Node (33206, 31210, 7)" tag="0"/>
+		<item text="Node (33189, 31210, 7)" tag="0"/>
+		<item text="Node (33179, 31224, 7)" tag="0"/>
+		<item text="Node (33178, 31236, 7)" tag="0"/>
+		<item text="Node (33176, 31243, 7)" tag="0"/>
+		<item text="Node (33162, 31243, 7)" tag="0"/>
+		<item text="checker:" tag="255"/>
+		<item text="Leave:" tag="255"/>
+		<item text="Node (33151, 31249, 7)" tag="0"/>
+		<item text="Stand (33146, 31249, 7)" tag="1"/>
+		<item text="zaoportal3:" tag="255"/>
+		<item text="Stand (33146, 31247, 6)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().x ~= 33197) then gotoLabel("zaoportal3") end]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y ~= 31347) then gotoLabel("zaoportal3") end]]></item>
+		<item text="Stand (33198, 31348, 6)" tag="1"/>
+		<item text="LooterOff:" tag="255"/>
+		<item text="Node (33163, 31381, 7)" tag="0"/>
+		<item text="Node (33105, 31411, 7)" tag="0"/>
+		<item text="Node (33103, 31479, 7)" tag="0"/>
+		<item text="Node (33086, 31531, 7)" tag="0"/>
+		<item text="Stand (33081, 31532, 7)" tag="1"/>
+		<item text="Node (33068, 31545, 6)" tag="0"/>
+		<item text="Node (33053, 31553, 6)" tag="0"/>
+		<item text="Node (33037, 31548, 6)" tag="0"/>
+		<item text="Stand (33031, 31549, 6)" tag="1"/>
+		<item text="Stand (33027, 31549, 6)" tag="1"/>
+		<item text="exanihurup:" tag="255"/>
+		<item text="Stand (33027, 31549, 6)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Turn("west")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("west")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Cast("Exani Hur Up") wait(500)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 5) then gotoLabel("exanihurup") end]]></item>
+		<item text="Node (33020, 31553, 5)" tag="0"/>
+		<item text="Stand (33013, 31555, 5)" tag="1"/>
+		<item text="exanihurdown:" tag="255"/>
+		<item text="Stand (33008, 31554, 4)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Turn("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Cast("Exani Hur Down") wait(500)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 5) then gotoLabel("exanihurdown") end]]></item>
+		<item text="Stand (33004, 31557, 5)" tag="1"/>
+		<item text="Node (32996, 31553, 4)" tag="0"/>
+		<item text="goingdown:" tag="255"/>
+		<item text="Stand (32993, 31547, 4)" tag="1"/>
+		<item text="Self.UseItemFromGround(32994, 31547, 4)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then gotoLabel("goingdown") end]]></item>
+		<item text="Stand (33061, 31528, 10)" tag="1"/>
+		<item text="basein:" tag="255"/>
+		<item text="Stand (33061, 31528, 10)" tag="1"/>
+		<item text="if not Map.IsTileWalkable(33061, 31529, 10) then Self.UseDoor(33061, 31529, 10) end wait(500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y < 31530) then gotoLabel("basein") end]]></item>
+		<item text="CheckSell:" tag="255"/>
+		<item text="Selldoor:" tag="255"/>
+		<item text="Stand (33031, 31530, 10)" tag="1"/>
+		<item text="Self.OpenDoor(33032, 31530, 10)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("east")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("east")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("east")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("east")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().x < 33033) then gotoLabel("Selldoor") end]]></item>
+		<item text="Stand (33034, 31531, 10)" tag="1"/>
+		<item text="SellItems:" tag="255"/>
+		<item text="Stand (33034, 31531, 10)" tag="1"/>
+		<item text="SellItems:" tag="255"/>
+		<item text="Selldoor2:" tag="255"/>
+		<item text="Stand (33033, 31530, 10)" tag="1"/>
+		<item text="Self.OpenDoor(33032, 31530, 10)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("west")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("west")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("west")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("west")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().x > 33031) then gotoLabel("Selldoor2") end]]></item>
+		<item text="NoSell:" tag="255"/>
+		<item text="Resupply:" tag="255"/>
+		<item text="Node (33031, 31536, 10)" tag="0"/>
+		<item text="Stand (33029, 31528, 10)" tag="1"/>
+		<item text="Stand (33024, 31527, 10)" tag="1"/>
+		<item text="Stand (33017, 31527, 10)" tag="1"/>
+		<item text="Node (33011, 31519, 10)" tag="0"/>
+		<item text="Node (33001, 31496, 10)" tag="0"/>
+		<item text="bankdoor1:" tag="255"/>
+		<item text="Stand (33007, 31492, 10)" tag="1"/>
+		<item text="if not Map.IsTileWalkable(33008, 31492, 10) then Self.UseDoor(33008, 31492, 10) end wait(500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("east")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("east")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("east")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("east")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().x < 33009) then gotoLabel("bankdoor1") end]]></item>
+		<item text="Stand (33013, 31492, 10)" tag="1"/>
+		<item text="bank:" tag="255"/>
+		<item text="bankdoor2:" tag="255"/>
+		<item text="Stand (33013, 31489, 10)" tag="1"/>
+		<item text="if not Map.IsTileWalkable(33013, 31488, 10) then Self.UseDoor(33013, 31488, 10) end wait(500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y > 31487) then gotoLabel("bankdoor2") end]]></item>
+		<item text="Node (33015, 31474, 10)" tag="0"/>
+		<item text="Node (33017, 31462, 10)" tag="0"/>
+		<item text="godp:" tag="255"/>
+		<item text="Stand (33019, 31459, 10)" tag="1"/>
+		<item text="Stand (33029, 31456, 11)" tag="1"/>
+		<item text="deposit:" tag="255"/>
+		<item text="deposit:" tag="255"/>
+		<item text="Node (33025, 31458, 11)" tag="0"/>
+		<item text="Stand (33019, 31458, 11)" tag="1"/>
+		<item text="resetbp:" tag="255"/>
+		<item text="Stand (33019, 31458, 11)" tag="1"/>
+		<item text="afterdp:" tag="255"/>
+		<item text="Node (33014, 31475, 10)" tag="0"/>
+		<item text="Node (33003, 31482, 10)" tag="0"/>
+		<item text="Node (33000, 31503, 10)" tag="0"/>
+		<item text="Node (33005, 31514, 10)" tag="0"/>
+		<item text="Node (33013, 31522, 10)" tag="0"/>
+		<item text="Node (33016, 31533, 10)" tag="0"/>
+		<item text="Stand (33010, 31538, 10)" tag="1"/>
+		<item text="potdoor1:" tag="255"/>
+		<item text="Stand (33010, 31538, 10)" tag="1"/>
+		<item text="if not Map.IsTileWalkable(33010, 31537, 10) then Self.UseDoor(33010, 31537, 10) end wait(500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y > 31536) then gotoLabel("potdoor1") end]]></item>
+		<item text="Stand (33010, 31534, 10)" tag="1"/>
+		<item text="potions:" tag="255"/>
+		<item text="potions:" tag="255"/>
+		<item text="Stand (33010, 31536, 10)" tag="1"/>
+		<item text="potdoor2:" tag="255"/>
+		<item text="Stand (33010, 31536, 10)" tag="1"/>
+		<item text="if not Map.IsTileWalkable(33010, 31537, 10) then Self.UseDoor(33010, 31537, 10) end wait(500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y < 31538) then gotoLabel("potdoor2") end]]></item>
+		<item text="Node (33021, 31541, 10)" tag="0"/>
+		<item text="Node (33029, 31539, 10)" tag="0"/>
+		<item text="Stand (33037, 31537, 10)" tag="1"/>
+		<item text="arrowdoor1:" tag="255"/>
+		<item text="Stand (33037, 31537, 10)" tag="1"/>
+		<item text="if not Map.IsTileWalkable(33037, 31538, 10) then Self.UseDoor(33037, 31538, 10) end wait(500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("south")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y < 31539) then gotoLabel("arrowdoor1") end]]></item>
+		<item text="Stand (33037, 31541, 10)" tag="1"/>
+		<item text="buyammo:" tag="255"/>
+		<item text="buyammo:" tag="255"/>
+		<item text="arrowdoor2:" tag="255"/>
+		<item text="Stand (33037, 31539, 10)" tag="1"/>
+		<item text="if not Map.IsTileWalkable(33037, 31538, 10) then Self.UseDoor(33037, 31538, 10) end wait(500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Step("north")]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y > 31537) then gotoLabel("arrowdoor2") end]]></item>
+		<item text="checkstamina:" tag="255"/>
+		<item text="nostamina:" tag="255"/>
+		<item text="Stand (33024, 31531, 10)" tag="1"/>
+		<item text="Stand (33029, 31521, 11)" tag="1"/>
+		<item text="adstone:" tag="255"/>
+		<item text="usestone:" tag="255"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z > 6) then gotoLabel("nostamina") end]]></item>
+		<item text="Stand (32203, 32299, 6)" tag="1"/>
+		<item text="Node (32201, 32293, 7)" tag="0"/>
+		<item text="checkskill:" tag="255"/>
+		<item text="havestamina:" tag="255"/>
+	</control>
+</panel>
+<panel name="Walker Options">
+	<control name="ropeOption" value="0"/>
+	<control name="shovelOption" value="0"/>
+</panel>
+<panel name="Looter">
+	<control name="LootList" first="1" unlisted="1">
+		<item ID="3035" action="0"/>
+		<item ID="10384" action="2"/>
+		<item ID="10386" action="2"/>
+		<item ID="10387" action="2"/>
+		<item ID="10388" action="2"/>
+		<item ID="10439" action="2"/>
+		<item ID="8043" action="2"/>
+		<item ID="3071" action="2"/>
+		<item ID="3428" action="2"/>
+		<item ID="10419" action="2"/>
+		<item ID="3037" action="2"/>
+		<item ID="3065" action="2"/>
+		<item ID="3556" action="2"/>
+		<item ID="3061" action="3"/>
+		<item ID="3732" action="3"/>
+		<item ID="238" action="3"/>
+		<item ID="10444" action="3"/>
+		<item ID="3032" action="3"/>
+		<item ID="10418" action="3"/>
+		<item ID="10413" action="3"/>
+		<item ID="10408" action="3"/>
+		<item ID="5881" action="3"/>
+		<item ID="5876" action="3"/>
+		<item ID="10415" action="3"/>
+		<item ID="10416" action="3"/>
+		<item ID="3028" action="3"/>
+		<item ID="3033" action="3"/>
+		<item ID="10279" action="3"/>
+		<item ID="281" action="3"/>
+		<item ID="10455" action="3"/>
+		<item ID="236" action="3"/>
+		<item ID="239" action="3"/>
+		<item ID="10417" action="3"/>
+		<item ID="10457" action="0"/>
+		<item ID="237" action="0"/>
+		<item ID="3052" action="0"/>
+		<item ID="3031" action="4"/>
+		<item ID="10414" action="3"/>
+	</control>
+</panel>
+<panel name="Pathfinder">
+	<control name="walkOnFireEnable" value="1"/>
+	<control name="walkOnFurnitureEnable" value="1"/>
+	<control name="showDiagnoticEnable" value="0"/>
+	<control name="walkWithMapclicks" value="0"/>
+</panel>
+<panel name="Mount">
+</panel>
+<panel name="Special Areas">
+	<control name="AreaList">
+		<item title="New Area" consider="3" width="1" height="1" x="33242" y="31161" z="7"/>
+		<item title="Special Area #1" consider="1" width="1" height="1" x="33280" y="31222" z="7"/>
+		<item title="Special Area #2" consider="1" width="1" height="1" x="33299" y="31215" z="7"/>
+		<item title="Special Area #3" consider="1" width="1" height="1" x="33274" y="31224" z="7"/>
+		<item title="Special Area #4" consider="1" width="1" height="1" x="33274" y="31223" z="7"/>
+		<item title="Special Area #5" consider="1" width="1" height="1" x="33284" y="31222" z="7"/>
+		<item title="Special Area #6" consider="1" width="1" height="1" x="33285" y="31222" z="7"/>
+		<item title="Special Area #7" consider="1" width="1" height="1" x="33296" y="31208" z="7"/>
+		<item title="Special Area #8" consider="1" width="1" height="1" x="33296" y="31209" z="7"/>
+		<item title="Special Area #9" consider="1" width="1" height="1" x="33237" y="31160" z="7"/>
+		<item title="Special Area #10" consider="1" width="1" height="1" x="33238" y="31160" z="7"/>
+		<item title="Special Area #11" consider="1" width="1" height="1" x="33229" y="31157" z="7"/>
+		<item title="Special Area #12" consider="1" width="1" height="1" x="33230" y="31157" z="7"/>
+		<item title="Special Area #13" consider="1" width="1" height="1" x="33230" y="31173" z="7"/>
+		<item title="Special Area #14" consider="1" width="1" height="1" x="33231" y="31173" z="7"/>
+		<item title="Special Area #15" consider="1" width="1" height="1" x="33236" y="31167" z="7"/>
+		<item title="Special Area #16" consider="1" width="1" height="1" x="33237" y="31167" z="7"/>
+		<item title="Special Area #17" consider="1" width="1" height="1" x="33258" y="31174" z="7"/>
+		<item title="Special Area #18" consider="1" width="1" height="1" x="33257" y="31174" z="7"/>
+		<item title="Special Area #1" consider="3" width="4" height="1" x="33160" y="31239" z="7"/>
+	</control>
+</panel>
+<panel name="Alarms">
+	<control name="disAlarm" value="0"/>
+	<control name="damAlarm" value="0"/>
+	<control name="lhpAlarm" value="0"/>
+	<control name="lhpAlarmPercent" value="40"/>
+	<control name="pmAlarm" value="0"/>
+	<control name="creatureAlarm" value="0"/>
+	<control name="attackAlarm" value="0"/>
+	<control name="playerAlarm" value="0"/>
+	<control name="playerAlarmLog" value="0"/>
+	<control name="stuckAlarm" value="0"/>
+	<control name="burstAlarm" value="0"/>
+	<control name="burstAlarmPercent" value="500"/>
+	<control name="averageAlarm" value="0"/>
+	<control name="averageAlarmPercent" value="200"/>
+	<control name="alarmPartyIgnore" value="0"/>
+</panel>
+<panel name="Scripter">
+	<control name="RunningScriptList">
+		<script name="Alternate Exevo Mas San[NOT SAFE].lua"><![CDATA[bG9jYWwgY29uZmlnID0gew0KICAgICAgICBkZWxheSA9IDUwMCwgLS0gZGVsYXkgdGltZSBpbiBiZXR3ZWVuIGNoZWNrcyBbZGVmYXVsdCA9IDUwMG1zXQ0KICAgICAgICBhdHRhY2tzID0gew0KICAgICAgICAgICAgICAgIFsnRXhldm8gTWFzIFNhbiddID0gew0KCQkJCW1pbiA9IDMsIC0tIG1pbmltdW0gdGFyZ2V0cyBpbiB0byB1c2UgdGhpcyBzcGVsbA0KCQkJCXNwZWxsUmFkaXVzID0gMiwgLS0gcmFuZ2UgdG8gY291bnQgdGFyZ2V0cyB0byBhdHRhY2sNCiAgICAgICAgICAgICAgICAgICAgY2hlY2tSYWRpdXMgPSAxLCAtLSBzYWZlIHJhbmdlIHRvIGNoZWNrIGZvciBwbGF5ZXJzIChzaG91bGQgYWx3YXlzIGJlIGxhcmdlciBvciBhdCBsZWFzdCBlcXVhbCB0byBzcGVsbFJhZGl1cykNCiAgICAgICAgICAgICAgICAgICAgY291bnRQbGF5ZXJzID0gZmFsc2UsIC0tIGluY2x1ZGUgcGxheWVycyBpbiB0aGUgdGFyZ2V0IGNvdW50IChpbmNhc2UgeW91IGFyZSBpbnRlbmRpbmcgb24gYXR0YWNraW5nIHBsYXllcnMpDQogICAgICAgICAgICAgICAgICAgIGF0dGFja01vZGUgPSAnbm9uZScgLS0gbm9uZSwgZW5lbWllcywgc3RyYW5nZXJzLCBmcmllbmRzLCBldmVyeW9uZQ0KICAgICAgICAgICAgICAgIH0sDQogICAgICAgIH0NCn0NCg0KDQpmdW5jdGlvbiBnZXRUYXJnZXRDb3VudChwb3MsIGF0a1JhZGl1cywgY2hrUmFkaXVzLCBpbmNQbGF5ZXJzLCBhdGtNb2RlKQ0KCWxvY2FsIG4gPSAwDQoJCWZvciBpID0gQ1JFQVRVUkVTX0xPVywgQ1JFQVRVUkVTX0hJR0ggZG8NCiAgICAgICAgICAgIGxvY2FsIGNyZWF0dXJlID0gQ3JlYXR1cmUuR2V0RnJvbUluZGV4KGkpDQogICAgICAgICAgICBpZihjcmVhdHVyZTppc1ZhbGlkKCkgYW5kIGNyZWF0dXJlOklEKCkgfj0gU2VsZi5JRCgpKXRoZW4NCiAgICAgICAgICAgICAgICBpZihjcmVhdHVyZTppc09uU2NyZWVuKCkgYW5kIGNyZWF0dXJlOmlzVmlzaWJsZSgpIGFuZCBjcmVhdHVyZTppc0FsaXZlKCkpdGhlbg0KICAgICAgICAgICAgICAgICAgICBsb2NhbCBuYW1lID0gY3JlYXR1cmU6TmFtZSgpDQogICAgICAgICAgICAgICAgICAgIGlmKGdldERpc3RhbmNlQmV0d2VlbihjcmVhdHVyZTpQb3NpdGlvbigpLCBwb3MpIDw9IGNoa1JhZGl1cyl0aGVuDQogICAgICAgICAgICAgICAgICAgICAgICBpZihhdGtNb2RlID09ICdub25lJyBhbmQgKGNyZWF0dXJlOmlzUGxheWVyKCkpKXRoZW4NCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UNCiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2VpZihhdGtNb2RlID09ICdlbmVtaWVzJyBhbmQgKGNyZWF0dXJlOmlzRnJpZW5kbHkoKSBvciBjcmVhdHVyZTppc0lubm9jZW50KCkpKXRoZW4NCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UNCiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2VpZihhdGtNb2RlID09ICdzdHJhbmdlcnMnIGFuZCBjcmVhdHVyZTppc0ZyaWVuZGx5KCkpdGhlbg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZQ0KICAgICAgICAgICAgICAgICAgICAgICAgZWxzZWlmKGF0a01vZGUgPT0gJ2ZyaWVuZHMnIGFuZCBjcmVhdHVyZTppc0lubm9jZW50KCkpdGhlbg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVuZA0KICAgICAgICAgICAgICAgICAgICAgICAgaWYoZ2V0RGlzdGFuY2VCZXR3ZWVuKGNyZWF0dXJlOlBvc2l0aW9uKCksIHBvcykgPD0gYXRrUmFkaXVzKXRoZW4NCgkJCQkJCQlpZihub3QgY3JlYXR1cmU6aXNQbGF5ZXIoKSBvciBpbmNQbGF5ZXJzKXRoZW4NCgkJCQkJCQkJbiA9IG4gKyAxDQoJCQkJCQkJZW5kDQoJCQkJCQllbmQNCgkJCQkJZW5kDQoJCQkJZW5kDQoJCQllbmQNCgkJZW5kDQoJcmV0dXJuIG4NCmVuZA0KICAgICANCmZ1bmN0aW9uIHRoaW5rKCkNCiAgICBmb3Igc3BlbGwsIGRhdCBpbiBwYWlycyhjb25maWcuYXR0YWNrcylkbw0KCQlsb2NhbCBhbW50ID0gZ2V0VGFyZ2V0Q291bnQoU2VsZi5Qb3NpdGlvbigpLCBkYXQuc3BlbGxSYWRpdXMsIGRhdC5jaGVja1JhZGl1cywgZGF0LmNvdW50UGxheWVycywgZGF0LmF0dGFja01vZGUpDQoJCWlmKGFtbnQpdGhlbg0KCQlsb2NhbCBfbWF4ID0gKGRhdC5tYXg9PW5pbCkgYW5kIGFtbnQgb3IgZGF0Lm1heA0KCQkJaWYoYW1udCA+PSBkYXQubWluKSBhbmQgKGFtbnQgPD0gX21heCl0aGVuDQoJCQkJaWYodHlwZShzcGVsbCkgPT0gJ251bWJlcicpdGhlbg0KCQkJCQlTZWxmLlVzZUl0ZW1XaXRoTWUoc3BlbGwpDQoJCQkJCXdhaXQoOTAwLCAxMjAwKQ0KCQkJCWVsc2VpZihTZWxmLkNhbkNhc3RTcGVsbChzcGVsbCkpdGhlbg0KCQkJCQlpZihkYXQubmVlZFRhcmdldCl0aGVuDQoJCQkJCWxvY2FsIHRhcmdldCA9IENyZWF0dXJlLkdldEJ5SUQoU2VsZi5UYXJnZXRJRCgpKQ0KICAgICAgICAgICAgICAgICAgICAgICAgaWYodGFyZ2V0OmlzT25TY3JlZW4oKSBhbmQgdGFyZ2V0OmlzVmlzaWJsZSgpIGFuZCB0YXJnZXQ6aXNBbGl2ZSgpKXRoZW4NCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZih0YXJnZXQ6RGlzdGFuY2VGcm9tU2VsZigpIDw9IGRhdC5zcGVsbFJhZGl1cyl0aGVuDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFNlbGYuU2F5KHNwZWxsKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3YWl0KDYwMCwgMTAwMCkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbmQNCgkJCQkJCWVuZA0KCQkJCQllbmQNCgkJCQkJU2VsZi5TYXkoc3BlbGwpDQoJCQkJCXdhaXQoNjAwLCAxMDAwKQ0KCQkJCWVuZA0KCQkJZW5kDQoJCWVuZA0KICAgIGVuZA0KZW5kDQoNCg0Kd2hpbGUgKHRydWUpIGRvDQogICAgdGhpbmsoKQ0KICAgIHdhaXQoY29uZmlnLmRlbGF5KQ0KCXdhaXQoNTAwKQ0KZW5k]]></script>
+		<script name="DropGold.lua"><![CDATA[bG9jYWwgQ2FwX1RvX1N0YXJ0X0Ryb3BwaW5nX0dvbGQgPSAxMTANCg0KCQkJCQkNCiAgICAtLSEhISEhISEhISEhISEhISEhISEhISEhDQogICAgLS0hISFETyBOT1QgRURJVCBCRUxPVyEhIQ0KICAgIC0tISEhISEhISEhISEhISEhISEhISEhISENCg0KZnVuY3Rpb24gZHJvcEl0ZW0oaWQsIGNudCkgDQoJbG9jYWwgY29udCA9IENvbnRhaW5lci5HZXRGaXJzdCgpIA0KCQl3aGlsZSAoY29udDppc09wZW4oKSkgZG8gDQoJCQlmb3Igc3BvdCA9IDAsIGNvbnQ6SXRlbUNvdW50KCkgZG8gDQoJbG9jYWwgaXRlbSA9IGNvbnQ6R2V0SXRlbURhdGEoc3BvdCkgDQoJCWlmIChpdGVtLmlkID09IGlkIGFuZCBpdGVtLmNvdW50ID49IGNudCBhbmQgU2VsZi5DYXAoKSA8IENhcF9Ub19TdGFydF9Ecm9wcGluZ19Hb2xkKSB0aGVuIA0KCQkJY29udDpNb3ZlSXRlbVRvR3JvdW5kKHNwb3QsIFNlbGYuUG9zaXRpb24oKS54LCBTZWxmLlBvc2l0aW9uKCkueSwgU2VsZi5Qb3NpdGlvbigpLnopIA0KCQkJd2FpdCgxMDAwKQ0KCQkJcmV0dXJuIHRydWUgDQoJCWVuZCANCgllbmQgDQoJCQljb250ID0gY29udDpHZXROZXh0KCkgDQoJCWVuZCANCglyZXR1cm4gZmFsc2UgDQplbmQNCg0Kd2hpbGUgKHRydWUpIGRvDQoJZHJvcEl0ZW0oMzAzMSwxKQ0KCXdhaXQoMjAwKQ0KZW5kDQo=]]></script>
+		<script name="[RP] Zao Muggy Plains Hardcore Settings.lua"><![CDATA[bG9jYWwgQW1tb0JQID0gIkJsdWUgQmFja3BhY2siDQpsb2NhbCBBbW1vSUQgPSAxNTc5MyAtLSBCb2x0cyAxNjE0MSBBcnJvdyAxNTc5Mw0KbG9jYWwgRGVmYXVsdEJvb3RzID0gMzA3OSAtLSBZb3VyIEJvb3RzIElELCBEcmFrZW4gQm9vdHMgSUQgaXMgNDAzMywgQm9vdHMgb2YgSGFzdGUgSUQgaXMgMzA3OQ0KbG9jYWwgTWFuYVRvRXF1aXAgPSA5MCAtLSBNYW5hIEFtb3VudCB0byBlcXVpcCBvciB1bmVxdWlwIFNvZnQgQm9vdHMgaW4gcGVyY2VudGFnZQ0KbG9jYWwgQ2FwX1RvX1N0YXJ0X0Ryb3BwaW5nX2ZsYXNrcyA9IDE3NQ0KbG9jYWwgUFpab25lID0gdHJ1ZQ0KDQogICAgLS0hISEhISEhISEhISEhISEhISEhISEhIQ0KICAgIC0tISEhRE8gTk9UIEVESVQgQkVMT1chISENCiAgICAtLSEhISEhISEhISEhISEhISEhISEhISEhDQoJDQpmdW5jdGlvbiBDaGVja1pvbmUoKQ0KCWlmIChTZWxmLlBvc2l0aW9uKCkueSA+IDMxMzQ2KSB0aGVuDQoJCVBaWm9uZSA9IHRydWUNCgllbHNlaWYgKFNlbGYuUG9zaXRpb24oKS55IDwgMzEzNDYpIHRoZW4NCgkJUFpab25lID0gZmFsc2UNCgllbmQNCmVuZA0KCQ0KZnVuY3Rpb24gZXF1aXBTb2Z0Qm9vdHMoKQ0KICAgIGlmIChTZWxmLk1hbmFQZXJjZW50KCkgPD0gODUpIGFuZCAoU2VsZi5GZWV0KCkuaWQgfj0gMzU0OSkgYW5kIChTZWxmLkl0ZW1Db3VudCg2NTI5KSA+IDApIGFuZCAobm90IFBaWm9uZSkgdGhlbg0KICAgICAgICBTZWxmLkVxdWlwKDY1MjksICJmZWV0IikNCiAgICAgICAgd2FpdCgxMDAwKQ0KICAgIGVsc2VpZiAoU2VsZi5NYW5hUGVyY2VudCgpID49IDk1KSBvciAoU2VsZi5GZWV0KCkuaWQgPT0gNjUzMCkgYW5kIChTZWxmLkZlZXQoKS5pZCB+PSBEZWZhdWx0Qm9vdHMpIG9yIFBaWm9uZSB0aGVuDQogICAgICAgIFNlbGYuRXF1aXAoRGVmYXVsdEJvb3RzLCAiZmVldCIpDQogICAgICAgIHdhaXQoMTAwMCkNCiAgICBlbmQNCmVuZA0KDQpTZWxmLk1hbmFQZXJjZW50ID0gZnVuY3Rpb24gKCkNCiAgICByZXR1cm4gbWF0aC5hYnMoU2VsZi5NYW5hKCkgLyAoU2VsZi5NYXhNYW5hKCkgKiAwLjAxKSkNCmVuZA0KDQpmdW5jdGlvbiBkcm9wSXRlbShpZCwgY250KSANCglsb2NhbCBjb250ID0gQ29udGFpbmVyLkdldEZpcnN0KCkgDQoJCXdoaWxlIChjb250OmlzT3BlbigpKSBkbyANCgkJCWZvciBzcG90ID0gMCwgY29udDpJdGVtQ291bnQoKSBkbyANCglsb2NhbCBpdGVtID0gY29udDpHZXRJdGVtRGF0YShzcG90KSANCgkJaWYgKGl0ZW0uaWQgPT0gaWQgYW5kIGl0ZW0uY291bnQgPj0gY250IGFuZCBTZWxmLkNhcCgpIDwgQ2FwX1RvX1N0YXJ0X0Ryb3BwaW5nX2ZsYXNrcykgdGhlbiANCgkJCWNvbnQ6TW92ZUl0ZW1Ub0dyb3VuZChzcG90LCBTZWxmLlBvc2l0aW9uKCkueCwgU2VsZi5Qb3NpdGlvbigpLnksIFNlbGYuUG9zaXRpb24oKS56KSANCgkJCXdhaXQoMTAwMCkNCgkJCXJldHVybiB0cnVlIA0KCQllbmQgDQoJZW5kIA0KCQkJY29udCA9IGNvbnQ6R2V0TmV4dCgpIA0KCQllbmQgDQoJcmV0dXJuIGZhbHNlIA0KZW5kIA0KDQpmdW5jdGlvbiBEb1RoZUFtbW9EYW5jZSgpDQoJaWYgU2VsZi5JdGVtQ291bnQoQW1tb0lEKSA+PSAxIHRoZW4NCgkJbG9jYWwgTWFpbkJwID0gQ29udGFpbmVyLkdldEZpcnN0KCkNCgkJbG9jYWwgRGVzdGluYXRpb25CcCA9IENvbnRhaW5lci5HZXRCeU5hbWUoQW1tb0JQKQ0KCQlmb3Igc3BvdCA9IDAsIE1haW5CcDpJdGVtQ291bnQoKSBkbw0KCQkJbG9jYWwgaXRlbSA9IE1haW5CcDpHZXRJdGVtRGF0YShzcG90KSAJCQkJDQoJCQkJaWYgKGl0ZW0uaWQgPT0gQW1tb0lEKSB0aGVuDQoJCQkJTWFpbkJwOk1vdmVJdGVtVG9Db250YWluZXIoc3BvdCwgRGVzdGluYXRpb25CcDpJbmRleCgpLCAwKQ0KCQkJCXdhaXQoMjAwKQ0KCQkJCWJyZWFrCQkJCQkNCgkJCQllbmQNCgkJZW5kDQoJZW5kDQplbmQNCgkNCndoaWxlICh0cnVlKSBkbw0KCUNoZWNrWm9uZSgpDQoJZXF1aXBTb2Z0Qm9vdHMoKQ0KCWRyb3BJdGVtKDI4MywxKQ0KICAgCWRyb3BJdGVtKDI4NSwxKQ0KICAgCWRyb3BJdGVtKDI4NCwxKQ0KCURvVGhlQW1tb0RhbmNlKCkNCgl3YWl0KDIwMCkNCmVuZCA=]]></script>
+		<script name="[RP] Zao Muggy Plains Hardcore.lua"><![CDATA[LS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQotLS0tLS0tIFphbyBNdWdneSBQbGFpbnMgLS0tLS0tLS0NCi0tLS0tLS0tLS1dKEhBUkRDT1JFKVstLS0tLS0tLS0tLQ0KLS0tIEJ5IFhpYW9zcGlrZSAmIEpvc2h3YTUzNCAtLS0tDQotLS0tLS0tLS0tLSBFbmpveSEhISAtLS0tLS0tLS0tLS0NCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KDQotLVtbDQoxMDAlIEFGSyBaYW8gTXVnZ3kgUGxhaW5zIGZvciBQYWxhZGlucyBZb3V0dWJlOg0KaHR0cDovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWhlX2FfdVNmV00wDQpdXQ0KDQotLS0tLS0tLS0gRFAgU0VUVVAgLS0tLS0tLS0tLQ0KLS0gW0RQIDFdIC0tIENhc2NhZGUgdGhpcy4NCi0tIFtEUCAyXSAtLSBDYXNjYWRlIHRoaXMuDQotLSBbRFAgM10gLS0gQ2FzY2FkZSB0aGlzLg0KLS0gW0RQIDRdIC0tIENhc2NhZGUgdGhpcy4NCi0tIFtEUCA1XSAtLSBDYXNjYWRlIHRoaXMuDQoNCi0tLS0tLS0tLSBCUCBTRVRVUCAtLS0tLS0tLS0tDQotLSBbQlAgMV0gLS0gTWFpbg0KLS0gW0JQIDJdIC0tIEFtbW8NCi0tIFtCUCAzXSAtLSBQcm9kdWN0cw0KLS0gW0JQIDRdIC0tIFJhcmVzDQotLSBbQlAgNV0gLS0gR29sZA0KDQotLS0tLS0gUkVGSUxMIFNFVFRJTkdTIC0tLS0tLQ0KbG9jYWwgTWluTWFuYSA9IDEwMCAJLS0tIEhvdyBtYW55IG1hbmEgcG90aW9ucyB1bnRpbCB5b3UgbGVhdmUgdGhlIGh1bnQ/DQpsb2NhbCBNYXhNYW5hID0gNTAwIAktLS0gSG93IG1hbnkgbWFuYSBwb3Rpb25zIHlvdSBiZWdpbiB0aGUgaHVudCB3aXRoPw0KDQpsb2NhbCBNaW5IZWFsdGggPSAxMCAJLS0tIEhvdyBtYW55IGhlYWx0aCBwb3Rpb25zIHVudGlsIHlvdSBsZWF2ZSB0aGUgaHVudD8NCmxvY2FsIE1heEhlYWx0aCA9IDMwIAktLS0gSG93IG1hbnkgaGVhbHRoIHBvdGlvbnMgeW91IGJlZ2luIHRoZSBodW50IHdpdGg/DQoNCmxvY2FsIEdvbGRCUCA9IDg4NjAgLS0tIEl0ZW0gSUQgb2YgeW91ciBnb2xkIGJhY2twYWNrLg0KbG9jYWwgTWluQ2FwID0gMTAwIAkJLS0tIElmIGxlc3MgdGhlbiBzY3JpcHQgd2lsbCBleGl0IHNwYXduLg0KbG9jYWwgSGlkZUVxdWlwbWVudCA9IHRydWUgLS0tIERvIHlvdSB3YW50IHRvIG1pbmltaXplIHlvdXIgZXF1aXBtZW50Pw0KDQpsb2NhbCBBbW1vSUQgPSAxNTc5MwktLS0gV2hhdCBhbW11bml0aW9uIGFyZSB5b3UgdXNpbmc/DQpsb2NhbCBNaW5BbW1vID0gMzAwCQktLS0gSG93IG11Y2ggYW1tdW5pdGlvbiB1bnRpbCB5b3UgbGVhdmUgaHVudD8NCmxvY2FsIE1heEFtbW8gPSAxNzAwCS0tLSBIb3cgbXVjaCBhbW11bml0aW9uIGRvIHlvdSBiZWdpbiB0aGUgaHVudCB3aXRoPw0KbG9jYWwgQW1tb1ByaWNlID0gMjAJLS0tIFdoYXQgaXMgdGhlIHByaWNlIG9mIHlvdXIgc2VsZWN0ZWQgYW1tdW5pdGlvbj8NCg0KbG9jYWwgU2VsbFN0dWZmID0gdHJ1ZSAtLS0gRG8geW91IHdhbnQgdG8gc2VsbCB5b3VyIFphbyByYXJlcz8NCmxvY2FsIFNob3J0Y3V0ID0gdHJ1ZSAtLS0gSGF2ZSB5b3UgY29tcGxldGVkIE1vcnRhbCBLb21iYXQ/IChNaXNzaW9uIDEwKQ0KbG9jYWwgU29mdGJvb3RzID0gdHJ1ZSAtLS0gRG8geW91IHVzZSBzb2Z0Ym9vdHM/DQoNCmxvY2FsIExvZ291dFN0YW1pbmEgPSB0cnVlIC0tLSBEbyB5b3Ugd2FudCB0byBsb2dvdXQgaWYgbG93IHN0YW1pbmE/DQpsb2NhbCBNaW5TdGFtaW5hID0gMTQwMCAtLS0gSG93IG11Y2ggc3RhbWluYSBkbyB5b3Ugd2FudCB0byBsb2cgb3V0IGF0PyAoNjAgPSAxIGhvdXIpDQotLS0tLS0tLS0tLS0tIE9OTFkgUElDSyBPTkUgLS0tLS0tLS0tLS0tLQ0KbG9jYWwgU2tpbGwgPSAnZGlzdGFuY2UnIC0tLSBXaGF0IHNraWxsIGRvIHlvdSB3YW50IHRvIHRyYWluPyAoc3dvcmQsIGNsdWIsIGF4ZSwgZGlzdGFuY2UsIG1hZ2ljKQ0KDQpsb2NhbCBWaWxsYWdlID0gdHJ1ZSAtLSBEbyB5b3Ugd2FudCB0byBlbnRlciB0aGUgRWFzdCBWaWxsYWdlPyAoTGV2ZWwgMTUwIFJlcXVpcmVkIGlmIGZ1bGwgc3Bhd24pDQpsb2NhbCBCRUFTVE1PREUgPSB0cnVlIC0tLSBIb3cgQmVhc3QgQXJlIFlvdT8gKExldmVsIDIwMCsgaWYgZnVsbCBzcGF3bikNCg0KLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQoNClRhcmdldGluZy5TdGFydCgpDQpMb290ZXIuU3RhcnQoKQ0KDQpyZWdpc3RlckV2ZW50TGlzdGVuZXIoV0FMS0VSX1NFTEVDVExBQkVMLCAib25XYWxrZXJTZWxlY3RMYWJlbCIpDQoNCnByaW50KFtbDQp+IFphbyBNdWdneSBQbGFpbnMgSGFyZGNvcmUgfg0KfiBCeSBYaWFvc3Bpa2UgJiBKb3Nod2E1MzQgfg0KWmFvIEFuIE5pIEhhbyFdXSkNCgkNCmZ1bmN0aW9uIG9uV2Fsa2VyU2VsZWN0TGFiZWwobGFiZWxOYW1lKQ0KCWlmIChsYWJlbE5hbWUgPT0gImNoZWNrZXIiKSB0aGVuDQoJCVdhbGtlci5Db25kaXRpb25hbEdvdG8oKFNlbGYuSXRlbUNvdW50KDIzNykgPD0gTWluTWFuYSkgb3IgKFNlbGYuQ2FwKCkgPCBNaW5DYXApIG9yIChTZWxmLkl0ZW1Db3VudChBbW1vSUQpIDw9IE1pbkFtbW8pIG9yIChTZWxmLkl0ZW1Db3VudCg3NjQyKSA8PSBNaW5IZWFsdGgpIG9yICgoTG9nb3V0U3RhbWluYSkgYW5kIChTZWxmLlN0YW1pbmEoKSA8IDg0MCkpLCAiTGVhdmUiLCAia2VlcEh1bnRpbmciKQ0KCQkNCgllbHNlaWYgKGxhYmVsTmFtZSA9PSAiY2hlY2tzaG9ydGN1dCIpIHRoZW4NCgkJV2Fsa2VyLkNvbmRpdGlvbmFsR290bygoU2hvcnRjdXQpLCAic2hvcnRjdXQiLCAibm9zaG9ydGN1dCIpDQoJDQoJZWxzZWlmIChsYWJlbE5hbWUgPT0gIkNoZWNrVmlsbGFnZSIpIHRoZW4NCgkJV2Fsa2VyLkNvbmRpdGlvbmFsR290bygoVmlsbGFnZSkgYW5kIChTZWxmLkl0ZW1Db3VudCgyMzcpID4gTWluTWFuYSkgYW5kIChTZWxmLkNhcCgpID4gTWluQ2FwKSBhbmQgKFNlbGYuSXRlbUNvdW50KDc2NDIpID4gTWluSGVhbHRoKSBhbmQgKFNlbGYuSXRlbUNvdW50KEFtbW9JRCkgPiBNaW5BbW1vKSwgIlZpbGxhZ2UiLCAiTm9WaWxsYWdlIikNCgkNCgllbHNlaWYgKGxhYmVsTmFtZSA9PSAiQVJFWU9VQkVBU1QiKSB0aGVuDQoJCWxvY2FsIEJlYXN0TWFuYSA9IChNaW5NYW5hKzEwMCkNCgkJbG9jYWwgQmVhc3RBbW1vID0gKE1pbkFtbW8rMzAwKQ0KCQlXYWxrZXIuQ29uZGl0aW9uYWxHb3RvKChCRUFTVE1PREUpIGFuZCAoU2VsZi5JdGVtQ291bnQoMjM3KSA+IEJlYXN0TWFuYSkgYW5kIChTZWxmLkNhcCgpID4gTWluQ2FwKSBhbmQgKFNlbGYuSXRlbUNvdW50KDc2NDIpID4gTWluSGVhbHRoKSBhbmQgKFNlbGYuSXRlbUNvdW50KEFtbW9JRCkgPiBCZWFzdEFtbW8pIG9yICgoTG9nb3V0U3RhbWluYSkgYW5kIChTZWxmLlN0YW1pbmEoKSA8IDg0MCkpLCAiQmVhc3RNb2RlIiwgIlB1c3N5TW9kZSIpDQoJCQ0KCWVsc2VpZiAobGFiZWxOYW1lID09ICJDaGVja1NCIil0aGVuDQoJCWlmIChTb2Z0Ym9vdHMgPT0gdHJ1ZSkgYW5kIChTZWxmLkl0ZW1Db3VudCg2NTMwKSA+IDApIHRoZW4NCgkJCWdvdG9MYWJlbCgiUmVmaWxsU0IiKQ0KCQllbHNlDQoJCQlnb3RvTGFiZWwoIk5vU29mdHMiKQ0KCQllbmQJDQoJCQ0KCWVsc2VpZiAobGFiZWxOYW1lID09ICJjaGVja3N0dWZmIikgdGhlbg0KCQlsb2NhbCBFU1RNYW5hID0gKE1heE1hbmEgLSAyMCkNCgkJbG9jYWwgRVNUQW1tbyA9IChNYXhBbW1vIC0gMTAwKQ0KCQlXYWxrZXIuQ29uZGl0aW9uYWxHb3RvKChTZWxmLkl0ZW1Db3VudCgyMzcpIDwgRVNUTWFuYSkgb3IgKFNlbGYuSXRlbUNvdW50KDc2NDIpIDwgTWF4SGVhbHRoKSBvciAoU2VsZi5JdGVtQ291bnQoQW1tb0lEKSA8IEVTVEFtbW8pLCAiUmVzdXBwbHkiLCAiVG9IdW50IikNCgkJDQoJZWxzZWlmIChsYWJlbE5hbWUgPT0gImJhbmsiKSB0aGVuDQoJCWxvY2FsIHdpdGhkcmF3TWFuYXMgPSBtYXRoLm1heChNYXhNYW5hIC0gU2VsZi5JdGVtQ291bnQoMjM3KSwgMCkqODANCgkJbG9jYWwgd2l0aGRyYXdIZWFsdGhzID0gbWF0aC5tYXgoTWF4SGVhbHRoIC0gU2VsZi5JdGVtQ291bnQoNzY0MiksIDApKjE5MA0KCQlsb2NhbCB3aXRoZHJhd0FtbW8gPSBtYXRoLm1heChNYXhBbW1vIC0gU2VsZi5JdGVtQ291bnQoQW1tb0lEKSwgMCkqQW1tb1ByaWNlDQoJCWxvY2FsIHdpdGhkcmF3U29mdGJvb3RzID0gbWF0aC5tYXgoU2VsZi5JdGVtQ291bnQoNjUzMCksIDApKjExMDAwDQoJCWxvY2FsIHRvdGFsbW9uZXluZWVkZWQgPSAod2l0aGRyYXdNYW5hcyArIHdpdGhkcmF3SGVhbHRocyArIHdpdGhkcmF3QW1tbyArIHdpdGhkcmF3U29mdGJvb3RzKQ0KCQlsb2NhbCBNQVRIQ0VJTCA9IChtYXRoLmNlaWwoKHRvdGFsbW9uZXluZWVkZWQvMTAwMCkpKSoxMDAwDQoJCVdhbGtlci5TdG9wKCkNCgkJU2VsZi5TYXlUb05wYyh7ImhpIiwgImRlcG9zaXQgYWxsIiwgInllcyJ9LCA2NSkNCgkJaWYgKHRvdGFsbW9uZXluZWVkZWQgPiAwKSB0aGVuDQoJCQlTZWxmLlNheVRvTnBjKHsid2l0aGRyYXcgIiAuLiBNQVRIQ0VJTCwgInllcyJ9LCA2NSkgICANCgkJZW5kICANCgkJd2FpdCgyMDAwKQ0KCQlXYWxrZXIuU3RhcnQoKQ0KDQoJZWxzZWlmIChsYWJlbE5hbWUgPT0gImRlcG9zaXQiKSB0aGVuDQoJCVdhbGtlci5TdG9wKCkNCgkJU2VsZi5SZWFjaERlcG90KCkNCgkJU2VsZi5EZXBvc2l0SXRlbXMoezEwMzg0LCAwfSwgezEwMzg2LCAwfSwgezEwMzg3LCAwfSwgezEwMzg4LCAwfSwgezEwNDExLCAwfSwgezEwNDU1LCAwfSkNCgkJU2VsZi5EZXBvc2l0SXRlbXMoezMwNzEsIDF9LCB7MzMxMywgMX0sIHsxMTcwMywgMX0sIHsxMTcwMiwgMX0sIHs1OTA0LCAxfSkNCgkJU2VsZi5EZXBvc2l0SXRlbXMoezEwNDM5LCAyfSwgezM1NTYsIDJ9KQ0KCQlTZWxmLkRlcG9zaXRJdGVtcyh7MzQyOCwgM30sIHs4MDQzLCAzfSwgezMwMzcsIDN9LCB7MzA2NSwgM30pDQoJCVNlbGYuRGVwb3NpdEl0ZW1zKHszMDYxLCA0fSwgezM3MzIsIDR9LCB7MjM4LCA0fSwgezEwNDQ0LDR9LCB7MzAzMiwgNH0sIHsxMDQxOCwgNH0sIHsxMDQwOCwgNH0sIHs1ODgxLCA0fSwgezU4NzYsIDR9LCB7MTA0MTUsIDR9LCB7MTA0MTYsIDR9LCB7MTA0MTMsIDR9LCB7MTA0MTQsIDR9LCB7MTA0MTksIDR9LCB7MzAyOCwgNH0sIHszMDMzLCA0fSwgezEwMjc5LCA0fSwgezI4MSwgNH0sIHsyMzYsIDR9LCB7MjM5LCA0fSwgezEwNDE3LCA0fSkNCgkJd2FpdCgxNTAwLDE5MDApDQoJCQ0KCWVsc2VpZiAobGFiZWxOYW1lID09ICJwb3Rpb25zIikgdGhlbg0KCQlXYWxrZXIuU3RvcCgpDQoJCWlmIChTZWxmLkl0ZW1Db3VudCgyMzcpIDwgTWF4TWFuYSkgb3IgKFNlbGYuSXRlbUNvdW50KDc2NDIpIDwgTWF4SGVhbHRoKSB0aGVuDQoJCQlTZWxmLlNheVRvTnBjKHsiaGkiLCAiZmxhc2tzIiwgInllcyIsICJ5ZXMiLCAieWVzIiwgInllcyIsICJ5ZXMiLCAieWVzIiwgInRyYWRlIn0sIDY1KQ0KCQkJd2FpdCgyMDAwKQ0KCQkJaWYgKFNlbGYuSXRlbUNvdW50KDIzNykgPCBNYXhNYW5hKSB0aGVuDQoJCQkJQnV5SXRlbXMoMjM3LCBNYXhNYW5hKQ0KCQkJCXdhaXQoNTAwKQ0KCQkJCUJ1eUl0ZW1zKDIzNywgTWF4TWFuYSkNCgkJCQl3YWl0KDUwMCkNCgkJCQlCdXlJdGVtcygyMzcsIE1heE1hbmEpDQoJCQkJd2FpdCg1MDApDQoJCQkJQnV5SXRlbXMoMjM3LCBNYXhNYW5hKQ0KCQkJCXdhaXQoNTAwKQ0KCQkJCUJ1eUl0ZW1zKDIzNywgTWF4TWFuYSkNCgkJCQl3YWl0KDUwMCkNCgkJCQlCdXlJdGVtcygyMzcsIE1heE1hbmEpDQoJCQkJd2FpdCg1MDApDQoJCQllbmQNCgkJCWlmIChTZWxmLkl0ZW1Db3VudCg3NjQyKSA8IE1heEhlYWx0aCkgdGhlbg0KCQkJCUJ1eUl0ZW1zKDc2NDIsIE1heEhlYWx0aCkNCgkJCQl3YWl0KDUwMCkNCgkJCWVuZA0KCQkJd2FpdCgyMDAsIDUwMCkNCgkJZW5kDQoJCVdhbGtlci5TdGFydCgpDQoNCgllbHNlaWYgKGxhYmVsTmFtZSA9PSAiYnV5YW1tbyIpIHRoZW4NCgkJV2Fsa2VyLlN0b3AoKQ0KCQlTZWxmLlNheVRvTnBjKHsiaGkiLCAidHJhZGUifSwgNjUpDQoJCXdhaXQoMTAwMCkNCgkJaWYgKFNlbGYuSXRlbUNvdW50KEFtbW9JRCkgPCAoTWF4QW1tbykpIHRoZW4NCgkJCUJ1eUl0ZW1zKEFtbW9JRCwgTWF4QW1tbykNCgkJCXdhaXQoNTAwKQ0KCQkJQnV5SXRlbXMoQW1tb0lELCBNYXhBbW1vKQ0KCQkJd2FpdCg1MDApDQoJCQlCdXlJdGVtcyhBbW1vSUQsIE1heEFtbW8pDQoJCQl3YWl0KDUwMCkNCgkJCUJ1eUl0ZW1zKEFtbW9JRCwgTWF4QW1tbykNCgkJCXdhaXQoNTAwKQ0KCQkJQnV5SXRlbXMoQW1tb0lELCBNYXhBbW1vKQ0KCQkJd2FpdCg1MDApDQoJCQlCdXlJdGVtcyhBbW1vSUQsIE1heEFtbW8pDQoJCQl3YWl0KDUwMCkNCgkJCUJ1eUl0ZW1zKEFtbW9JRCwgTWF4QW1tbykNCgkJCXdhaXQoNTAwKQ0KCQkJQnV5SXRlbXMoQW1tb0lELCBNYXhBbW1vKQ0KCQkJd2FpdCg1MDApDQoJCWVuZA0KCQlXYWxrZXIuU3RhcnQoKQ0KDQoJZWxzZWlmIChsYWJlbE5hbWUgPT0gImNoZWNrc3RhbWluYSIpIHRoZW4NCgkJaWYgKExvZ291dFN0YW1pbmEpIGFuZCAoU2VsZi5TdGFtaW5hKCkgPD0gTWluU3RhbWluYSkgdGhlbg0KCQkJZ290b0xhYmVsKCJub3N0YW1pbmEiKQ0KCQllbHNlDQoJCQlnb3RvTGFiZWwoImhhdmVzdGFtaW5hIikNCgkJZW5kDQoJDQoJZWxzZWlmIChsYWJlbE5hbWUgPT0gImFkc3RvbmUiKSB0aGVuDQoJCWlmIChTZWxmLkl0ZW1Db3VudCgxNjI3NykgPiAwKSB0aGVuDQoJCQlnb3RvTGFiZWwoInVzZXN0b25lIikNCgkJZWxzZQ0KCQkJU2VsZi5TYXlUb05wYyh7ImhpIiwgImFkdmVudHVyZXIgc3RvbmUiLCAieWVzIn0sIDY1KQ0KCQllbmQNCgkJDQoJZWxzZWlmIChsYWJlbE5hbWUgPT0gInVzZXN0b25lIikgdGhlbg0KCQlpZiAoU2VsZi5JdGVtQ291bnQoMTYyNzcpID4gMCkgdGhlbg0KCQkJU2VsZi5Vc2VJdGVtKDE2Mjc3KQ0KCQllbHNlDQoJCQlnb3RvTGFiZWwoImFkc3RvbmUiKQ0KCQllbmQNCgkNCgllbHNlaWYgKGxhYmVsTmFtZSA9PSAiY2hlY2tza2lsbCIpIHRoZW4NCgkJaWYgU2tpbGwgPT0gJ3N3b3JkJyB0aGVuDQoJCQlTZWxmLlVzZUl0ZW1Gcm9tR3JvdW5kKDMyMTk2LCAzMjI5MiwgNykNCgkJZWxzZWlmIFNraWxsID09ICdheGUnIHRoZW4NCgkJCVNlbGYuVXNlSXRlbUZyb21Hcm91bmQoMzIxOTgsIDMyMjkyLCA3KQ0KCQllbHNlaWYgU2tpbGwgPT0gJ2NsdWInIHRoZW4NCgkJCVNlbGYuVXNlSXRlbUZyb21Hcm91bmQoMzIyMDAsIDMyMjkyLCA3KQ0KCQllbHNlaWYgU2tpbGwgPT0gJ2Rpc3RhbmNlJyB0aGVuDQoJCQlTZWxmLlVzZUl0ZW1Gcm9tR3JvdW5kKDMyMjAyLCAzMjI5MiwgNykNCgkJZWxzZWlmIFNraWxsID09ICdtYWdpYycgdGhlbg0KCQkJU2VsZi5Vc2VJdGVtRnJvbUdyb3VuZCgzMjIwNCwgMzIyOTIsIDcpDQoJCWVuZA0KCQkNCgllbHNlaWYgKGxhYmVsTmFtZSA9PSAiTm9Tb2Z0cyIpIHRoZW4NCgkJcHJpbnQoW1tCYWNrIHRvIFBHXV0pDQoJCQ0KCWVsc2VpZiAobGFiZWxOYW1lID09ICJMb290ZXJPZmYiKSB0aGVuDQoJCUxvb3Rlci5TdG9wKCkNCgkJDQoJZWxzZWlmIChsYWJlbE5hbWUgPT0gIkxvb3Rlck9uIikgdGhlbg0KCQlMb290ZXIuU3RhcnQoKQ0KCQkNCgllbHNlaWYgKGxhYmVsTmFtZSA9PSAiQ2hlY2tTZWxsIikgdGhlbg0KCQlpZiAoU2VsbFN0dWZmID09IHRydWUpIHRoZW4NCgkJCWdvdG9MYWJlbCgiU2VsbGRvb3IiKQ0KCQllbHNlDQoJCQlnb3RvTGFiZWwoIk5vU2VsbCIpDQoJCWVuZA0KCQkNCgllbHNlaWYgKGxhYmVsTmFtZSA9PSAiU2VsbEl0ZW1zIikgdGhlbg0KCQlpZiAoU2VsbEl0ZW1zKSB0aGVuDQoJCQlXYWxrZXIuU3RvcCgpDQoJCQlTZWxmLlNheVRvTnBjKHsiSGkiLCAiVHJhZGUifSwgNjUpDQoJCQl3YWl0KDE1MDApDQoJCQlTZWxmLlNob3BTZWxsQWxsSXRlbXMoMTAzODUpDQoJCQl3YWl0KDEwMDApDQoJCQlTZWxmLlNob3BTZWxsQWxsSXRlbXMoMTAzMjMpDQoJCQl3YWl0KDEwMDApDQoJCQlTZWxmLlNob3BTZWxsQWxsSXRlbXMoMTAzOTApDQoJCQl3YWl0KDEwMDApDQoJCQlTZWxmLlNob3BTZWxsQWxsSXRlbXMoMTAzODcpDQoJCQl3YWl0KDEwMDApDQoJCQlTZWxmLlNob3BTZWxsQWxsSXRlbXMoMTAzODQpDQoJCQl3YWl0KDEwMDApDQoJCQlTZWxmLlNob3BTZWxsQWxsSXRlbXMoMTAzODgpDQoJCQl3YWl0KDEwMDApDQoJCQlTZWxmLlNob3BTZWxsQWxsSXRlbXMoMTAzODYpDQoJCQl3YWl0KDEwMDApDQoJCQlTZWxmLlNob3BTZWxsQWxsSXRlbXMoMTA0MTgpDQoJCQl3YWl0KDEwMDApDQoJCQlTZWxmLlNob3BTZWxsQWxsSXRlbXMoMTA0MTYpDQoJCQl3YWl0KDEwMDApDQoJCQlTZWxmLlNob3BTZWxsQWxsSXRlbXMoMTA0MDgpDQoJCQl3YWl0KDEwMDApDQoJCQlTZWxmLlNob3BTZWxsQWxsSXRlbXMoMTAzOTIpDQoJCQl3YWl0KDEwMDApDQoJCQlXYWxrZXIuU3RhcnQoKQ0KCQllbmQJDQoNCgllbHNlaWYgKGxhYmVsTmFtZSA9PSAicmVzZXRicCIpIHRoZW4NCgkJV2Fsa2VyLlN0b3AoKQ0KCQlDb250YWluZXIuQ2xvc2UoR29sZEJQKQ0KCQl3YWl0KDEwMDApCQkNCgkJQ29udGFpbmVyLkdldEZpcnN0KCk6T3BlbkNoaWxkcmVuKEdvbGRCUCkNCgkJd2FpdCgxMDAwKQ0KCQlDb250YWluZXIuR2V0QnlOYW1lKEdvbGRCUCk6TWluaW1pemUoKQ0KCQlpZiAoSGlkZUVxdWlwbWVudCkgdGhlbg0KCQkJQ2xpZW50LkhpZGVFcXVpcG1lbnQoKQ0KCQkJd2FpdCgxMDAwKQ0KCQllbmQNCgkJV2Fsa2VyLlN0YXJ0KCkJDQoJZW5kDQplbmQNCg0KLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gRnVuY3Rpb25zIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCmZ1bmN0aW9uIFNlbGxJdGVtcyhpdGVtKSAtLSBpdGVtID0gaXRlbSBJRA0KCXdhaXQoMzAwLCAxNzAwKQ0KCVNlbGYuU2hvcFNlbGxJdGVtKGl0ZW0sIFNlbGYuU2hvcEdldEl0ZW1TYWxlQ291bnQoaXRlbSkpDQoJd2FpdCg5MDAsIDEyMDApDQplbmQNCg0KZnVuY3Rpb24gQnV5SXRlbXMoaXRlbSwgY291bnQpIC0tIGl0ZW0gPSBpdGVtIGlkLCBjb3VudCA9IGhvdyBtYW55IHlvdSB3YW50IHRvIGJ1eSB1cCB0bw0KCXdhaXQoOTAwLCAxMjAwKQ0KCWlmIChTZWxmLkl0ZW1Db3VudChpdGVtKSA8IGNvdW50KSB0aGVuDQoJU2VsZi5TaG9wQnV5SXRlbShpdGVtLCAoY291bnQtU2VsZi5JdGVtQ291bnQoaXRlbSkpKQ0KCXdhaXQoMjAwLCA1MDApDQoJZW5kDQplbmQNCg0KU2VsZi5SZWFjaERlcG90ID0gZnVuY3Rpb24gKHRyaWVzKQ0KCWxvY2FsIHRyaWVzID0gdHJpZXMgb3IgMw0KCVdhbGtlci5TdG9wKCkNCglsb2NhbCBEZXBvdElEcyA9IHszNDk3LCAzNDk4LCAzNDk5LCAzNTAwfQ0KCWxvY2FsIERlcG90UG9zID0ge30NCglmb3IgaSA9IDEsICNEZXBvdElEcyBkbw0KCQlsb2NhbCBkcHMgPSBNYXAuR2V0VXNlSXRlbXMoRGVwb3RJRHNbaV0pDQoJCWZvciBqID0gMSwgI2RwcyBkbw0KCQkJdGFibGUuaW5zZXJ0KERlcG90UG9zLCBkcHNbal0pDQoJCWVuZA0KCWVuZA0KCWxvY2FsIGZ1bmN0aW9uIGdvdG9EZXBvdCgpDQoJCWxvY2FsIHBvcyA9IFNlbGYuUG9zaXRpb24oKQ0KCQlwcmludCgiRGVwb3RzIGZvdW5kOiAiIC4uIHRvc3RyaW5nKCNEZXBvdFBvcykpDQoJCWZvciBpID0gMSwgI0RlcG90UG9zIGRvDQoJCQlsb2NhdGlvbiA9IERlcG90UG9zW2ldDQoJCQlTZWxmLlVzZUl0ZW1Gcm9tR3JvdW5kKGxvY2F0aW9uLngsIGxvY2F0aW9uLnksIGxvY2F0aW9uLnopDQoJCQl3YWl0KDEwMDAsIDIwMDApDQoJCQlpZiBTZWxmLkRpc3RhbmNlRnJvbVBvc2l0aW9uKHBvcy54LCBwb3MueSwgcG9zLnopID49IDEgdGhlbg0KCQkJCXdhaXQoNTAwMCwgNjAwMCkNCgkJCQlpZiBTZWxmLkRpc3RhbmNlRnJvbVBvc2l0aW9uKGxvY2F0aW9uLngsIGxvY2F0aW9uLnksIGxvY2F0aW9uLnopID09IDEgdGhlbg0KCQkJCQlXYWxrZXIuU3RhcnQoKQ0KCQkJCQlyZXR1cm4gdHJ1ZQ0KCQkJCWVuZA0KCQkJZWxzZQ0KCQkJCXByaW50KCJTb21ldGhpbmcgaXMgYmxvY2tpbmcgdGhlIHBhdGguIFRyeWluZyBuZXh0IGRlcG90LiIpDQoJCQllbmQNCgkJZW5kDQoJCXJldHVybiBmYWxzZQ0KCWVuZA0KCQ0KCXJlcGVhdA0KCQlyZWFjaGVkRFAgPSBnb3RvRGVwb3QoKQ0KCQlpZiByZWFjaGVkRFAgdGhlbg0KCQkJcmV0dXJuIHRydWUNCgkJZW5kDQoJCXRyaWVzID0gdHJpZXMgLSAxDQoJCXNsZWVwKDEwMCkNCgkJcHJpbnQoIkF0dGVtcHQgdG8gcmVhY2ggZGVwb3Qgd2FzIHVuc3VjY2Vzc2Z1bGwuICIgLi4gdHJpZXMgLi4gIiB0cmllcyBsZWZ0LiIpDQoJdW50aWwgdHJpZXMgPD0gMA0KDQoJcmV0dXJuIGZhbHNlDQplbmQNCg0KTWFwLkdldFVzZUl0ZW1zID0gZnVuY3Rpb24gKGlkKQ0KICAgIGlmIHR5cGUoaWQpID09ICJzdHJpbmciIHRoZW4NCiAgICAgICAgaWQgPSBJdGVtLkdldElEKGlkKQ0KICAgIGVuZA0KICAgIGxvY2FsIHBvcyA9IFNlbGYuUG9zaXRpb24oKQ0KCWxvY2FsIHN0b3JlID0ge30NCiAgICBmb3IgeCA9IC03LCA3IGRvDQogICAgICAgIGZvciB5ID0gLTUsIDUgZG8NCiAgICAgICAgICAgIGlmIE1hcC5HZXRUb3BVc2VJdGVtKHBvcy54ICsgeCwgcG9zLnkgKyB5LCBwb3MueikuaWQgPT0gaWQgdGhlbg0KICAgICAgICAgICAgICAgIGl0ZW1Qb3MgPSB7eCA9IHBvcy54ICsgeCwgeSA9IHBvcy55ICsgeSwgeiA9IHBvcy56fQ0KCQkJCXRhYmxlLmluc2VydChzdG9yZSwgaXRlbVBvcykNCiAgICAgICAgICAgIGVuZA0KICAgICAgICBlbmQNCiAgICBlbmQNCiAgICByZXR1cm4gc3RvcmUNCmVuZA==]]></script>
+	</control>
+</panel>
+<panel name="Advertising">
+	<control name="watchSellingWords" value="item, item2"/>
+	<control name="watchSellingEnable" value="0"/>
+	<control name="watchBuyingWords" value="item, item2"/>
+	<control name="watchBuyingEnable" value="0"/>
+	<control name="blockLinksEnable" value="0"/>
+	<control name="reduceSpamEnable" value="0"/>
+</panel>

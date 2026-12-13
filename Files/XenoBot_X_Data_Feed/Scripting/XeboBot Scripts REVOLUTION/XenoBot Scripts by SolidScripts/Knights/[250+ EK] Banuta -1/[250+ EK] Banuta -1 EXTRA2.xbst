@@ -1,0 +1,26 @@
+<panel name="Targeting">
+	<control name="TargetingList">
+		<item type="Serpent Spawn" chs="0" max="100" min="0" prio="4" prox="7" count="1"/>
+		<item type="Medusa" chs="0" max="100" min="0" prio="3" prox="7" count="1"/>
+		<item type="Hydra" chs="0" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Giant Spider" chs="0" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Bonebeast" chs="0" max="100" min="0" prio="3" prox="7" count="1"/>
+		<item type="Acid Blob" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Centipede" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Poison Spider" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Bug" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Cobra" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Tiger" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Wasp" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Snake" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Bat" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Spider" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Cave Rat" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Eternal Guardian" chs="0" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Water Elemental" chs="0" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Ice Golem" chs="0" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Frost Dragon" chs="0" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Fire Elemental" chs="0" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Earth Elemental" chs="0" max="100" min="0" prio="0" prox="7" count="1"/>
+	</control>
+</panel>

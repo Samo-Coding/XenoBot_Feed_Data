@@ -1,0 +1,3 @@
+Container:EmptySlots()
+Returns the amount of vacant slots in the container.
+returns integer

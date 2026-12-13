@@ -1,0 +1,4 @@
+Item.isFood(item)
+Returns true if the item is edible, false if not.
+parameter item The item name or ID to check. 
+returns boolean

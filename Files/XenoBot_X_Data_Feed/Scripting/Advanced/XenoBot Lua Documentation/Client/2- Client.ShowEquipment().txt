@@ -1,0 +1,3 @@
+Client.ShowEquipment()
+Maximizes the equipment window dialog windows must be closed.
+returns void

@@ -1,0 +1,3 @@
+Creature:isStrangeSummon()
+Returns true if the creature object is a strange summon.
+returns boolean

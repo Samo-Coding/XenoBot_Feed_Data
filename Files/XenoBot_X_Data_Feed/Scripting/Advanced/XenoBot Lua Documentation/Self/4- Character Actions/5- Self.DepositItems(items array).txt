@@ -1,0 +1,4 @@
+Self.DepositItems(items array)
+Deposit all items on your depot backpacks.
+parameter items The list of items to be deposited.
+returns void

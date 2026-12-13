@@ -1,0 +1,27 @@
+File formats found inside:
+.lua, .log, .txt, .xbst, .xblua, .rar, .xml, .dll, .wav, <no extension>, .jpg, .ini, .exe, .bmp, .png, .db, .msi, .url, .zip
+
+Total files: 5572
+Total bytes: 244,015,175
+
+EXT                  COUNT           BYTES
+------------------------------------------
+.lua                  2397      28,983,923
+.log                  1432       1,625,414
+.txt                   816         401,764
+.xbst                  484      44,349,630
+.xblua                 111         344,449
+.rar                   110      29,146,687
+.xml                    93       7,452,450
+.dll                    39      51,857,144
+.wav                    33      17,106,270
+<no extension>          17             530
+.jpg                    12       2,155,955
+.ini                     9           4,536
+.exe                     8       4,263,424
+.bmp                     4      30,809,496
+.png                     3         152,987
+.db                      1       4,803,072
+.msi                     1       5,920,768
+.url                     1             161
+.zip                     1      14,636,515

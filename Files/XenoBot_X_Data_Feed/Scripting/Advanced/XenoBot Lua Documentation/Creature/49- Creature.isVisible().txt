@@ -1,0 +1,3 @@
+Creature:isVisible()
+Returns true if the creature is visible.
+returns boolean

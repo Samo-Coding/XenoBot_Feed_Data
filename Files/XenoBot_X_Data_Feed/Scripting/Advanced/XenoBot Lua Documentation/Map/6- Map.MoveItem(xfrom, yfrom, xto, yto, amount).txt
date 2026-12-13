@@ -1,0 +1,13 @@
+Map.MoveItem(xfrom, yfrom, xto, yto, amount)
+Moves an item from a specific position of the map to another position.
+parameter xfrom The X coordinate of the source position.
+
+parameter yfrom The Y coordinate of the source position.
+
+parameter xto The X coordinate of the destiny position.
+
+parameter yto The Y coordinate of the destiny position.
+
+parameter amount The amount of items to move, default is entire stack. (optional)
+
+returns integer

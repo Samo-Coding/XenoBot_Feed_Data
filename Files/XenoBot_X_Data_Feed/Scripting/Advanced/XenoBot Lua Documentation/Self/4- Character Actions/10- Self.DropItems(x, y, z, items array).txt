@@ -1,0 +1,11 @@
+Self.DropItems(x, y, z, items array)
+Throw all amount of items on the array on the ground.
+parameter x The X coordinate of the position.
+
+parameter y The Y coordinate of the position.
+
+parameter z The Z coordinate of the position.
+
+parameter items The items array to be thrown.
+
+returns void

@@ -1,0 +1,4 @@
+Self.ShopGetItemSaleCount(item)
+Returns the value that the item can be sold on the NPC trade window.
+parameter item The item name or ID you want to get the value. 
+returns integer

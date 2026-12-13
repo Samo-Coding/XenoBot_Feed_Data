@@ -1,0 +1,4 @@
+Self.DepositMoney(amount)
+Talks to the bank NPC and deposits the amount of money.
+parameter amount The amount of money to deposit.
+returns void

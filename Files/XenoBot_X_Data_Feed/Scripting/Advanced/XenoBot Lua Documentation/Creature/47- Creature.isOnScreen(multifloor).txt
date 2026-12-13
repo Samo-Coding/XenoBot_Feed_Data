@@ -1,0 +1,4 @@
+Creature:isOnScreen(multifloor)
+Returns true if the creature position is on your screen.
+parameter multifloor True to check all floors, false to check your character floor only. (optional)
+returns boolean

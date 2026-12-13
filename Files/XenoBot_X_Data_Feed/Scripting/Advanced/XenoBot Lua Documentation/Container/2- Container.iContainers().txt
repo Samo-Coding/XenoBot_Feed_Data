@@ -1,0 +1,3 @@
+Container.iContainers()
+Returns an iteration loop trough all containers.
+returns Container Index, Container Object

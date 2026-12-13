@@ -1,0 +1,4 @@
+HUD:SetItemCount(count)
+Adjust an existing display's item badge count.
+parameter count The item counter to draw on the screen.
+returns boolean

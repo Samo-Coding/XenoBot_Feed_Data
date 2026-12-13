@@ -1,0 +1,28 @@
+<panel name="Targeting">
+	<control name="TargetingList">
+		<item type="Ice Witch" chs="0" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Crystal Spider" chs="0" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Ice Golem" chs="0" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Mammoth" chs="0" max="100" min="0" prio="10" prox="1" count="1"/>
+		<item type="Barbarian Headsplitter" chs="0" max="100" min="0" prio="10" prox="1" count="1"/>
+		<item type="Barbarian Skullhunter" chs="0" max="100" min="0" prio="10" prox="1" count="1"/>
+		<item type="Barbarian Brutetamer" chs="0" max="100" min="0" prio="10" prox="1" count="1"/>
+		<item type="Silver Rabbit" chs="0" max="100" min="0" prio="10" prox="1" count="1"/>
+		<item type="Badger" chs="0" max="100" min="0" prio="10" prox="1" count="1"/>
+		<item type="Polar Bear" chs="0" max="100" min="0" prio="10" prox="1" count="1"/>
+		<item type="Frost Wolf" chs="0" max="100" min="0" prio="10" prox="1" count="1"/>
+		<item type="Penguin" chs="0" max="100" min="0" prio="10" prox="1" count="1"/>
+		<item type="Frost Troll" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Bandit" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Novice of the Cult" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Gargoyle" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Stone Golem" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Acolyte of the Cult" chs="0" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Adept of the Cult" chs="0" max="100" min="0" prio="1" prox="7" count="1"/>
+		<item type="Enlightened of the Cult" chs="0" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Nightmare" chs="0" max="100" min="0" prio="3" prox="7" count="1"/>
+		<item type="Destroyer" chs="0" max="100" min="0" prio="4" prox="7" count="1"/>
+		<item type="Lost Soul" chs="0" max="100" min="5" prio="4" prox="7" count="1"/>
+		<item type="Ghost" chs="0" max="100" min="0" prio="10" prox="1" count="1"/>
+	</control>
+</panel>

@@ -1,0 +1,4 @@
+Self.UseItemWithMe(item)
+Uses an item on your characte
+parameter item The item you want to use on yourself. 
+returns integer

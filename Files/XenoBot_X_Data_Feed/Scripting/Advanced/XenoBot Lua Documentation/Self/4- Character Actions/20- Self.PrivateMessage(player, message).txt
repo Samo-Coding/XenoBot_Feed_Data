@@ -1,0 +1,7 @@
+Self.PrivateMessage(player, message)
+Sends a private message to a player.
+parameter player The player name to send message.
+
+parameter message The message to send.
+
+returns integer

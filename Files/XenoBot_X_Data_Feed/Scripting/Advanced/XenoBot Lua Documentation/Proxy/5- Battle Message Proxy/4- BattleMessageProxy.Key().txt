@@ -1,0 +1,3 @@
+BattleMessageProxy:Key()
+Returns the key that the battle message proxy was registered under.
+returns integer

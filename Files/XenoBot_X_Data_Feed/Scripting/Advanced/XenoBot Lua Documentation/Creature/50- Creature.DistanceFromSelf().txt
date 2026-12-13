@@ -1,0 +1,3 @@
+Creature:DistanceFromSelf()
+Returns the creature's squares meters from you.
+returns integer

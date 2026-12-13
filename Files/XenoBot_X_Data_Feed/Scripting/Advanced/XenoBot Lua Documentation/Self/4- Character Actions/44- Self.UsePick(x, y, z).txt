@@ -1,0 +1,9 @@
+Self.UsePick(x, y, z)
+Uses the pick on the position.
+parameter x The X coordinate or the hole.
+
+parameter y The Y coordinate or the hole.
+
+parameter z The Z coordinate or the hole.
+
+returns boolean

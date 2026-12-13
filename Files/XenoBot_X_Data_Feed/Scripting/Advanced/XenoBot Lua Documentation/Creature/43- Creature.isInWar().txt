@@ -1,0 +1,3 @@
+Creature:isInWar()
+Returns true if the creature object is in a war.
+returns boolean

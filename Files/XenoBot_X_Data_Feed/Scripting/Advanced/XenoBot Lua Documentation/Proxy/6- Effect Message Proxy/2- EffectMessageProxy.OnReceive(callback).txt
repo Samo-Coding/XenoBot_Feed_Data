@@ -1,0 +1,4 @@
+EffectMessageProxy:OnReceive(callback)
+Registers the specified function.
+parameter callback The callback function to run on the proxy loop.
+returns void

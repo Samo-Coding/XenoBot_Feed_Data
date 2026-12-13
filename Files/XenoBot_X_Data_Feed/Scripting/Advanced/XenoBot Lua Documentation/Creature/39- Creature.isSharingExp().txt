@@ -1,0 +1,3 @@
+Creature:isSharingExp()
+Returns true if the creature object is sharing exp in the party.
+returns boolean

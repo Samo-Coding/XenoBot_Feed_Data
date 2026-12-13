@@ -1,0 +1,36 @@
+--============================================[ Door 1 ]============================|==================================================|
+Door_1_X_Axis, Door_1_Y_Axis, Door_1_Z_Axis = 32817, 31275, 6                       --~ { Door_1 (X, Y, Z) Axis }
+--============================================[ Door 2 ]============================|==================================================|
+Door_2_X_Axis, Door_2_Y_Axis, Door_2_Z_Axis = 33060, 31529, 14                      --~ { Door_2 (X, Y, Z) Axis }
+--________________________________________________________________________________________________________________________|
+--=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~ Fixed.Registration.Input ~--|~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=|
+registerEventListener(WALKER_SELECTLABEL, "onWalkerSelectLabel")     --~ Walker Labels Execution and Scripter Association
+--_________________________________________________~ Labels ~______________________________________________________________|
+function onWalkerSelectLabel(Label)
+--_________________________________________________________________________--
+------------> F ~--------------| Door 1  |--------------------------------|
+    if Label == "Door 1"
+    	then
+
+    	if not Map.IsTileWalkable(Door_1_X_Axis, Door_1_Y_Axis, Door_1_Z_Axis)
+    		then
+    		print ("Opening Door  [ 1 ] ..")
+
+    		Self.UseItemFromGround(Door_1_X_Axis, Door_1_Y_Axis, Door_1_Z_Axis)
+        else
+            print ("The Door [ 1 ] is Already Opened Successfully")
+        end
+------------> F ~--------------| Door 2  |--------------------------------|
+        elseif Label == "Door 2"
+            then
+
+            if not Map.IsTileWalkable(Door_2_X_Axis, Door_2_Y_Axis, Door_2_Z_Axis)
+                then
+                print ("Opening Door  [ 2 ] ..")
+
+                Self.UseItemFromGround(Door_2_X_Axis, Door_2_Y_Axis, Door_2_Z_Axis)
+            else
+                print ("The Door [ 2 ] is Already Opened Successfully")
+            end
+        end
+    end

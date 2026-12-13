@@ -1,0 +1,4 @@
+Container:CountItemsOfID(id)
+Returns the amount of a specific item ID in the container.
+parameter id The item ID to count.
+returns integer

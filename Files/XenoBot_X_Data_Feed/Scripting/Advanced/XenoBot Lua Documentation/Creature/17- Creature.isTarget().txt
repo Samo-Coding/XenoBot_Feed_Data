@@ -1,0 +1,3 @@
+Creature:isTarget()
+Returns true if the creature object is your target.
+returns boolean

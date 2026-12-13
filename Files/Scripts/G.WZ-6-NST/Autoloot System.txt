@@ -1,0 +1,26 @@
+!autoloot add,Gold Coin
+!autoloot add,Platinum Coin
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Terra Amulet
+!autoloot add,Sacred Tree Amulet
+!autoloot add,Mycological Bow
+!autoloot add,Springsprout Rod
+!autoloot add,Deepworm Jaws
+!autoloot add,Deepworm Spike Roots
+!autoloot add,Deepworm Spikes
+!autoloot add,Diremaw Brainpan
+!autoloot add,Diremaw Legs
+!autoloot add,Poisonous Slime
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Small Enchanted Amethyst
+!autoloot add,Small Enchanted Emerald
+!autoloot add,Green Crystal Shard
+!autoloot add,Blue Crystal Shard
+!autoloot add,Violet Crystal Shard
+!autoloot add,Small Emerald
+!autoloot add,Giant Shimmering Pearl (Brown)
+!autoloot add,Giant Shimmering Pearl (Green)
+!autoloot add,Gold Ingot
+!autoloot add,Onyx Chip
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Suspicious Device - Market

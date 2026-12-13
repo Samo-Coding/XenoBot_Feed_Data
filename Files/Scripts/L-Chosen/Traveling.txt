@@ -1,0 +1,6 @@
+Travel to C: 33025, 31553, 10
+Travel to D: 32529, 32784, 6
+Travel to E: 33287, 31956, 6
+Travel to F: 33270, 32440, 6
+Travel to P: 32310, 32209, 6
+Travel to T: 33175, 31764, 6

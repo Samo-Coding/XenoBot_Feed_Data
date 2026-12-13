@@ -1,0 +1,996 @@
+<panel name="Self Healer">
+	<control name="SpellList">
+		<item spell="Exura Gran San" mana="250" vcomp="0" vsign="1" vrandom="0" vvalue="55" enabled="1"/>
+		<item spell="Exura San" mana="180" vcomp="0" vsign="1" vrandom="0" vvalue="75" enabled="1"/>
+		<item spell="Exura" mana="40" vcomp="0" vsign="1" vrandom="0" vvalue="90" enabled="1"/>
+	</control>
+	<control name="ItemList">
+		<item id="7642" vcomp="0" vsign="1" vrandom="0" vvalue="45" enabled="1"/>
+		<item id="237" vcomp="0" vsign="3" vrandom="0" vvalue="60" enabled="1"/>
+		<item id="236" vcomp="0" vsign="1" vrandom="0" vvalue="40" enabled="1"/>
+	</control>
+</panel>
+<panel name="Support">
+	<control name="HiHealSpell" value="Utura gran"/>
+	<control name="HiHealHealth" value="90"/>
+	<control name="HiHealRange" value="1"/>
+	<control name="HiHealMana" value="200"/>
+	<control name="HiHealEnable" value="0"/>
+	<control name="LoHealSpell" value="Exura Gran San"/>
+	<control name="LoHealHealth" value="55"/>
+	<control name="LoHealPerc" value="1"/>
+	<control name="LoHealMana" value="250"/>
+	<control name="LoHealEnable" value="0"/>
+	<control name="PotHealID" value="236"/>
+	<control name="PotHealHealth" value="40"/>
+	<control name="PotHealRange" value="1"/>
+	<control name="PotHealEnable" value="0"/>
+	<control name="ManaRestoreID" value="237"/>
+	<control name="ManaRestoreMana" value="1000"/>
+	<control name="ManaRestoreEnable" value="0"/>
+</panel>
+<panel name="Frag Helper">
+	<control name="HoldTarg" value="0"/>
+	<control name="ComboEnable" value="0"/>
+</panel>
+<panel name="Tools">
+	<control name="LightEnable" value="0"/>
+	<control name="XRayEnable" value="0"/>
+	<control name="ShowLookIDs" value="1"/>
+	<control name="ShowManaBar" value="0"/>
+	<control name="ShowBPInfo" value="1"/>
+	<control name="EnableAntiIdle" value="0"/>
+	<control name="EnableEatFood" value="1"/>
+	<control name="EnableAdvancedInfo" value="0"/>
+</panel>
+<panel name="Combo Options">
+	<control name="ComboSayLeader" value=""/>
+	<control name="ComboSayPhrase" value=""/>
+	<control name="ComboSayEnable" value="0"/>
+	<control name="ComboShotLeader" value=""/>
+	<control name="ComboShotType" value="0"/>
+	<control name="ComboShotEnable" value="0"/>
+	<control name="ComboExivaLeader" value=""/>
+	<control name="ComboExivaEnable" value="0"/>
+	<control name="ComboParaWatch" value="0"/>
+	<control name="ComboParaEnable" value="0"/>
+	<control name="ComboPartyWatch" value="0"/>
+	<control name="ComboPartyEnable" value="0"/>
+	<control name="ComboAttackSpell" value="Exevo Gran Mas Frigo"/>
+	<control name="ComboAttackSpellEnable" value="0"/>
+	<control name="ComboAttackRuneID" value="3155"/>
+	<control name="ComboAttackRuneEnable" value="0"/>
+	<control name="ComboFocusType" value="0"/>
+</panel>
+<panel name="HUD">
+	<control name="HUDItemList">
+		<item textColor="9" x="5" y="5" pos="4" checked="0"/>
+		<item textColor="8" x="5" y="5" pos="6" checked="0"/>
+		<item textColor="7" x="5" y="5" pos="0" checked="0"/>
+		<item textColor="6" x="5" y="5" pos="8" checked="0"/>
+		<item textColor="4" x="5" y="5" pos="10" checked="0"/>
+		<item textColor="13" x="5" y="5" pos="0" checked="0"/>
+		<item textColor="13" x="5" y="5" pos="2" checked="1"/>
+		<item textColor="0" x="0" y="0" pos="0" checked="0"/>
+	</control>
+	<control name="HPPercOnClick" value="0"/>
+	<control name="MPPercOnClick" value="0"/>
+	<control name="MPPercClickEnable" value="0"/>
+	<control name="MPPercClickEnable" value="0"/>
+</panel>
+<panel name="Recent Loot">
+	<control name="LootMonsterList">
+	</control>
+	<control name="DisplaySelectLoot" value="0"/>
+	<control name="HideNothingLoot" value="0"/>
+</panel>
+<panel name="Spell Timers">
+	<control name="ShowHasteTimer" value="1"/>
+	<control name="ShowManaTimer" value="1"/>
+	<control name="ShowInvisibleTimer" value="1"/>
+	<control name="ShowBuffTimers" value="1"/>
+</panel>
+<panel name="Kill Counters">
+	<control name="KillCounterBox">
+	</control>
+	<control name="DisplaySelectCounters" value="0"/>
+	<control name="DisplayCountRatios" value="0"/>
+</panel>
+<panel name="Battle Information">
+	<control name="ShowTakenDamage" value="1"/>
+	<control name="ShowTakenAvgDamage" value="1"/>
+	<control name="ShowTakenBurstDamage" value="1"/>
+	<control name="ShowDealtDamage" value="1"/>
+	<control name="ShowTarget" value="1"/>
+	<control name="ShowFollow" value="1"/>
+	<control name="ShowExiva" value="1"/>
+</panel>
+<panel name="Experience Information">
+	<control name="ShowHourlyExp" value="1"/>
+	<control name="ShowExpTogo" value="1"/>
+	<control name="ShowTimeLeft" value="1"/>
+</panel>
+<panel name="Condition Manager">
+	<control name="PoisonCureLimit" value="8"/>
+	<control name="PoisonCureMana" value="20"/>
+	<control name="PoisonCureEnable" value="0"/>
+	<control name="DeathCureLimit" value="1"/>
+	<control name="DeathCureMana" value="40"/>
+	<control name="DeathCureEnable" value="0"/>
+	<control name="PhysicalCureLimit" value="1"/>
+	<control name="PhysicalCureMana" value="30"/>
+	<control name="PhysicalCureEnable" value="0"/>
+	<control name="FireCureLimit" value="1"/>
+	<control name="FireCureMana" value="30"/>
+	<control name="FireCureEnable" value="0"/>
+	<control name="EnergyCureLimit" value="1"/>
+	<control name="EnergyCureMana" value="30"/>
+	<control name="EnergyCureEnable" value="0"/>
+	<control name="ParaCureEnable" value="1"/>
+	<control name="ParaCureMana" value="50"/>
+	<control name="ParaCureSpell" value="exura gran"/>
+	<control name="HasteCastMana" value="2000"/>
+	<control name="HasteCastSpell" value="Utani Hur"/>
+	<control name="HasteCastEnable" value="1"/>
+	<control name="InvisibleCastMana" value="50"/>
+	<control name="InvisibleCastEnable" value="0"/>
+	<control name="ShieldCastMana" value="50"/>
+	<control name="ShieldCastEnable" value="0"/>
+	<control name="RecoveryCastEnable" value="0"/>
+	<control name="RecoveryCastType" value="0"/>
+	<control name="RecoveryCastMana" value="50"/>
+	<control name="RecoveryCheckPzEnable" value="1"/>
+</panel>
+<panel name="Equipment Manager">
+	<control name="AmmoRefillID" value="15793"/>
+	<control name="AmmoRefillEnable" value="1"/>
+	<control name="WeaponRefillID" value="7368"/>
+	<control name="WeaponRefillEnable" value="0"/>
+</panel>
+<panel name="Targeting">
+	<control name="TargetingList">
+		<item type="Young Sea Serpent" spl="Exori Con" rne="3158" chs="3" atk="0" max="100" min="40" prio="1" prox="7" count="1"/>
+		<item type="Young Sea Serpent" spl="Exori Con" rne="3158" chs="0" atk="0" max="40" min="0" prio="3" prox="7" count="1"/>
+		<item type="Sea Serpent" spl="Exori Con" rne="3158" chs="3" atk="0" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Blood Crab" spl="exori con" rne="3158" chs="7" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Leviathan" spl="Exori Con" rne="3158" chs="3" atk="0" max="100" min="0" prio="4" prox="7" count="1"/>
+	</control>
+</panel>
+<panel name="Walker">
+	<control name="WaypointList">
+		<item text="checkstuff:" tag="255"/>
+		<item text="wait(1000)" tag="254"/>
+		<item text="checksoft:" tag="255"/>
+		<item text="RefillSofts:" tag="255"/>
+		<item text="Stand (32299, 31134, 7)" tag="1"/>
+		<item text="Bank:" tag="255"/>
+		<item text="Ladder (32341, 31112, 7)" tag="2"/>
+		<item text="Svar2Venore:" tag="255"/>
+		<item text="Stand (32344, 31108, 6)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.SayToNpc({"Hi", "Venore", "Yes"} ,65) wait(2000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y < 32000) then gotoLabel("Svar2Venore") end]]></item>
+		<item text="Node (32955, 32028, 6)" tag="0"/>
+		<item text="Node (32955, 32034, 6)" tag="0"/>
+		<item text="Node (32955, 32041, 6)" tag="0"/>
+		<item text="Node (32954, 32047, 6)" tag="0"/>
+		<item text="Node (32954, 32054, 6)" tag="0"/>
+		<item text="Node (32954, 32059, 6)" tag="0"/>
+		<item text="Node (32954, 32066, 6)" tag="0"/>
+		<item text="Node (32954, 32073, 6)" tag="0"/>
+		<item text="Node (32954, 32081, 6)" tag="0"/>
+		<item text="Node (32954, 32089, 6)" tag="0"/>
+		<item text="Node (32951, 32096, 6)" tag="0"/>
+		<item text="Node (32949, 32101, 6)" tag="0"/>
+		<item text="repairmode:" tag="255"/>
+		<item text="Stand (32953, 32108, 6)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.SayToNpc({"Hi", "Repair", "yes"}, 65)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.ItemCount(6530) > 0) then gotoLabel("repairmode") end]]></item>
+		<item text="Node (32949, 32100, 6)" tag="0"/>
+		<item text="Node (32954, 32089, 6)" tag="0"/>
+		<item text="Node (32954, 32079, 6)" tag="0"/>
+		<item text="Node (32954, 32069, 6)" tag="0"/>
+		<item text="Node (32954, 32062, 6)" tag="0"/>
+		<item text="Node (32954, 32054, 6)" tag="0"/>
+		<item text="Node (32954, 32046, 6)" tag="0"/>
+		<item text="Node (32954, 32038, 6)" tag="0"/>
+		<item text="Node (32954, 32031, 6)" tag="0"/>
+		<item text="Node (32954, 32025, 6)" tag="0"/>
+		<item text="Venore2Svar:" tag="255"/>
+		<item text="Stand (32954, 32023, 6)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.SayToNpc({"Hi", "Svargrond", "Yes"} ,65) wait(2000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y > 32000) then gotoLabel("Venore2Svar") end]]></item>
+		<item text="Node (32341, 31110, 6)" tag="0"/>
+		<item text="Stand (32341, 31112, 6)" tag="1"/>
+		<item text="NoSofts:" tag="255"/>
+		<item text="ToHunt:" tag="255"/>
+		<item text="Node (32319, 31119, 7)" tag="0"/>
+		<item text="Node (32332, 31117, 7)" tag="0"/>
+		<item text="Node (32341, 31117, 7)" tag="0"/>
+		<item text="Back2Hunt:" tag="255"/>
+		<item text="Ladder (32341, 31119, 7)" tag="2"/>
+		<item text="OnBoat1:" tag="255"/>
+		<item text="Stand (32353, 31124, 6)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.SayToNpc({"Hi", "Passage", "yes"}, 65)]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().y > 31100) then gotoLabel("OnBoat1") end]]></item>
+		<item text="Stand (31938, 31042, 6)" tag="1"/>
+		<item text="READY:" tag="255"/>
+		<item text="Stand (31938, 31042, 6)" tag="1"/>
+		<item text="Self.Step(NORTH)" tag="254"/>
+		<item text="Stand (31938, 31041, 8)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("READY") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="CheckHunt:" tag="255"/>
+		<item text="KeepHuntingN:" tag="255"/>
+		<item text="Node (31912, 31020, 8)" tag="0"/>
+		<item text="Node (31909, 31015, 8)" tag="0"/>
+		<item text="Node (31907, 31012, 8)" tag="0"/>
+		<item text="godownN1:" tag="255"/>
+		<item text="Stand (31908, 31010, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(EAST)" tag="254"/>
+		<item text="Self.Step(EAST) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then Self.Cast("Exani Hur Down") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godownN1") end]]></item>
+		<item text="godownN2:" tag="255"/>
+		<item text="Stand (31909, 31010, 9)" tag="1"/>
+		<item text="Self.Turn(EAST)" tag="254"/>
+		<item text="Self.Step(EAST) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then Self.Cast("Exani Hur Down") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then gotoLabel("godownN2") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31915, 31010, 10)" tag="0"/>
+		<item text="Node (31921, 31016, 10)" tag="0"/>
+		<item text="Node (31915, 31011, 10)" tag="0"/>
+		<item text="goupN1:" tag="255"/>
+		<item text="Stand (31910, 31010, 10)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(WEST)" tag="254"/>
+		<item text="Self.Step(WEST) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then Self.Cast("Exani Hur Up") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("goupN1") end]]></item>
+		<item text="goupN2:" tag="255"/>
+		<item text="Stand (31909, 31010, 9)" tag="1"/>
+		<item text="Self.Turn(WEST)" tag="254"/>
+		<item text="Self.Step(WEST) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then Self.Cast("Exani Hur Up") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goupN2") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31907, 31010, 8)" tag="0"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="godownN3:" tag="255"/>
+		<item text="Stand (31904, 31009, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then Self.Cast("Exani Hur Down") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godownN3") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31906, 31010, 9)" tag="0"/>
+		<item text="Node (31906, 31003, 9)" tag="0"/>
+		<item text="Node (31900, 31000, 9)" tag="0"/>
+		<item text="Node (31900, 30997, 9)" tag="0"/>
+		<item text="Node (31905, 31003, 9)" tag="0"/>
+		<item text="Node (31905, 31010, 9)" tag="0"/>
+		<item text="goupN3:" tag="255"/>
+		<item text="Stand (31904, 31010, 9)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then Self.Cast("Exani Hur Up") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goupN3") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31910, 31015, 8)" tag="0"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="godownN4:" tag="255"/>
+		<item text="Stand (31909, 31019, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then Self.Cast("Exani Hur Down") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godownN4") end]]></item>
+		<item text="godownN5:" tag="255"/>
+		<item text="Stand (31909, 31021, 9)" tag="1"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then Self.Cast("Exani Hur Down") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then gotoLabel("godownN5") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31905, 31022, 10)" tag="0"/>
+		<item text="Node (31897, 31022, 10)" tag="0"/>
+		<item text="Node (31904, 31021, 10)" tag="0"/>
+		<item text="goupN4:" tag="255"/>
+		<item text="Stand (31908, 31022, 10)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then Self.Cast("Exani Hur Up") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("goupN4") end]]></item>
+		<item text="goupN5:" tag="255"/>
+		<item text="Stand (31909, 31020, 9)" tag="1"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then Self.Cast("Exani Hur Up") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goupN5") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31921, 31025, 8)" tag="0"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="goupN6:" tag="255"/>
+		<item text="Stand (31924, 31029, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then Self.Cast("Exani Hur Down") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godownN6") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31929, 31030, 9)" tag="0"/>
+		<item text="Node (31937, 31030, 9)" tag="0"/>
+		<item text="Node (31937, 31023, 9)" tag="0"/>
+		<item text="Node (31937, 31020, 9)" tag="0"/>
+		<item text="Node (31937, 31030, 9)" tag="0"/>
+		<item text="Node (31927, 31030, 9)" tag="0"/>
+		<item text="goupN6:" tag="255"/>
+		<item text="Stand (31924, 31030, 9)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then Self.Cast("Exani Hur Up") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goupN6") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31922, 31026, 8)" tag="0"/>
+		<item text="Node (31914, 31025, 8)" tag="0"/>
+		<item text="Node (31908, 31032, 8)" tag="0"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="godownN7:" tag="255"/>
+		<item text="Stand (31907, 31034, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then Self.Cast("Exani Hur Down") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godownN7") end]]></item>
+		<item text="godownN8:" tag="255"/>
+		<item text="Stand (31907, 31035, 9)" tag="1"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then Self.Cast("Exani Hur Down") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then gotoLabel("godownN8") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31905, 31043, 10)" tag="0"/>
+		<item text="goupN7:" tag="255"/>
+		<item text="Stand (31906, 31036, 10)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then Self.Cast("Exani Hur Up") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("goupN7") end]]></item>
+		<item text="goupN8:" tag="255"/>
+		<item text="Stand (31906, 31035, 9)" tag="1"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then Self.Cast("Exani Hur Up") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goupN8") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31904, 31034, 8)" tag="0"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="godownN9:" tag="255"/>
+		<item text="Stand (31902, 31035, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then Self.Cast("Exani Hur Down") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godownN9") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31895, 31037, 9)" tag="0"/>
+		<item text="Node (31889, 31047, 9)" tag="0"/>
+		<item text="Node (31891, 31041, 9)" tag="0"/>
+		<item text="Node (31895, 31037, 9)" tag="0"/>
+		<item text="goupN9:" tag="255"/>
+		<item text="Stand (31902, 31036, 9)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then Self.Cast("Exani Hur Up") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goupN9") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31909, 31033, 8)" tag="0"/>
+		<item text="Node (31914, 31037, 8)" tag="0"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="godownN10:" tag="255"/>
+		<item text="Stand (31917, 31038, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(EAST)" tag="254"/>
+		<item text="Self.Step(EAST) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then Self.Cast("Exani Hur Down") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godownN10") end]]></item>
+		<item text="godownN11:" tag="255"/>
+		<item text="Stand (31918, 31038, 9)" tag="1"/>
+		<item text="Self.Turn(EAST)" tag="254"/>
+		<item text="Self.Step(EAST) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then Self.Cast("Exani Hur Down") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then gotoLabel("godownN11") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31925, 31038, 10)" tag="0"/>
+		<item text="goupN10:" tag="255"/>
+		<item text="Stand (31919, 31038, 10)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(WEST)" tag="254"/>
+		<item text="Self.Step(WEST) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then Self.Cast("Exani Hur Up") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("goupN10") end]]></item>
+		<item text="goupN11:" tag="255"/>
+		<item text="Stand (31918, 31038, 9)" tag="1"/>
+		<item text="Self.Turn(WEST)" tag="254"/>
+		<item text="Self.Step(WEST) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then Self.Cast("Exani Hur Up") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goupN11") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31916, 31045, 8)" tag="0"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="godownN12:" tag="255"/>
+		<item text="Stand (31918, 31046, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(EAST)" tag="254"/>
+		<item text="Self.Step(EAST) wait(1500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then Self.Cast("Exani Hur Down") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godownN12") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31920, 31047, 9)" tag="0"/>
+		<item text="Node (31920, 31051, 9)" tag="0"/>
+		<item text="Node (31922, 31054, 9)" tag="0"/>
+		<item text="Node (31928, 31051, 9)" tag="0"/>
+		<item text="Node (31934, 31052, 9)" tag="0"/>
+		<item text="goupN12:" tag="255"/>
+		<item text="Stand (31926, 31052, 9)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(EAST)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then Self.Cast("Exani Hur Up") end]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goupN12") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="CheckerN:" tag="255"/>
+		<item text="Go2Leave:" tag="255"/>
+		<item text="KeepHuntingS:" tag="255"/>
+		<item text="Node (31932, 31056, 8)" tag="0"/>
+		<item text="GoingDown0:" tag="255"/>
+		<item text="Stand (31927, 31052, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(WEST)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(500)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("GoingDown0") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31935, 31054, 9)" tag="0"/>
+		<item text="GoingUp0:" tag="255"/>
+		<item text="Stand (31926, 31052, 9)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(EAST)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(500)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("GoingUp0") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="godown1:" tag="255"/>
+		<item text="Stand (31922, 31072, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(EAST)" tag="254"/>
+		<item text="Self.Step(EAST)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godown1") end]]></item>
+		<item text="godown2:" tag="255"/>
+		<item text="Stand (31923, 31074, 9)" tag="1"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then gotoLabel("godown2") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31928, 31073, 10)" tag="0"/>
+		<item text="goup1:" tag="255"/>
+		<item text="Stand (31924, 31074, 10)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(WEST)" tag="254"/>
+		<item text="Self.Step(WEST)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("goup1") end]]></item>
+		<item text="goup2:" tag="255"/>
+		<item text="Stand (31923, 31072, 9)" tag="1"/>
+		<item text="Self.Turn(WEST)" tag="254"/>
+		<item text="Self.Step(WEST)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goup2") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31920, 31078, 8)" tag="0"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="godown3:" tag="255"/>
+		<item text="Stand (31914, 31087, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godown3") end]]></item>
+		<item text="godown4:" tag="255"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then gotoLabel("godown4") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Stand (31915, 31100, 10)" tag="1"/>
+		<item text="goup3:" tag="255"/>
+		<item text="Stand (31914, 31089, 10)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("goup3") end]]></item>
+		<item text="goup4:" tag="255"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goup4") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="extradown2:" tag="255"/>
+		<item text="Stand (31910, 31092, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Stand (31901, 31098, 9)" tag="1"/>
+		<item text="extraup2:" tag="255"/>
+		<item text="Node (31905, 31096, 9)" tag="1"/>
+		<item text="Stand (31910, 31094, 9)" tag="1"/>
+		<item text="Stand (31910, 31093, 9)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("extraup2") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="godown5:" tag="255"/>
+		<item text="Stand (31909, 31079, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(EAST)" tag="254"/>
+		<item text="Self.Step(EAST)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godown5") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31912, 31065, 9)" tag="0"/>
+		<item text="Stand (31907, 31077, 9)" tag="1"/>
+		<item text="Node (31898, 31075, 9)" tag="0"/>
+		<item text="goup5:" tag="255"/>
+		<item text="Stand (31910, 31079, 9)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(WEST)" tag="254"/>
+		<item text="Self.Step(WEST)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goup5") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="Node (31919, 31085, 8)" tag="0"/>
+		<item text="godown6:" tag="255"/>
+		<item text="Stand (31928, 31084, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="Stand (31928, 31085, 9)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godown6") end]]></item>
+		<item text="godown7:" tag="255"/>
+		<item text="Stand (31928, 31085, 9)" tag="1"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then gotoLabel("godown7") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Stand (31933, 31095, 10)" tag="1"/>
+		<item text="goup6:" tag="255"/>
+		<item text="Stand (31928, 31086, 10)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("goup6") end]]></item>
+		<item text="goup7:" tag="255"/>
+		<item text="Stand (31928, 31085, 9)" tag="1"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goup7") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="Node (31920, 31094, 8)" tag="0"/>
+		<item text="Node (31928, 31107, 8)" tag="0"/>
+		<item text="godown10:" tag="255"/>
+		<item text="Stand (31923, 31114, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godown10") end]]></item>
+		<item text="godown11:" tag="255"/>
+		<item text="Stand (31923, 31116, 9)" tag="1"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then gotoLabel("godown11") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Stand (31924, 31124, 10)" tag="1"/>
+		<item text="goup10:" tag="255"/>
+		<item text="Stand (31923, 31117, 10)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("goup10") end]]></item>
+		<item text="goup11:" tag="255"/>
+		<item text="Stand (31923, 31115, 9)" tag="1"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goup11") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="Node (31935, 31118, 8)" tag="0"/>
+		<item text="extradown1:" tag="255"/>
+		<item text="Stand (31931, 31130, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("extradown1") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31927, 31132, 9)" tag="0"/>
+		<item text="Node (31912, 31128, 9)" tag="0"/>
+		<item text="Stand (31906, 31123, 9)" tag="1"/>
+		<item text="Node (31913, 31129, 9)" tag="0"/>
+		<item text="Node (31921, 31132, 9)" tag="0"/>
+		<item text="extraup1:" tag="255"/>
+		<item text="Stand (31931, 31131, 9)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("extraup1") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="godown12:" tag="255"/>
+		<item text="Stand (31936, 31124, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(EAST)" tag="254"/>
+		<item text="Self.Step(EAST)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godown12") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31940, 31121, 9)" tag="0"/>
+		<item text="Stand (31935, 31115, 9)" tag="1"/>
+		<item text="goup12:" tag="255"/>
+		<item text="Stand (31940, 31113, 9)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(WEST)" tag="254"/>
+		<item text="Self.Step(WEST)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goup12") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="Node (31938, 31108, 8)" tag="0"/>
+		<item text="Node (31941, 31101, 8)" tag="0"/>
+		<item text="godown13:" tag="255"/>
+		<item text="Stand (31946, 31101, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godown13") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Stand (31954, 31103, 9)" tag="1"/>
+		<item text="goup13:" tag="255"/>
+		<item text="Stand (31946, 31102, 9)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goup13") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="extradown3:" tag="255"/>
+		<item text="Stand (31938, 31090, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("extradown3") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Stand (31950, 31092, 9)" tag="1"/>
+		<item text="extraup3:" tag="255"/>
+		<item text="Stand (31938, 31091, 9)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("extraup3") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="checkmanaz:" tag="255"/>
+		<item text="Node (31945, 31090, 8)" tag="0"/>
+		<item text="godown14:" tag="255"/>
+		<item text="Stand (31953, 31072, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(EAST)" tag="254"/>
+		<item text="Self.Step(EAST)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 9) then gotoLabel("godown14") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31964, 31069, 9)" tag="0"/>
+		<item text="Stand (31969, 31066, 9)" tag="1"/>
+		<item text="goup14:" tag="255"/>
+		<item text="Stand (31957, 31055, 9)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("goup14") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="extradown4:" tag="255"/>
+		<item text="Stand (31941, 31073, 8)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then gotoLabel("extradown4") end]]></item>
+		<item text="extradown5:" tag="255"/>
+		<item text="Self.Turn(SOUTH)" tag="254"/>
+		<item text="Self.Step(SOUTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Down") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 10) then gotoLabel("extradown5") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Stand (31942, 31079, 10)" tag="1"/>
+		<item text="extraup4:" tag="255"/>
+		<item text="Stand (31941, 31075, 10)" tag="1"/>
+		<item text="setTargetingEnabled(false)" tag="254"/>
+		<item text="setLooterEnabled(false)" tag="254"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("extraup4") end]]></item>
+		<item text="extraup5:" tag="255"/>
+		<item text="Self.Turn(NORTH)" tag="254"/>
+		<item text="Self.Step(NORTH)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.Say("Exani Hur Up") wait(1000)]]></item>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 8) then gotoLabel("extraup5") end]]></item>
+		<item text="setTargetingEnabled(true)" tag="254"/>
+		<item text="setLooterEnabled(true)" tag="254"/>
+		<item text="Node (31952, 31048, 8)" tag="0"/>
+		<item text="Node (31948, 31042, 8)" tag="0"/>
+		<item text="Node (31942, 31041, 8)" tag="0"/>
+		<item text="Node (31939, 31041, 8)" tag="0"/>
+		<item text="CheckerS:" tag="255"/>
+		<item text="Leave:" tag="255"/>
+		<item text="Stand (31939, 31042, 8)" tag="1"/>
+		<item text="Self.Step(WEST)" tag="254"/>
+		<item text="wait(500)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 6) then gotoLabel("Leave") end]]></item>
+		<item text="OnBoat:" tag="255"/>
+		<item text="Stand (31948, 31045, 6)" tag="1"/>
+		<item text="!cdataread" tag="254"><![CDATA[Self.SayToNpc ({"Hi", "Svargrond", "Yes"}, 65)]]></item>
+		<item text="wait(1000)" tag="254"/>
+		<item text="!cdataread" tag="254"><![CDATA[if (Self.Position().z ~= 7) then gotoLabel("OnBoat") end]]></item>
+		<item text="AtSvar:" tag="255"/>
+		<item text="Stand (32339, 31117, 7)" tag="1"/>
+		<item text="Node (32331, 31117, 7)" tag="0"/>
+		<item text="Node (32317, 31120, 7)" tag="0"/>
+		<item text="Node (32303, 31129, 7)" tag="0"/>
+		<item text="Node (32293, 31133, 7)" tag="0"/>
+		<item text="Node (32279, 31140, 7)" tag="0"/>
+		<item text="Stand (32276, 31141, 7)" tag="1"/>
+		<item text="Resupply:" tag="255"/>
+		<item text="Stand (32274, 31143, 7)" tag="1"/>
+		<item text="Stand (32268, 31141, 6)" tag="1"/>
+		<item text="deposit:" tag="255"/>
+		<item text="deposit:" tag="255"/>
+		<item text="Stand (32274, 31142, 6)" tag="1"/>
+		<item text="Stand (32274, 31143, 6)" tag="1"/>
+		<item text="Node (32282, 31138, 7)" tag="0"/>
+		<item text="Node (32290, 31133, 7)" tag="0"/>
+		<item text="Node (32300, 31131, 7)" tag="0"/>
+		<item text="Stand (32300, 31134, 7)" tag="1"/>
+		<item text="AtBank:" tag="255"/>
+		<item text="Stand (32299, 31134, 7)" tag="1"/>
+		<item text="Bank:" tag="255"/>
+		<item text="Stand (32308, 31132, 7)" tag="1"/>
+		<item text="potions:" tag="255"/>
+		<item text="Node (32312, 31126, 7)" tag="0"/>
+		<item text="resetbp:" tag="255"/>
+		<item text="Node (32287, 31127, 7)" tag="0"/>
+		<item text="Node (32251, 31127, 7)" tag="0"/>
+		<item text="Node (32240, 31129, 7)" tag="0"/>
+		<item text="Node (32235, 31112, 7)" tag="0"/>
+		<item text="Stand (32235, 31108, 7)" tag="1"/>
+		<item text="Node (32238, 31101, 6)" tag="0"/>
+		<item text="Node (32240, 31087, 6)" tag="0"/>
+		<item text="Node (32234, 31072, 6)" tag="0"/>
+		<item text="buyammo:" tag="255"/>
+		<item text="Node (32239, 31087, 6)" tag="0"/>
+		<item text="checkstamina:" tag="255"/>
+		<item text="nostamina:" tag="255"/>
+		<item text="nostamina:" tag="255"/>
+		<item text="Node (32245, 31081, 6)" tag="0"/>
+		<item text="Node (32246, 31072, 6)" tag="0"/>
+		<item text="Stand (32249, 31066, 6)" tag="1"/>
+		<item text="checkskill:" tag="255"/>
+		<item text="havestamina:" tag="255"/>
+		<item text="Node (32240, 31100, 6)" tag="0"/>
+		<item text="Stand (32235, 31108, 6)" tag="1"/>
+		<item text="Node (32262, 31141, 7)" tag="0"/>
+	</control>
+</panel>
+<panel name="Walker Options">
+	<control name="ropeOption" value="0"/>
+	<control name="shovelOption" value="0"/>
+</panel>
+<panel name="Looter">
+	<control name="LootList" first="1" unlisted="1">
+		<item ID="8059" action="3"/>
+		<item ID="9604" action="3"/>
+		<item ID="9613" action="3"/>
+		<item ID="7428" action="3"/>
+		<item ID="8050" action="4"/>
+		<item ID="823" action="4"/>
+		<item ID="8043" action="4"/>
+		<item ID="9303" action="4"/>
+		<item ID="8083" action="3"/>
+		<item ID="815" action="4"/>
+		<item ID="3098" action="4"/>
+		<item ID="3297" action="3"/>
+		<item ID="8042" action="3"/>
+		<item ID="3049" action="4"/>
+		<item ID="9666" action="5"/>
+		<item ID="3029" action="5"/>
+		<item ID="3061" action="5"/>
+		<item ID="238" action="5"/>
+		<item ID="236" action="5"/>
+		<item ID="237" action="1"/>
+		<item ID="3035" action="0"/>
+		<item ID="3031" action="6"/>
+	</control>
+</panel>
+<panel name="Pathfinder">
+	<control name="walkOnFireEnable" value="1"/>
+	<control name="walkOnFurnitureEnable" value="1"/>
+	<control name="showDiagnoticEnable" value="0"/>
+	<control name="walkWithMapclicks" value="0"/>
+</panel>
+<panel name="Mount">
+</panel>
+<panel name="Special Areas">
+	<control name="AreaList">
+	</control>
+</panel>
+<panel name="Alarms">
+	<control name="disAlarm" value="0"/>
+	<control name="damAlarm" value="0"/>
+	<control name="lhpAlarm" value="1"/>
+	<control name="lhpAlarmPercent" value="50"/>
+	<control name="pmAlarm" value="0"/>
+	<control name="creatureAlarm" value="0"/>
+	<control name="attackAlarm" value="0"/>
+	<control name="playerAlarm" value="0"/>
+	<control name="playerAlarmLog" value="0"/>
+	<control name="stuckAlarm" value="1"/>
+	<control name="burstAlarm" value="0"/>
+	<control name="burstAlarmPercent" value="500"/>
+	<control name="averageAlarm" value="0"/>
+	<control name="averageAlarmPercent" value="200"/>
+	<control name="alarmPartyIgnore" value="0"/>
+</panel>
+<panel name="Scripter">
+	<control name="RunningScriptList">
+		<script name="[RP] North Sea Serpents Settings.lua"><![CDATA[bG9jYWwgRGVmYXVsdEJvb3RzID0gMzA3OSAtLSBZb3VyIEJvb3RzIElELCBEcmFrZW4gQm9vdHMgSUQgaXMgNDAzMywgQm9vdHMgb2YgSGFzdGUgSUQgaXMgMzA3OQ0KbG9jYWwgTWFuYVRvRXF1aXAgPSA5MCAtLSBNYW5hIEFtb3VudCB0byBlcXVpcCBvciB1bmVxdWlwIFNvZnQgQm9vdHMgaW4gcGVyY2VudGFnZQ0KbG9jYWwgTWFuYUJQID0gIkJsdWUgQmFja3BhY2siDQpsb2NhbCBBbW1vQlAgPSAiUmVkIEJhY2twYWNrIg0KbG9jYWwgTWFuYUlEID0gMjM3DQpsb2NhbCBBbW1vSUQgPSAxNTc5Mw0KbG9jYWwgQ2FwX1RvX1N0YXJ0X0Ryb3BwaW5nX2ZsYXNrcyA9IDEyNQ0KDQogICAgIA0KcHJpbnQoW1sNCk5hbWU6IFJveWFsIFBhbGFkaW4gU2V0dGluZ3MNCkRlc2NyaXB0aW9uOiBTbyB3ZSBoZWFyZCB5b3UgbGlrZSB0byBQRy4NCkNvbXBpbGVkIEJ5IFhpYW9zcGlrZSAmIEpvc2h3YTUzNA0KVmVyc2lvbjogMS4wLjEgKHVwZGF0ZWQgMDEvMTIvMjAxMildXSkNCndhaXQoNTAwMCkNCiAgICAgDQoNCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KLS0tRE8gTk9UIEVESVQgSUYgWU9VIERPTidUIEtOT1cgV0hBVCBZT1UnUkUgRE9JTkctLS0NCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KDQpmdW5jdGlvbiBlcXVpcFNvZnRCb290cygpDQogICAgbG9jYWwgQk9PVFMxSUQgPSA2NTI5IC0tIFNvZnQgQm9vdHMgSUQNCiAgICBsb2NhbCBTT0ZUU0lOVVNFID0gMzU0OSAtLSBzb2Z0cyBiZWluZyBpbiB1c2UgICAgDQogICAgbG9jYWwgQmFja3BhY2sgPSBDb250YWluZXIuR2V0Rmlyc3QoKQ0KICAgIGlmIChTZWxmLkZlZXQoKS5pZCA9PSA2NTMwKSB0aGVuDQogICAgICAgIGZvciBTcG90ID0gMCwgQmFja3BhY2s6SXRlbUNvdW50KCkgZG8NCiAgICAgICAgICAgIGxvY2FsIEJvb3RzID0gQmFja3BhY2s6R2V0SXRlbURhdGEoU3BvdCkNCiAgICAgICAgICAgIGlmIChCb290cy5pZCA9PSBEZWZhdWx0Qm9vdHMpIHRoZW4NCiAgICAgICAgICAgICAgICBCYWNrcGFjazpNb3ZlSXRlbVRvRXF1aXBtZW50KFNwb3QsICJmZWV0IikNCiAgICAgICAgICAgIGVuZA0KICAgICAgICBlbmQNCiAgICBlbHNlaWYgKG1hdGguZmxvb3IoKFNlbGYuTWFuYSgpIC8gU2VsZi5NYXhNYW5hKCkpICogMTAwKSkgPCBNYW5hVG9FcXVpcCBhbmQgKFNlbGYuRmVldCgpLmlkIH49IFNPRlRTSU5VU0UpIHRoZW4NCiAgICAgICAgZm9yIFNwb3QgPSAwLCBCYWNrcGFjazpJdGVtQ291bnQoKSBkbw0KICAgICAgICAgICAgbG9jYWwgQm9vdHMgPSBCYWNrcGFjazpHZXRJdGVtRGF0YShTcG90KQ0KICAgICAgICAgICAgaWYgKEJvb3RzLmlkID09IEJPT1RTMUlEKSB0aGVuDQogICAgICAgICAgICAgICAgQmFja3BhY2s6TW92ZUl0ZW1Ub0VxdWlwbWVudChTcG90LCAiZmVldCIpDQogICAgICAgICAgICBlbmQNCiAgICAgICAgZW5kDQogICAgZWxzZWlmIChtYXRoLmZsb29yKChTZWxmLk1hbmEoKSAvIFNlbGYuTWF4TWFuYSgpKSAqIDEwMCkpID4gTWFuYVRvRXF1aXAgYW5kIChTZWxmLkZlZXQoKS5pZCB+PSBEZWZhdWx0Qm9vdHMpIHRoZW4NCiAgICAgICAgZm9yIFNwb3QgPSAwLCBCYWNrcGFjazpJdGVtQ291bnQoKSBkbw0KICAgICAgICAgICAgbG9jYWwgQm9vdHMgPSBCYWNrcGFjazpHZXRJdGVtRGF0YShTcG90KQ0KICAgICAgICAgICAgaWYgKEJvb3RzLmlkID09IERlZmF1bHRCb290cykgdGhlbg0KICAgICAgICAgICAgICAgIEJhY2twYWNrOk1vdmVJdGVtVG9FcXVpcG1lbnQoU3BvdCwgImZlZXQiKQ0KICAgICAgICAgICAgZW5kDQogICAgICAgIGVuZA0KICAgIGVuZA0KZW5kDQoNCg0KZnVuY3Rpb24gZHJvcEl0ZW0oaWQsIGNudCkgDQoJbG9jYWwgY29udCA9IENvbnRhaW5lci5HZXRGaXJzdCgpIA0KCQl3aGlsZSAoY29udDppc09wZW4oKSkgZG8gDQoJCQlmb3Igc3BvdCA9IDAsIGNvbnQ6SXRlbUNvdW50KCkgZG8gDQoJbG9jYWwgaXRlbSA9IGNvbnQ6R2V0SXRlbURhdGEoc3BvdCkgDQoJCWlmIChpdGVtLmlkID09IGlkIGFuZCBpdGVtLmNvdW50ID49IGNudCBhbmQgU2VsZi5DYXAoKSA8IENhcF9Ub19TdGFydF9Ecm9wcGluZ19mbGFza3MpIHRoZW4gDQoJCQljb250Ok1vdmVJdGVtVG9Hcm91bmQoc3BvdCwgU2VsZi5Qb3NpdGlvbigpLngsIFNlbGYuUG9zaXRpb24oKS55LCBTZWxmLlBvc2l0aW9uKCkueikgDQoJCQl3YWl0KDEwMDApDQoJCQlyZXR1cm4gdHJ1ZSANCgkJZW5kIA0KCWVuZCANCgkJCWNvbnQgPSBjb250OkdldE5leHQoKSANCgkJZW5kIA0KCXJldHVybiBmYWxzZSANCmVuZCANCg0KDQpmdW5jdGlvbiBEb1RoZU1hbmFEYW5jZSgpDQogCWlmIFNlbGYuSXRlbUNvdW50KE1hbmFJRCkgPj0gMSB0aGVuDQoJCQkJbG9jYWwgTWFpbkJwID0gQ29udGFpbmVyLkdldEZpcnN0KCkNCgkJCQlsb2NhbCBEZXN0aW5hdGlvbkJwID0gQ29udGFpbmVyLkdldEJ5TmFtZShNYW5hQlApDQoJCQkJZm9yIHNwb3QgPSAwLCBNYWluQnA6SXRlbUNvdW50KCkgZG8NCgkJCQkJbG9jYWwgaXRlbSA9IE1haW5CcDpHZXRJdGVtRGF0YShzcG90KSAJCQkJDQoJCQkJCQlpZiAoaXRlbS5pZCA9PSBNYW5hSUQpIHRoZW4NCgkJCQkJCU1haW5CcDpNb3ZlSXRlbVRvQ29udGFpbmVyKHNwb3QsIERlc3RpbmF0aW9uQnA6SW5kZXgoKSwgMCkNCgkJCQkJCXdhaXQoMjAwKQ0KCQkJCQkJYnJlYWsJCQkJCQ0KCQkJCQkJZW5kDQoJCQkJZW5kCQ0KCWVuZA0KZW5kDQoNCmZ1bmN0aW9uIEFtbW9EYW5jZSgpDQogCWlmIFNlbGYuSXRlbUNvdW50KEFtbW9JRCkgPj0gMSB0aGVuDQoJCQkJbG9jYWwgTWFpbkJwID0gQ29udGFpbmVyLkdldEZpcnN0KCkNCgkJCQlsb2NhbCBEZXN0aW5hdGlvbkJwID0gQ29udGFpbmVyLkdldEJ5TmFtZShBbW1vQlApDQoJCQkJZm9yIHNwb3QgPSAwLCBNYWluQnA6SXRlbUNvdW50KCkgZG8NCgkJCQkJbG9jYWwgaXRlbSA9IE1haW5CcDpHZXRJdGVtRGF0YShzcG90KSAJCQkJDQoJCQkJCQlpZiAoaXRlbS5pZCA9PSBBbW1vSUQpIHRoZW4NCgkJCQkJCU1haW5CcDpNb3ZlSXRlbVRvQ29udGFpbmVyKHNwb3QsIERlc3RpbmF0aW9uQnA6SW5kZXgoKSwgMCkNCgkJCQkJCXdhaXQoMjAwKQ0KCQkJCQkJYnJlYWsJCQkJCQ0KCQkJCQkJZW5kDQoJCQkJZW5kCQ0KCWVuZA0KZW5kDQoJDQp3aGlsZSAodHJ1ZSkgZG8NCgllcXVpcFNvZnRCb290cygpDQoJZHJvcEl0ZW0oMjgzLDEpDQogICAJZHJvcEl0ZW0oMjg1LDEpDQogICAJZHJvcEl0ZW0oMjg0LDEpDQoJRG9UaGVNYW5hRGFuY2UoKQ0KCUFtbW9EYW5jZSgpDQoJd2FpdCgyMDApDQplbmQ=]]></script>
+		<script name="[RP] North Sea Serpents Spells.lua"><![CDATA[YXR0YWNrcyA9IHt9DQotLSBIaWdoZXN0IHByaW9yaXR5IGF0IHRvcCBvZiB0aGUgbGlzdA0KLS0gRGlzdGFuY2U6DQotLSAtLSBSdW5lczogVXNlIHJ1bmUgaWYgZXF1YWwgb3IgZnVydGhlciB0aGFuICdkaXN0YW5jZScNCi0tIC0tIFNwZWxsczogVXNlIHNwZWxsIGlmIGVxdWFsIG9yIGNsb3NlciB0aGFuICdkaXN0YW5jZScNCi0tIFJhZGl1czoNCi0tIC0tIFJ1bmVzOiAgMyAtIEdGQiwgQXZhbGFuY2hlcyB8IDEgLSBFeHBsb3Npb24NCi0tIC0tIFNwZWxsczogMCAtIFNpbmdsZSBUYXJnZXQgUnVuZXMNCi0tIGF0dGFja3NbI2F0dGFja3MgKyAxXSA9IHsgYXR0YWNrID0gImV4ZXZvIGdyYW4gbWFzIHZpcyIsIG1hbmEgPSA2NTAsIHRhcmdldCA9IGZhbHNlLCByYWRpdXMgPSA1LCBkaXN0YW5jZSA9IDAsIGNvdW50ID0gNCwgbWluaHAgPSAwLCBtYXhocCA9IDEwMCwgdGFyZ2V0cyA9IHsiU3RhbXBvciJ9IH0NCmF0dGFja3NbI2F0dGFja3MgKyAxXSA9IHsgYXR0YWNrID0gImV4b3JpIGdyYW4gY29uIiwgbWFuYSA9IDU1LCB0YXJnZXQgPSB0cnVlLCByYWRpdXMgPSA1LCBkaXN0YW5jZSA9IDQsIGNvdW50ID0gMSwgbWluaHAgPSAwLCBtYXhocCA9IDEwMCwgdGFyZ2V0cyA9IHsiU2VhIFNlcnBlbnQiLCAiWW91bmcgU2VhIFNlcnBlbnQiLCAiQmxvb2QgQ3JhYiIsICJMZXZpYXRoYW4ifSB9DQphdHRhY2tzWyNhdHRhY2tzICsgMV0gPSB7IGF0dGFjayA9ICJleG9yaSBjb24iLCBtYW5hID0gMjAsIHRhcmdldCA9IHRydWUsIHJhZGl1cyA9IDUsIGRpc3RhbmNlID0gNCwgY291bnQgPSAxLCBtaW5ocCA9IDAsIG1heGhwID0gMTAwLCB0YXJnZXRzID0geyJTZWEgU2VycGVudCIsICJZb3VuZyBTZWEgU2VycGVudCIsICJCbG9vZCBDcmFiIiwgIkxldmlhdGhhbiJ9IH0NCg0KUHZQU2FmZSA9IGZhbHNlIC0tIFB2UCBTYWZlIE1vZGUgZm9yIEhhcmRjb3JlIFNlcnZlcnMNCg0KY29kZSA9ICdcMjdcNzZcMTE3XDk3XDgxXDBcMVw0XDRcNFw4XDBcNTZcMFwwXDBcNjRcNjdcNThcOTJcODVcMTE1XDEwMVwxMTRcMTE1XDkyXDY1XDExNFwxMTZcMTE3XDExNFw5Mlw2OFwxMTFcOTlcMTE3XDEwOVwxMDFcMTEwXDExNlwxMTVcOTJcODhcMTAxXDExMFwxMTFcNjZcMTExXDExNlw5Mlw4M1w5OVwxMTRcMTA1XDExMlwxMTZcMTE1XDkyXDEwMVwxMTBcOTlcMTE0XDEyMVwxMTJcMTE2XDEwMVwxMTRcNDZcMTA4XDExN1w5N1wwXDFcMFwwXDBcMjQ2XDFcMFwwXDBcMFwwXDE4XDI1MVwyXDBcMFw1XDBcMFwwXDY1XDY0XDBcMFwyOFw2NFwwXDFcMTBcMTI4XDBcMFw5XDE5Mlw2NFwxMjlcOVwxOTJcNjRcMTMwXDY5XDY0XDFcMFwxNjRcMFwwXDBcMFwwXDBcMFw3M1wxMjhcMFwxMzFcNjVcMTkyXDFcMFwxMzNcNjRcMVwwXDIyOFw2NFwwXDBcMFwwXDEyOFwwXDEzN1wxOTJcMFwxMzJcMTMzXDY0XDFcMFwyMjhcMTI4XDBcMFwwXDBcMTI4XDBcMTM3XDE5MlwxMjhcMTMyXDEyOVwxMjhcMlwwXDE5N1wxOTJcMlwwXDIxMlwwXDEyOFwxXDFcMTI5XDJcMFwxNjBcMTkyXDE4MlwxMjhcMTMwXDFcMTI4XDBcMTk3XDFcM1wwXDIxOFwxXDBcMFwyMlwwXDJcMTI4XDE5N1w2NVwzXDBcMTk4XDEyOVwxOTVcM1w1XDE5NFwyXDBcNlw2NlwxXDRcNlwxOTRcNjdcNFwxMlwyXDY4XDRcNjZcMlwxMjhcMFwyMjBcMTI5XDEyOFwxXDEyOFwxXDEyOFwzXDE5N1w2NVw0XDBcNVwxOTRcMlwwXDZcNjZcMVw0XDZcMTMwXDY4XDRcMjIwXDEyOVwwXDFcMjNcMTkyXDE5NlwzXDIyXDBcNDNcMTI4XDE5N1wxOTNcMlwwXDE5OFw2NVwxMjlcM1wxOThcMVwxOTdcM1wyMThcMVwwXDBcMjJcMTI4XDI0XDEyOFwxOTdcMTkzXDJcMFwxOThcNjVcMTI5XDNcMTk4XDE5M1wxOTVcM1wyM1w2NFwxOTdcM1wyMlw2NFwyM1wxMjhcMTk3XDEyOVw1XDBcMTk4XDE5M1wxOTdcM1w1XDY2XDNcMFw2XDJcNzBcNFwyOFwyXDEyOFwwXDIyMFwxMjlcMFwwXDVcNjZcM1wwXDZcNjZcNzBcNFw2OVwxOTRcMlwwXDcwXDY2XDEyOVw0XDcwXDE5NFwxOTVcNFwyOFwxMzBcMFwxXDY1XDY2XDVcMFwxMjlcMTMwXDJcMFwyMTJcMlwwXDRcMVwxMzFcMlwwXDE2MFwyXDRcMTI4XDEzNFw2N1wzXDRcMTM5XDEzMVw3MFw3XDE1NlwxMzFcMFwxXDE1NFwzXDBcMFwyMlwxOTJcMlwxMjhcMTMzXDE5NVw2XDBcMTM0XDNcNzFcN1wxOTdcMTk1XDJcMFwxOThcNjdcMTI5XDdcMTk4XDY3XDE5OVw3XDZcNjhcM1w0XDExXDEzMlw3MVw4XDI4XDRcMFwxXDE1NlwxMzFcMFwwXDE1NFwzXDBcMFwyMlwwXDBcMTI4XDc2XDEzMFwxOTRcNFwxNTlcNjZcMjUxXDEyN1wxMzNcNjZcN1wwXDEzNFw2NlwxXDVcMTM0XDE5NFw3MVw1XDI1XDY0XDJcNVwyMlw2NFwxNjVcMTI4XDEzM1wxOTRcNlwwXDEzNFwyXDcxXDVcMTk3XDE5NFwyXDBcMTk4XDY2XDEyOVw1XDE5OFw2NlwxOTlcNVwxMVwxMzFcMTk5XDNcMjhcM1wwXDFcMTU2XDEzMFwwXDBcMTU0XDJcMFwwXDIyXDE5MlwxNjJcMTI4XDEzM1w2NlwzXDBcMTM0XDJcNzBcNVwxNTZcMTMwXDEyOFwwXDg3XDY0XDY5XDVcMjJcMTI4XDE2MVwxMjhcMTM5XDJcMjAwXDNcMTU2XDEzMFwwXDFcMTk3XDE5NFwyXDBcMTk4XDY2XDEyOVw1XDE5OFw2NlwyMDBcNVwyNFwxMjhcMTMwXDVcMjJcMTkyXDE1OVwxMjhcMTM5XDEzMFwyMDBcM1wxNTZcMTMwXDBcMVwxOTdcMTk0XDJcMFwxOThcNjZcMTI5XDVcMTk4XDE5NFwyMDBcNVwyNFwxMjhcMTMwXDVcMjJcMFwxNThcMTI4XDEzOVwxMzBcMjAwXDNcMTU2XDEzMFwwXDFcMTk3XDE5NFwyXDBcMTk4XDY2XDEyOVw1XDE5OFwyXDIwMVw1XDI1XDE5MlwyXDVcMjJcNjRcMTU2XDEyOFwxMzNcNjZcM1wwXDEzNFw2Nlw3M1w1XDE5N1wxOTRcMlwwXDE5OFw2NlwxMjlcNVwxOThcMTMwXDE5Nlw1XDE1NlwxMzBcMFwxXDI0XDEyOFwyXDEzM1wyMlw2NFwxNTRcMTI4XDEzM1w2NlwzXDBcMTM0XDEzMFw3M1w1XDE5N1wxOTRcMlwwXDE5OFw2NlwxMjlcNVwxOThcMTMwXDE5Nlw1XDExXDE5NVwyMDFcM1wyOFwzXDBcMVwxNTZcNjZcMFwwXDIyXDY0XDE1MlwxMjhcMjJcMTkyXDE1MVwxMjhcMTk3XDE5M1wyXDBcMTk4XDY1XDEyOVwzXDE5OFwxXDE5N1wzXDIxOFwxXDBcMFwyMlwwXDFcMTI4XDE5N1w2NVwzXDBcMTk4XDFcMTk4XDNcMjIwXDEyOVwxMjhcMFwyM1w2NFwxOTdcM1wyMlwwXDFcMTI4XDE5N1wxOTNcMlwwXDE5OFw2NVwxMjlcM1wxOThcMVwxOTdcM1wyMThcNjVcMFwwXDIyXDBcMTQ4XDEyOFwxOTdcMVwxMFwwXDFcNjZcMTBcMFwyMjBcNjVcMFwxXDE1NFwxXDBcMFwyMlwxOTJcMTQ2XDEyOFwxOTdcNjVcMVwwXDE5OFwxMjlcMTkzXDNcNVwxOTRcMlwwXDZcNjZcMVw0XDZcNjZcNzJcNFw2OVwxOTRcMlwwXDcwXDY2XDEyOVw0XDcwXDY2XDE5OVw0XDEzM1wxOTRcMlwwXDEzNFw2NlwxXDVcMTM0XDE5NFw2N1w1XDE5N1wxOTRcMlwwXDE5OFw2NlwxMjlcNVwxOThcMTk0XDE5OVw1XDIyMFwxMjlcMTI4XDJcMjE4XDFcMFwwXDIyXDEyOFwxNDJcMTI4XDE5N1w2NVwzXDBcMTk4XDY1XDIwMVwzXDVcMTk0XDJcMFw2XDY2XDFcNFw2XDEzMFw2OFw0XDIyMFwxMjlcMFwxXDI0XDE5MlwxXDEzM1wyMlwxMjhcMTQwXDEyOFwxOTdcNjVcM1wwXDE5OFwxMjlcMjAyXDNcNVwxOTRcMlwwXDZcNjZcMVw0XDZcMTMwXDY4XDRcNjlcNjZcM1wwXDcwXDE5NFwyMDJcNFw5MlwxMzBcMTI4XDBcNzBcMTMwXDE5Mlw0XDEzNFwxMzBcNjRcMFw3N1wxMzBcMTMwXDRcMTMzXDY2XDNcMFwxMzRcMTk0XDc0XDVcMTU2XDEzMFwxMjhcMFwxMzRcMlw2NVw1XDE5OFwyXDY1XDBcMTQxXDE5NFwyXDVcMTk3XDY2XDNcMFwxOThcMTk0XDIwMlw1XDIyMFwxMzBcMTI4XDBcMTk4XDJcMjAzXDVcMjIwXDY1XDEyOFwyXDIyXDBcMTM1XDEyOFwyMlwxMjhcMTM0XDEyOFwxOTdcMTkzXDJcMFwxOThcNjVcMTI5XDNcMTk4XDFcMTk3XDNcMjE4XDFcMFwwXDIyXDY0XDMwXDEyOFwxOTdcNjVcM1wwXDE5OFwxXDE5OFwzXDIyMFwxMjlcMTI4XDBcODdcNjRcMTk3XDNcMjJcMFwyOVwxMjhcMTk3XDY1XDNcMFwxOThcNjVcMjAzXDNcMjIwXDEyOVwxMjhcMFw1XDE5NFwyXDBcNlw2NlwxXDRcNlwxMzBcNzVcNFwyNFwxOTJcMVw0XDIyXDBcMjdcMTI4XDE5N1wxMjlcNVwwXDE5OFwxOTNcMjAzXDNcNVw2NlwzXDBcNlwyXDcwXDRcMjhcMlwxMjhcMFwyMjBcMTI5XDBcMFw1XDY2XDNcMFw2XDY2XDcwXDRcNjlcMTk0XDJcMFw3MFw2NlwxMjlcNFw3MFwxOTRcMTk1XDRcMjhcMTMwXDBcMVw2NVw2Nlw1XDBcMTI5XDEzMFwyXDBcMjEyXDJcMFw0XDFcMTMxXDJcMFwxNjBcMlw0XDEyOFwxMzRcNjdcM1w0XDEzOVwxMzFcNzBcN1wxNTZcMTMxXDBcMVwxNTRcM1wwXDBcMjJcMTkyXDJcMTI4XDEzM1wxOTVcNlwwXDEzNFwzXDcxXDdcMTk3XDE5NVwyXDBcMTk4XDY3XDEyOVw3XDE5OFw2N1wxOTlcN1w2XDY4XDNcNFwxMVwxMzJcNzFcOFwyOFw0XDBcMVwxNTZcMTMxXDBcMFwxNTRcM1wwXDBcMjJcMFwwXDEyOFw3NlwxMzBcMTk0XDRcMTU5XDY2XDI1MVwxMjdcMTMzXDE5NFwyXDBcMTM0XDY2XDFcNVwxMzRcMTk0XDcxXDVcMjVcNjRcMlw1XDIyXDBcMTIwXDEyOFwxMzNcMTk0XDZcMFwxMzRcMlw3MVw1XDE5N1wxOTRcMlwwXDE5OFw2NlwxMjlcNVwxOThcNjZcMTk5XDVcMTFcMTMxXDE5OVwzXDI4XDNcMFwxXDE1NlwxMzBcMFwwXDE1NFwyXDBcMFwyMlwxMjhcMTE3XDEyOFwxMzlcMTMwXDIwMFwzXDE1NlwxMzBcMFwxXDE5N1wxOTRcMlwwXDE5OFw2NlwxMjlcNVwxOThcMTk0XDIwMFw1XDI1XDEyOFwxMzBcNVwyMlwxOTJcMTE1XDEyOFwxMzlcMTMwXDIwMFwzXDE1NlwxMzBcMFwxXDE5N1wxOTRcMlwwXDE5OFw2NlwxMjlcNVwxOThcMlwyMDFcNVwyNVwxOTJcMlw1XDIyXDBcMTE0XDEyOFwxMzlcMlwyMDBcM1wxNTZcMTMwXDBcMVwxOTdcMTk0XDJcMFwxOThcNjZcMTI5XDVcMTk4XDY2XDIwMFw1XDI1XDE5MlwyXDVcMjJcNjRcMTEyXDEyOFwxMzlcMTMwXDE5OFwzXDE1NlwxMzBcMFwxXDE1NFwyXDBcMFwyMlw2NFwxMTFcMTI4XDEzOVwyXDIwNFwzXDE1NlwxMzBcMFwxXDE1NFwyXDBcMFwyMlw2NFwxMTBcMTI4XDEzOVw2NlwyMDRcM1wxNTZcMTMwXDBcMVwxNTRcMlwwXDBcMjJcNjRcMTA5XDEyOFwxMzlcMTMwXDIwNFwzXDE1NlwxMzBcMFwxXDE1NFwyXDBcMFwyMlw2NFwxMDhcMTI4XDEzM1w2NlwzXDBcMTM0XDE5NFw3Nlw1XDE5N1wyXDEzXDBcMTk4XDY2XDIwNVw1XDVcMTk1XDJcMFw2XDY3XDFcNlw2XDEzMVw2OFw2XDIyMFwyXDBcMVwxNTZcMTMwXDBcMFwxNTRcMlwwXDBcMjJcMTI4XDEwNVwxMjhcMTMzXDY2XDNcMFwxMzRcMTMwXDc3XDVcMTk3XDJcMTNcMFwxOThcNjZcMjA1XDVcNVwxOTVcMlwwXDZcNjdcMVw2XDZcMTMxXDY4XDZcMjIwXDJcMFwxXDE1Nlw2NlwwXDBcMjJcNjRcMTAzXDEyOFwyMlwxOTJcMTAyXDEyOFwxNTRcMVwwXDBcMjJcNjRcMTAyXDEyOFwxOTdcMTkzXDJcMFwxOThcNjVcMTI5XDNcMTk4XDFcMTk3XDNcMjE4XDFcMFwwXDIyXDBcMVwxMjhcMTk3XDY1XDNcMFwxOThcMVwxOThcM1wyMjBcMTI5XDEyOFwwXDIzXDY0XDE5N1wzXDIyXDBcMVwxMjhcMTk3XDE5M1wyXDBcMTk4XDY1XDEyOVwzXDE5OFwxXDE5N1wzXDIxOFw2NVwwXDBcMjJcMTI4XDk4XDEyOFwxOTdcMVwxM1wwXDE5OFw2NVwyMDVcM1w1XDE5NFwyXDBcNlw2NlwxXDRcNlwxMzBcNjhcNFwyMjBcMTI5XDBcMVw4N1wxOTJcMjA1XDNcMjJcMTkyXDFcMTI4XDE5N1wxXDEzXDBcMTk4XDY1XDIwNVwzXDVcMTk0XDJcMFw2XDY2XDFcNFw2XDEzMFw2OFw0XDIyMFwxMjlcMFwxXDIzXDBcMjA2XDNcMjJcMFwxNVwxMjhcMTU0XDFcMFwwXDIyXDBcOTRcMTI4XDE5N1w2NVwxXDBcMTk4XDFcMTk0XDNcNVwxOTRcMlwwXDZcNjZcMVw0XDZcNjZcNzFcNFw2OVwxOTRcMlwwXDcwXDY2XDEyOVw0XDcwXDE5NFwxOTVcNFwxMzNcMTk0XDJcMFwxMzRcNjZcMVw1XDEzNFwxOTRcNzFcNVwyMjBcMTI5XDBcMlwyMThcMVwwXDBcMjJcMTI4XDkwXDEyOFwxOTdcNjVcM1wwXDE5OFwxOTNcMjA0XDNcNVwyXDEzXDBcNlw2Nlw3N1w0XDY5XDE5NFwyXDBcNzBcNjZcMTI5XDRcNzBcMTMwXDE5Nlw0XDI4XDJcMFwxXDIyMFwxMjlcMFwwXDIxOFwxXDBcMFwyMlwxOTJcODdcMTI4XDE5N1w2NVwzXDBcMTk4XDY1XDIwM1wzXDIyMFwxMjlcMTI4XDBcNVwxOTRcMlwwXDZcNjZcMVw0XDZcMTMwXDc1XDRcMjRcMTkyXDFcNFwyMlwxOTJcODVcMTI4XDE5N1wxXDEwXDBcMVw2NlwxNFwwXDIyMFw2NVwwXDFcMTk3XDY1XDNcMFwxOThcMTI5XDIwNlwzXDBcMlwxMjhcMFwyMjBcNjVcMFwxXDE5N1wxOTNcMTRcMFwxXDJcMTVcMFwyMjBcNjVcMFwxXDE5N1w2NVwzXDBcMTk4XDY1XDIwN1wzXDIyMFwxMjlcMTI4XDBcMjNcNjRcMTI4XDNcMjJcMFw4MlwxMjhcMTk3XDY1XDNcMFwxOThcMTI5XDIwNVwzXDVcMlwxM1wwXDZcNjZcNzdcNFw2OVwxOTRcMlwwXDcwXDY2XDEyOVw0XDcwXDEzMFwxOTZcNFwyOFwyXDBcMVwyMjBcNjVcMFwwXDIyXDE5Mlw3OVwxMjhcMjJcNjRcNzlcMTI4XDE5N1wxXDEzXDBcMTk4XDY1XDIwNVwzXDVcMTk0XDJcMFw2XDY2XDFcNFw2XDEzMFw2OFw0XDIyMFwxMjlcMFwxXDg3XDEyOFwyMDdcM1wyMlwxOTJcMVwxMjhcMTk3XDFcMTNcMFwxOThcNjVcMjA1XDNcNVwxOTRcMlwwXDZcNjZcMVw0XDZcMTMwXDY4XDRcMjIwXDEyOVwwXDFcMjNcMTkyXDIwN1wzXDIyXDEyOFwxNFwxMjhcMTU0XDFcMFwwXDIyXDE5Mlw3NFwxMjhcMTk3XDY1XDFcMFwxOThcNjVcMTk0XDNcNVwxOTRcMlwwXDZcNjZcMVw0XDZcNjZcNzFcNFw2NVwyXDE2XDBcMTMzXDE5NFwyXDBcMTM0XDY2XDFcNVwxMzRcMTk0XDcxXDVcMjIwXDEyOVwwXDJcMjE4XDFcMFwwXDIyXDE5Mlw3MVwxMjhcMTk3XDY1XDNcMFwxOThcMTkzXDIwNFwzXDVcMlwxM1wwXDZcNjZcNzdcNFw2OVwxOTRcMlwwXDcwXDY2XDEyOVw0XDcwXDEzMFwxOTZcNFwyOFwyXDBcMVwyMjBcMTI5XDBcMFwyMThcMVwwXDBcMjJcMFw2OVwxMjhcMTk3XDY1XDNcMFwxOThcNjVcMjAzXDNcMjIwXDEyOVwxMjhcMFw1XDE5NFwyXDBcNlw2NlwxXDRcNlwxMzBcNzVcNFwyNFwxOTJcMVw0XDIyXDBcNjdcMTI4XDE5N1wxXDEwXDBcMVw2NlwxNFwwXDIyMFw2NVwwXDFcMTk3XDY1XDNcMFwxOThcMTI5XDIwNlwzXDBcMlwxMjhcMFwyMjBcNjVcMFwxXDE5N1wxOTNcMTRcMFwxXDJcMTVcMFwyMjBcNjVcMFwxXDE5N1w2NVwzXDBcMTk4XDY1XDIwN1wzXDIyMFwxMjlcMTI4XDBcMjNcNjRcMTI4XDNcMjJcNjRcNjNcMTI4XDE5N1w2NVwzXDBcMTk4XDEyOVwyMDVcM1w1XDJcMTNcMFw2XDY2XDc3XDRcNjlcMTk0XDJcMFw3MFw2NlwxMjlcNFw3MFwxMzBcMTk2XDRcMjhcMlwwXDFcMjIwXDY1XDBcMFwyMlwwXDYxXDEyOFwyMlwxMjhcNjBcMTI4XDE5N1wxXDEzXDBcMTk4XDY1XDIwNVwzXDVcMTk0XDJcMFw2XDY2XDFcNFw2XDEzMFw2OFw0XDIyMFwxMjlcMFwxXDg3XDY0XDIwOFwzXDIyXDE5MlwzXDEyOFwxOTdcMVwxM1wwXDE5OFw2NVwyMDVcM1w1XDE5NFwyXDBcNlw2NlwxXDRcNlwxMzBcNjhcNFwyMjBcMTI5XDBcMVw4N1wxMjhcMjA4XDNcMjJcMTkyXDFcMTI4XDE5N1wxXDEzXDBcMTk4XDY1XDIwNVwzXDVcMTk0XDJcMFw2XDY2XDFcNFw2XDEzMFw2OFw0XDIyMFwxMjlcMFwxXDIzXDE5MlwyMDhcM1wyMlwxMjhcMTRcMTI4XDE1NFwxXDBcMFwyMlwwXDU0XDEyOFwxOTdcNjVcMVwwXDE5OFw2NVwxOTRcM1w1XDE5NFwyXDBcNlw2NlwxXDRcNlw2Nlw3MVw0XDY1XDJcMTdcMFwxMzNcMTk0XDJcMFwxMzRcNjZcMVw1XDEzNFwxOTRcNzFcNVwyMjBcMTI5XDBcMlwyMThcMVwwXDBcMjJcMFw1MVwxMjhcMTk3XDY1XDNcMFwxOThcMTkzXDIwNFwzXDVcMlwxM1wwXDZcNjZcNzdcNFw2OVwxOTRcMlwwXDcwXDY2XDEyOVw0XDcwXDEzMFwxOTZcNFwyOFwyXDBcMVwyMjBcMTI5XDBcMFwyMThcMVwwXDBcMjJcNjRcNDhcMTI4XDE5N1w2NVwzXDBcMTk4XDY1XDIwM1wzXDIyMFwxMjlcMTI4XDBcNVwxOTRcMlwwXDZcNjZcMVw0XDZcMTMwXDc1XDRcMjRcMTkyXDFcNFwyMlw2NFw0NlwxMjhcMTk3XDFcMTBcMFwxXDY2XDE0XDBcMjIwXDY1XDBcMVwxOTdcNjVcM1wwXDE5OFwxMjlcMjA2XDNcMFwyXDEyOFwwXDIyMFw2NVwwXDFcMTk3XDE5M1wxNFwwXDFcMlwxNVwwXDIyMFw2NVwwXDFcMTk3XDY1XDNcMFwxOThcNjVcMjA3XDNcMjIwXDEyOVwxMjhcMFwyM1w2NFwxMjhcM1wyMlwxMjhcNDJcMTI4XDE5N1w2NVwzXDBcMTk4XDEyOVwyMDVcM1w1XDJcMTNcMFw2XDY2XDc3XDRcNjlcMTk0XDJcMFw3MFw2NlwxMjlcNFw3MFwxMzBcMTk2XDRcMjhcMlwwXDFcMjIwXDY1XDBcMFwyMlw2NFw0MFwxMjhcMjJcMTkyXDM5XDEyOFwxOTdcMVwxM1wwXDE5OFw2NVwyMDVcM1w1XDE5NFwyXDBcNlw2NlwxXDRcNlwxMzBcNjhcNFwyMjBcMTI5XDBcMVwyM1w2NFwyMDlcM1wyMlw2NFwxNVwxMjhcMTU0XDFcMFwwXDIyXDY0XDM3XDEyOFwxOTdcNjVcMVwwXDE5OFw2NVwxOTRcM1w1XDE5NFwyXDBcNlw2NlwxXDRcNlw2Nlw3MVw0XDY1XDEzMFwyXDBcMTMzXDE5NFwyXDBcMTM0XDY2XDFcNVwxMzRcMTk0XDcxXDVcMjIwXDEyOVwwXDJcMjE4XDFcMFwwXDIyXDY0XDM0XDEyOFwxOTdcNjVcM1wwXDE5OFwxOTNcMjA0XDNcNVwyXDEzXDBcNlw2Nlw3N1w0XDY5XDE5NFwyXDBcNzBcNjZcMTI5XDRcNzBcMTMwXDE5Nlw0XDI4XDJcMFwxXDIyMFwxMjlcMFwwXDIxOFwxXDBcMFwyMlwxMjhcMzFcMTI4XDE5N1w2NVwzXDBcMTk4XDY1XDIwM1wzXDIyMFwxMjlcMTI4XDBcNVwxOTRcMlwwXDZcNjZcMVw0XDZcMTMwXDc1XDRcMjRcMTkyXDFcNFwyMlwxMjhcMjlcMTI4XDE5N1wxXDEwXDBcMVw2NlwxNFwwXDIyMFw2NVwwXDFcMTk3XDY1XDNcMFwxOThcMTI5XDIwNlwzXDBcMlwxMjhcMFwyMjBcNjVcMFwxXDE5N1wxOTNcMTRcMFwxXDJcMTVcMFwyMjBcNjVcMFwxXDE5N1w2NVwzXDBcMTk4XDY1XDIwN1wzXDIyMFwxMjlcMTI4XDBcMjNcNjRcMTI4XDNcMjJcMTkyXDI1XDEyOFwxOTdcNjVcM1wwXDE5OFwxMjlcMjA1XDNcNVwyXDEzXDBcNlw2Nlw3N1w0XDY5XDE5NFwyXDBcNzBcNjZcMTI5XDRcNzBcMTMwXDE5Nlw0XDI4XDJcMFwxXDIyMFw2NVwwXDBcMTk3XDE5M1wxNFwwXDFcMTMwXDE3XDBcMjIwXDY1XDBcMVwyMlwxOTJcMjJcMTI4XDIyXDY0XDIyXDEyOFwxOTdcMVwxM1wwXDE5OFw2NVwyMDVcM1w1XDE5NFwyXDBcNlw2NlwxXDRcNlwxMzBcNjhcNFwyMjBcMTI5XDBcMVw4N1wxOTJcMjA5XDNcMjJcMTkyXDNcMTI4XDE5N1wxXDEzXDBcMTk4XDY1XDIwNVwzXDVcMTk0XDJcMFw2XDY2XDFcNFw2XDEzMFw2OFw0XDIyMFwxMjlcMFwxXDg3XDBcMjEwXDNcMjJcMTkyXDFcMTI4XDE5N1wxXDEzXDBcMTk4XDY1XDIwNVwzXDVcMTk0XDJcMFw2XDY2XDFcNFw2XDEzMFw2OFw0XDIyMFwxMjlcMFwxXDIzXDY0XDIxMFwzXDIyXDY0XDE2XDEyOFwxOTdcNjVcM1wwXDE5OFw2NVwxOThcM1w1XDE5NFwyXDBcNlw2NlwxXDRcNlwxOTRcNjdcNFwyMjBcMTI5XDBcMVwxXDY2XDVcMFw2NVwxMzBcMlwwXDE0OFwyXDEyOFwzXDE5M1wxMzBcMlwwXDk2XDJcNFwxMjhcNzBcM1wxMzFcM1w3NVwxMzFcMTk4XDZcOTJcMTMxXDBcMVw5MFwzXDBcMFwyMlwxOTJcMlwxMjhcNjlcMTk1XDZcMFw3MFwzXDE5OVw2XDEzM1wxOTVcMlwwXDEzNFw2N1wxXDdcMTM0XDY3XDcxXDdcMTk4XDNcMTMxXDNcMjAzXDEzMVwxOTlcN1wyMjBcM1wwXDFcOTJcMTMxXDBcMFw5MFwzXDBcMFwyMlwwXDBcMTI4XDEyXDEzMFw2Nlw0XDk1XDY2XDI1MVwxMjdcNjlcMTk0XDJcMFw3MFw2NlwxMjlcNFw3MFwxOTRcMTk5XDRcMjVcMFwxMzBcNFwyMlwxOTJcN1wxMjhcNjlcNjZcM1wwXDcwXDY2XDIwM1w0XDkyXDEzMFwxMjhcMFwxMzNcMTk0XDJcMFwxMzRcNjZcMVw1XDEzNFwxMzBcNzVcNVwyNFw2NFwyXDVcMjJcMTkyXDVcMTI4XDY5XDY2XDNcMFw3MFwxOTRcMjA0XDRcMTMzXDJcMTNcMFwxMzRcNjZcNzdcNVwxOTdcMTk0XDJcMFwxOThcNjZcMTI5XDVcMTk4XDEzMFwxOTZcNVwxNTZcMlwwXDFcOTJcMTMwXDBcMFw5MFwyXDBcMFwyMlwwXDNcMTI4XDY5XDY2XDNcMFw3MFwxMzBcMjEwXDRcMTMzXDJcMTNcMFwxMzRcNjZcNzdcNVwxOTdcMTk0XDJcMFwxOThcNjZcMTI5XDVcMTk4XDEzMFwxOTZcNVwxNTZcMlwwXDFcOTJcNjZcMFwwXDY5XDE5NFwxNFwwXDEyOVwxMzBcMTdcMFw5Mlw2NlwwXDFcMjJcMFwwXDEyOFwxNTlcMTI4XDcyXDEyN1wxMzNcMTkyXDE0XDBcMTkzXDE5MlwxOFwwXDFcMVwxOVwwXDE1Nlw2NFwxMjhcMVwyMlwwXDcwXDEyN1wzMFwwXDEyOFwwXDc3XDBcMFwwXDRcNlwwXDBcMFwxMTJcMTE0XDEwNVwxMTBcMTE2XDBcNFw1MFwwXDBcMFw3OFw2NVw3NVw4NVw4NVwzOVwxMTVcMzJcODNcNzdcNjVcODJcODRcMzJcODRcNjVcODJcNzFcNjlcODRcNzNcNzhcNzFcMzJcNzZcNzlcNjVcNjhcNjlcNjhcNDZcMzJcNzhcOTdcMTA3XDExN1wxMTdcNjRcODhcMTAxXDExMFwxMTFcOThcMTExXDExNlw0NlwxMTBcMTAxXDExNlwwXDRcMlwwXDBcMFwxMjBcMFwzXDBcMFwwXDBcMFwxOTJcODhcNjRcNFwyXDBcMFwwXDEyMVwwXDRcNFwwXDBcMFw3N1w5N1wxMTJcMFw0XDhcMFwwXDBcNjVcMTA1XDEwOVw4MlwxMTdcMTEwXDEwMVwwXDRcNVwwXDBcMFw3OFwxMTFcMTEwXDEwMVwwXDRcOFwwXDBcMFw2NVwxMDVcMTA5XDY2XDEwMVw5N1wxMDlcMFw0XDhcMFwwXDBcNjVcMTA1XDEwOVw4N1w5N1wxMThcMTAxXDBcM1wwXDBcMFwwXDBcMFwyNDBcNjNcNFw4XDBcMFwwXDk3XDExNlwxMTZcOTdcOTlcMTA3XDExNVwwXDRcOFwwXDBcMFw4MFwxMThcODBcODNcOTdcMTAyXDEwMVwwXDRcNVwwXDBcMFw4M1wxMDFcMTA4XDEwMlwwXDRcMTRcMFwwXDBcMTA1XDExNVw2NVwxMTRcMTAxXDk3XDgwXDExOFw4MFw4M1w5N1wxMDJcMTAxXDBcNFw3XDBcMFwwXDExNFw5N1wxMDBcMTA1XDExN1wxMTVcMFwzXDBcMFwwXDBcMFwwXDBcNjRcNFw1XDBcMFwwXDExNlwxMjFcMTEyXDEwMVwwXDRcN1wwXDBcMFw5N1wxMTZcMTE2XDk3XDk5XDEwN1wwXDRcN1wwXDBcMFwxMTBcMTE3XDEwOVw5OFwxMDFcMTE0XDBcNFw3XDBcMFwwXDExNlw5N1wxMTRcMTAzXDEwMVwxMTZcMFwzXDBcMFwwXDBcMFwwXDBcMFw0XDlcMFwwXDBcNjdcMTE0XDEwMVw5N1wxMTZcMTE3XDExNFwxMDFcMFw0XDhcMFwwXDBcNzFcMTAxXDExNlw2NlwxMjFcNzNcNjhcMFw0XDlcMFwwXDBcODRcOTdcMTE0XDEwM1wxMDFcMTE2XDczXDY4XDBcNFwxMVwwXDBcMFw3MVwxMDFcMTE2XDg0XDk3XDExNFwxMDNcMTAxXDExNlwxMTVcMFw0XDExXDBcMFwwXDEwNVwxMTVcNzlcMTEwXDgzXDk5XDExNFwxMDFcMTAxXDExMFwwXDRcNlwwXDBcMFwxMTZcOTdcOThcMTA4XDEwMVwwXDRcOVwwXDBcMFw5OVwxMTFcMTEwXDExNlw5N1wxMDVcMTEwXDExNVwwXDRcOFwwXDBcMFwxMTZcOTdcMTE0XDEwM1wxMDFcMTE2XDExNVwwXDRcNVwwXDBcMFw3OFw5N1wxMDlcMTAxXDBcNFw2XDBcMFwwXDk5XDExMVwxMTdcMTEwXDExNlwwXDRcMTdcMFwwXDBcNjhcMTA1XDExNVwxMTZcOTdcMTEwXDk5XDEwMVw3MFwxMTRcMTExXDEwOVw4M1wxMDFcMTA4XDEwMlwwXDRcOVwwXDBcMFwxMDBcMTA1XDExNVwxMTZcOTdcMTEwXDk5XDEwMVwwXDRcMTRcMFwwXDBcNzJcMTAxXDk3XDEwOFwxMTZcMTA0XDgwXDEwMVwxMTRcOTlcMTAxXDExMFwxMTZcMFw0XDZcMFwwXDBcMTA5XDEwNVwxMTBcMTA0XDExMlwwXDRcNlwwXDBcMFwxMDlcOTdcMTIwXDEwNFwxMTJcMFw0XDEwXDBcMFwwXDczXDExNlwxMDFcMTA5XDY3XDExMVwxMTdcMTEwXDExNlwwXDRcMjBcMFwwXDBcODVcMTE1XDEwMVw3M1wxMTZcMTAxXDEwOVw4N1wxMDVcMTE2XDEwNFw2N1wxMTRcMTAxXDk3XDExNlwxMTdcMTE0XDEwMVwwXDRcM1wwXDBcMFw3M1w2OFwwXDRcMTJcMFwwXDBcMTAwXDEwMVwxMDhcOTdcMTIxXDg3XDk3XDEwOFwxMDdcMTAxXDExNFwwXDNcMFwwXDBcMFwwXDE5MlwxMTRcNjRcNFwxOFwwXDBcMFw4NVwxMTVcMTAxXDczXDExNlwxMDFcMTA5XDg3XDEwNVwxMTZcMTA0XDcxXDExNFwxMTFcMTE3XDExMFwxMDBcMFw0XDlcMFwwXDBcODBcMTExXDExNVwxMDVcMTE2XDEwNVwxMTFcMTEwXDBcNFwyXDBcMFwwXDEyMlwwXDRcNVwwXDBcMFw3N1w5N1wxMTBcOTdcMFw0XDVcMFwwXDBcMTA5XDk3XDExMFw5N1wwXDRcNFwwXDBcMFw3OFwxMDFcMTE5XDBcNFwxMFwwXDBcMFwxMDVcMTE1XDg2XDEwNVwxMTVcMTA1XDk4XDEwOFwxMDFcMFw0XDhcMFwwXDBcMTA1XDExNVw4Nlw5N1wxMDhcMTA1XDEwMFwwXDRcOFwwXDBcMFwxMDVcMTE1XDY1XDEwOFwxMDVcMTE4XDEwMVwwXDRcMTNcMFwwXDBcNjdcOTdcMTEwXDY3XDk3XDExNVwxMTZcODNcMTEyXDEwMVwxMDhcMTA4XDBcNFw3XDBcMFwwXDExNVwxMTZcMTE0XDEwNVwxMTBcMTAzXDBcNFw2XDBcMFwwXDEwOFwxMTFcMTE5XDEwMVwxMTRcMFw0XDVcMFwwXDBcNjdcOTdcMTE1XDExNlwwXDRcMTRcMFwwXDBcMTAxXDEyMFwxMDFcMTE4XDExMVwzMlwxMThcMTA1XDExNVwzMlwxMDhcMTE3XDEyMFwwXDRcMTlcMFwwXDBcMTAxXDEyMFwxMDFcMTE4XDExMVwzMlwxMDNcMTE0XDk3XDExMFwzMlwxMThcMTA1XDExNVwzMlwxMDhcMTE3XDEyMFwwXDNcMFwwXDBcMFwwXDY0XDEyN1w2NFw0XDVcMFwwXDBcODRcMTE3XDExNFwxMTBcMFw0XDVcMFwwXDBcMTE5XDk3XDEwNVwxMTZcMFwzXDBcMFwwXDBcMFwwXDEwNVw2NFw0XDE0XDBcMFwwXDc2XDExMVwxMTFcMTA3XDY4XDEwNVwxMTRcMTAxXDk5XDExNlwxMDVcMTExXDExMFwwXDRcMTRcMFwwXDBcMTAxXDEyMFwxMDFcMTE4XDExMVwzMlwxMThcMTA1XDExNVwzMlwxMDRcMTE3XDExNFwwXDRcMTVcMFwwXDBcMTAxXDEyMFwxMDFcMTE4XDExMVwzMlwxMTZcMTAxXDExNFw5N1wzMlwxMDRcMTE3XDExNFwwXDNcMFwwXDBcMFwwXDBcMjBcNjRcNFwxNVwwXDBcMFwxMDFcMTIwXDEwMVwxMThcMTExXDMyXDEwMlwxMDhcOTdcMTA5XDMyXDEwNFwxMTdcMTE0XDBcNFwxNlwwXDBcMFwxMDFcMTIwXDEwMVwxMThcMTExXDMyXDEwMlwxMTRcMTA1XDEwM1wxMTFcMzJcMTA0XDExN1wxMTRcMFw0XDIxXDBcMFwwXDEwMVwxMjBcMTAxXDExOFwxMTFcMzJcMTAzXDExNFw5N1wxMTBcMzJcMTAyXDExNFwxMDVcMTAzXDExMVwzMlwxMDRcMTE3XDExNFwwXDNcMFwwXDBcMFwwXDBcMTZcNjRcNFwxMFwwXDBcMFwxMDFcMTIwXDExMVwxMTRcMTA1XDMyXDEwOVwxMDVcMTEwXDBcM1wwXDBcMFwwXDBcMjI0XDEzM1w2NFw0XDZcMFwwXDBcMTAxXDEyMFwxMTFcMTE0XDEwNVwwXDRcMTFcMFwwXDBcMTAxXDEyMFwxMTFcMTE0XDEwNVwzMlwxMDNcMTE0XDk3XDExMFwwXDRcMTlcMFwwXDBcMTAxXDEyMFwxMDFcMTE4XDExMVwzMlwxMDNcMTE0XDk3XDExMFwzMlwxMDlcOTdcMTE1XDMyXDExOFwxMDVcMTE1XDBcNFw0XDBcMFwwXDgzXDk3XDEyMVwwXDNcMFwwXDBcMFwwXDBcODlcNjRcM1wwXDBcMFwwXDBcNjRcMTExXDY0XDNcMFwwXDBcMFwwXDBcMFw2XDBcMFwwXDc1XDBcMFwwXDFcNFwwXDMwXDIzMFwwXDBcMFw1XDFcMFwwXDZcNjVcNjRcMlw2NVwxMjlcMFwwXDI4XDEyOVwwXDFcNzRcMVwwXDBcMTI5XDE5M1wwXDBcMTkzXDFcMVwwXDFcMTk0XDBcMFwxNjBcMVwyXDEyOFwxMzhcMlwwXDBcNzNcMTI5XDEzMFw0XDEyOVwxOTRcMFwwXDE5M1w2NlwxXDBcMVwxOTVcMFwwXDE2MFw2NlwwXDEyOFwxMzRcNjdcMTMwXDJcMTM3XDEzMVwxOTNcNlwxNTlcMlwyNTVcMTI3XDE1OVw2NVwyNTNcMTI3XDEyOVwxOTNcMFwwXDIxMlwxXDBcMlwxXDE5NFwwXDBcMTYwXDY1XDE0XDEyOFwxMzRcNjZcMlwyXDEzOVwxOTRcNjVcNVwxNTZcMTMwXDBcMVwxNTRcMlwwXDBcMjJcMFwxM1wxMjhcMTM0XDY2XDJcMlwxMzlcMlw2Nlw1XDE1NlwxMzBcMFwxXDE1NFwyXDBcMFwyMlwxOTJcMTFcMTI4XDEzM1w2NlwyXDBcMTM0XDEzMFw2Nlw1XDE5MlwyXDEyOFwwXDZcNjdcMlwyXDExXDE5NVw2Nlw2XDI4XDEzMVwwXDFcNjZcM1wwXDBcMTU2XDEzMFwwXDJcMTU0XDJcMFwwXDIyXDY0XDlcMTI4XDEyOVwxMzBcMVwwXDE5N1wyXDBcMFwxOThcMlwxOTVcNVwyMjBcMTMwXDEyOFwwXDE5OFw2NlwxOTVcNVw2XDY3XDJcMlwxMVwzXDY3XDZcMjhcMTMxXDBcMVw2XDY3XDY3XDZcMTQxXDJcMTMxXDVcMTkzXDEzMFwxXDBcNVwzXDBcMFw2XDNcNjdcNlwyOFwxMzFcMTI4XDBcNlwxMzFcNjdcNlw3MFw2N1wyXDJcNzVcM1wxOTVcNlw5MlwxMzFcMFwxXDcwXDEzMVwxOTVcNlwyMDVcNjZcM1w2XDEzXDEzMVwxMzBcMTM1XDg4XDE5Mlw2NFw2XDIyXDBcMlwxMjhcMTNcMTk1XDJcMTM2XDg4XDE5Mlw2NFw2XDIyXDY0XDFcMTI4XDEzXDEzMVwxMzBcMTM1XDg4XDBcM1wxMzBcMjJcMTI4XDBcMTI4XDEzXDE5NVwyXDEzNlwyNFwwXDEzMVwxMzBcMjJcNjRcMFwxMjhcMTI5XDE5NFwwXDBcMTkzXDE5NFwwXDBcMTNcMTMxXDEzMFwxMzVcNlwzXDEzMVwyXDc3XDE5NVwyXDEzNlw5XDE5NVwxOTJcNlwxNTlcMVwyNDFcMTI3XDEyOVwxMjlcMVwwXDE5M1w2NVw0XDBcMVwxOTRcMFwwXDY1XDJcMVwwXDEyOVwxOTRcMFwwXDMyXDJcMzNcMTI4XDFcMTk1XDBcMFw2NVw2N1wxXDBcMTI5XDE5NVwwXDBcMzJcMTk1XDMxXDEyOFwxXDEzMlwxXDBcNjVcMTMyXDFcMFwxNDZcNFwwXDFcMTkyXDRcMFwxXDFcMTk3XDBcMFwxNjBcMTMyXDEyXDEyOFwxMjlcMTMzXDFcMFwyMDRcMTk3XDY0XDFcNVwxMzRcNFwwXDZcMTk4XDY4XDEyXDY0XDZcMTI4XDEwXDI4XDEzNFwwXDFcMTQxXDVcMTM0XDExXDIzXDEyOFwxOTNcMTBcMjJcMFwwXDEyOFwxNDFcMTk3XDY0XDExXDIzXDE5Mlw2NFwxXDIyXDEyOFwxXDEyOFwxOTdcMTMzXDRcMFwxOThcMTk3XDE5NlwxMVwwXDZcMTI4XDEwXDIyMFwxMzNcMFwxXDIzXDE5MlwxOTJcMTFcMjJcMFwwXDEyOFwxMjlcMTMzXDFcMFwyMTBcNVwwXDExXDBcNlwwXDExXDY1XDE5OFwwXDBcMjI0XDEzM1w2XDEyOFwyMDRcNzBcMTMzXDVcMjVcMTkyXDEzNFwxMjlcMjJcMTkyXDVcMTI4XDIwNFwxMzRcMTM0XDdcMjVcMTkyXDEzNFwxMjlcMjJcMFw1XDEyOFwyMDRcNzBcMTMzXDVcMjVcMFwxOTNcMTNcMjJcNjRcNFwxMjhcMjA0XDEzNFwxMzRcN1wyNVw2NFwxOTNcMTNcMjJcMTI4XDNcMTI4XDIwNFw3MFwxMzNcNVwxOThcMTk4XDEzNFwyXDEyXDEzNVwxMzRcN1wxOThcNlwxMzVcMTNcMTJcMTk2XDZcOFwxOTdcMTM0XDRcMFwxOThcMTk4XDE5NlwxM1wwXDdcMTI4XDEwXDIyMFwxMzRcMFwxXDIwNFwxOThcMTM0XDhcNVwxMzVcNFwwXDZcMTk5XDY4XDE0XDY0XDdcMFwxM1wyOFwxMzVcMFwxXDc2XDRcMTM1XDEzXDIyM1wxOTdcMjQ4XDEyN1wxNTlcMTk2XDI0MlwxMjdcMTMzXDRcNVwwXDEzNFw2OFw2OVw5XDE5N1w0XDBcMFwxOThcNFwxOTVcOVwyMjBcMTMyXDEyOFwwXDE5OFw2OFwxOTVcOVwxM1wxOTdcMTMwXDEzNVwyMDVcNFwxMzNcOVw1XDVcMFwwXDZcNVw2N1wxMFwyOFwxMzNcMTI4XDBcNlwxMzNcNjdcMTBcNzdcMTk3XDNcMTM2XDEzXDY5XDVcMTBcNjlcNVwwXDBcNzBcNVwxOTVcMTBcOTJcMTMzXDEyOFwwXDcwXDEzM1wxOTdcMTBcMTU2XDEzMlwwXDJcMTk3XDRcNVwwXDE5OFwxOTZcMTk3XDlcNVw1XDBcMFw2XDVcNjdcMTBcMjhcMTMzXDEyOFwwXDZcNjlcNjdcMTBcNzdcMTk3XDEzMFwxMzVcMTNcNjlcNVwxMFw2OVw1XDBcMFw3MFw1XDE5NVwxMFw5MlwxMzNcMTI4XDBcNzBcMTMzXDE5NVwxMFwxNDFcMTk3XDNcMTM2XDc3XDEzM1wxMzNcMTBcMTMzXDVcMFwwXDEzNFw1XDY3XDExXDE1NlwxMzNcMTI4XDBcMTM0XDEzM1w2OVwxMVwyMjBcMTMyXDBcMlwyMThcNjhcMFwwXDIyXDE5MlwxXDEyOFwxOTdcNFw2XDBcMTk4XDY4XDE5OFw5XDBcNVwwXDlcMjIwXDEzMlwwXDFcMjAzXDE5NlwxOTRcOVwyMjBcMTMyXDBcMVw4N1wxMjhcMTk4XDlcMjJcNjRcNVwxMjhcMjRcMFw0XDNcMjJcMFwyXDEyOFwxMjhcMVwwXDhcMTkyXDFcMTI4XDhcMjAyXDEzMlwwXDBcMTNcMTk3XDEzMFwxMzVcMjAxXDRcMTMzXDEzNFwxM1wxOTdcM1wxMzZcMjAxXDRcNVwxMzVcMjAwXDRcMFwwXDIyXDEyOFwyXDEyOFwyM1wxMjhcMVw4XDIyXDBcMlwxMjhcMjRcMTkyXDEyOVw4XDIyXDEyOFwxXDEyOFwxOTJcMVwxMjhcOFwyMDJcMTMyXDBcMFwxM1wxOTdcMTMwXDEzNVwyMDFcNFwxMzNcMTM0XDEzXDE5N1wzXDEzNlwyMDFcNFw1XDEzNVwyMDBcNFwwXDBcMzFcMTMxXDIyM1wxMjdcMzFcNjZcMjIyXDEyN1wyNVwxMjhcMTI5XDFcMjJcMTI4XDBcMTI4XDJcMlwxMjhcMFwzMFwyXDBcMVwyMlw2NFwwXDEyOFwyXDJcMFwwXDMwXDJcMFwxXDMwXDBcMTI4XDBcMjdcMFwwXDBcNFw1XDBcMFwwXDgzXDEwMVwxMDhcMTAyXDBcNFwxMVwwXDBcMFw3MVwxMDFcMTE2XDg0XDk3XDExNFwxMDNcMTAxXDExNlwxMTVcMFwzXDBcMFwwXDBcMFwwXDI4XDY0XDNcMFwwXDBcMFwwXDBcMjQwXDYzXDNcMFwwXDBcMFwwXDBcNDZcNjRcM1wwXDBcMFwwXDBcMFwzOFw2NFwzXDBcMFwwXDBcMFwwXDBcMFw0XDExXDBcMFwwXDEwNVwxMTVcNzlcMTEwXDgzXDk5XDExNFwxMDFcMTAxXDExMFwwXDRcOFwwXDBcMFwxMDVcMTE1XDY1XDEwOFwxMDVcMTE4XDEwMVwwXDRcNlwwXDBcMFwxMTZcOTdcOThcMTA4XDEwMVwwXDRcNVwwXDBcMFwxMDJcMTA1XDExMFwxMDBcMFw0XDVcMFwwXDBcNzhcOTdcMTA5XDEwMVwwXDRcOVwwXDBcMFw4MFwxMTFcMTE1XDEwNVwxMTZcMTA1XDExMVwxMTBcMFw0XDJcMFwwXDBcMTIwXDBcNFwyXDBcMFwwXDEyMVwwXDNcMFwwXDBcMFwwXDBcMzJcNjRcM1wwXDBcMFwwXDBcMFwyNFw2NFwzXDBcMFwwXDBcMFwxMzZcMTk1XDY0XDRcNVwwXDBcMFwxMDlcOTdcMTE2XDEwNFwwXDRcNFwwXDBcMFw5N1w5OFwxMTVcMFw0XDRcMFwwXDBcNzdcOTdcMTEyXDBcNFwxOVwwXDBcMFw3MVwxMDFcMTE2XDg0XDExMVwxMTJcODRcOTdcMTE0XDEwM1wxMDFcMTE2XDc5XDk4XDEwNlwxMDFcOTlcMTE2XDBcNFwyXDBcMFwwXDEyMlwwXDRcMTVcMFwwXDBcNzNcMTE1XDg0XDEwNVwxMDhcMTAxXDg3XDk3XDEwOFwxMDdcOTdcOThcMTA4XDEwMVwwXDRcOVwwXDBcMFw2N1wxMTRcMTAxXDk3XDExNlwxMTdcMTE0XDEwMVwwXDRcNFwwXDBcMFw3OFwxMDFcMTE5XDBcMFwwXDBcMFwwXDIzMFwwXDBcMFw3XDBcMFwwXDdcMFwwXDBcN1wwXDBcMFw3XDBcMFwwXDlcMFwwXDBcMTBcMFwwXDBcMTBcMFwwXDBcMTBcMFwwXDBcMTBcMFwwXDBcMTFcMFwwXDBcMTFcMFwwXDBcMTJcMFwwXDBcMTJcMFwwXDBcMTJcMFwwXDBcMTJcMFwwXDBcMTNcMFwwXDBcMTNcMFwwXDBcMTJcMFwwXDBcMTBcMFwwXDBcMThcMFwwXDBcMThcMFwwXDBcMThcMFwwXDBcMThcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMTlcMFwwXDBcMjBcMFwwXDBcMjFcMFwwXDBcMjFcMFwwXDBcMjFcMFwwXDBcMjFcMFwwXDBcMjFcMFwwXDBcMjFcMFwwXDBcMjFcMFwwXDBcMjFcMFwwXDBcMjFcMFwwXDBcMjJcMFwwXDBcMjNcMFwwXDBcMjNcMFwwXDBcMjNcMFwwXDBcMjNcMFwwXDBcMjNcMFwwXDBcMjNcMFwwXDBcMjNcMFwwXDBcMjNcMFwwXDBcMjNcMFwwXDBcMjRcMFwwXDBcMjRcMFwwXDBcMjRcMFwwXDBcMjRcMFwwXDBcMjRcMFwwXDBcMjRcMFwwXDBcMjRcMFwwXDBcMjRcMFwwXDBcMjRcMFwwXDBcMjRcMFwwXDBcMjRcMFwwXDBcMjRcMFwwXDBcMjVcMFwwXDBcMjZcMFwwXDBcMjhcMFwwXDBcMjhcMFwwXDBcMjhcMFwwXDBcMjhcMFwwXDBcMThcMFwwXDBcMzNcMFwwXDBcMzRcMFwwXDBcMzVcMFwwXDBcMzVcMFwwXDBcMzVcMFwwXDBcMzVcMFwwXDBcMzZcMFwwXDBcMzZcMFwwXDBcMzZcMFwwXDBcMzZcMFwwXDBcMzhcMFwwXDBcMzlcMFwwXDBcNDBcMFwwXDBcNDBcMFwwXDBcNDBcMFwwXDBcNDBcMFwwXDBcNDFcMFwwXDBcNDJcMFwwXDBcNDJcMFwwXDBcNDJcMFwwXDBcNDJcMFwwXDBcNDJcMFwwXDBcNDJcMFwwXDBcNDNcMFwwXDBcNDNcMFwwXDBcNDRcMFwwXDBcNDZcMFwwXDBcNDZcMFwwXDBcNDZcMFwwXDBcNDZcMFwwXDBcNDZcMFwwXDBcNDZcMFwwXDBcNDZcMFwwXDBcNDZcMFwwXDBcNDdcMFwwXDBcNDlcMFwwXDBcNDlcMFwwXDBcNDlcMFwwXDBcNDlcMFwwXDBcNTBcMFwwXDBcNTBcMFwwXDBcNTBcMFwwXDBcNTBcMFwwXDBcNTBcMFwwXDBcNTBcMFwwXDBcNTBcMFwwXDBcNTBcMFwwXDBcNTBcMFwwXDBcNTBcMFwwXDBcNTBcMFwwXDBcNTBcMFwwXDBcNTFcMFwwXDBcNTFcMFwwXDBcNTFcMFwwXDBcNTFcMFwwXDBcNTFcMFwwXDBcNTJcMFwwXDBcNTJcMFwwXDBcNTJcMFwwXDBcNTJcMFwwXDBcNTJcMFwwXDBcNTJcMFwwXDBcNTJcMFwwXDBcNTJcMFwwXDBcNTJcMFwwXDBcNTJcMFwwXDBcNDlcMFwwXDBcNDBcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTZcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNTdcMFwwXDBcNThcMFwwXDBcNThcMFwwXDBcNTlcMFwwXDBcNjBcMFwwXDBcNjFcMFwwXDBcNjFcMFwwXDBcNjFcMFwwXDBcNjFcMFwwXDBcNjFcMFwwXDBcNjFcMFwwXDBcNjFcMFwwXDBcNjJcMFwwXDBcNjJcMFwwXDBcNjJcMFwwXDBcNjJcMFwwXDBcNjNcMFwwXDBcNjRcMFwwXDBcNjRcMFwwXDBcNjRcMFwwXDBcNjRcMFwwXDBcNjRcMFwwXDBcNjRcMFwwXDBcMzZcMFwwXDBcMzVcMFwwXDBcNzBcMFwwXDBcNzBcMFwwXDBcNzFcMFwwXDBcNzFcMFwwXDBcNzFcMFwwXDBcNzNcMFwwXDBcNzNcMFwwXDBcNzVcMFwwXDBcNDJcMFwwXDBcOVwwXDBcMFwxMDBcMTA1XDExNVwxMTZcOTdcMTEwXDk5XDEwMVwwXDBcMFwwXDBcMjI5XDBcMFwwXDhcMFwwXDBcMTE2XDk3XDExNFwxMDNcMTAxXDExNlwxMTVcMFwwXDBcMFwwXDIyOVwwXDBcMFw3XDBcMFwwXDExNFw5N1wxMDBcMTA1XDExN1wxMTVcMFwwXDBcMFwwXDIyOVwwXDBcMFw2XDBcMFwwXDk5XDExMVwxMTdcMTEwXDExNlwwXDBcMFwwXDBcMjI5XDBcMFwwXDVcMFwwXDBcMTA5XDExMVw5OFwxMTVcMFw0XDBcMFwwXDIyOVwwXDBcMFwxMlwwXDBcMFw3N1wxMTFcMTEwXDExNVwxMTZcMTAxXDExNFwxMTVcNzdcOTdcMTEyXDBcNVwwXDBcMFwyMjlcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA1XDExMFwxMDBcMTAxXDEyMFw0MVwwXDhcMFwwXDBcMTlcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA4XDEwNVwxMDlcMTA1XDExNlw0MVwwXDhcMFwwXDBcMTlcMFwwXDBcMTFcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTE1XDExNlwxMDFcMTEyXDQxXDBcOFwwXDBcMFwxOVwwXDBcMFwyXDBcMFwwXDEwNVwwXDlcMFwwXDBcMThcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA1XDExMFwxMDBcMTAxXDEyMFw0MVwwXDE0XDBcMFwwXDE4XDBcMFwwXDEyXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDEwOFwxMDVcMTA5XDEwNVwxMTZcNDFcMFwxNFwwXDBcMFwxOFwwXDBcMFwxMVwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMTVcMTE2XDEwMVwxMTJcNDFcMFwxNFwwXDBcMFwxOFwwXDBcMFwyXDBcMFwwXDEwNlwwXDE1XDBcMFwwXDE3XDBcMFwwXDEyXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDEwNVwxMTBcMTAwXDEwMVwxMjBcNDFcMFwyMlwwXDBcMFw4MlwwXDBcMFwxMlwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMDhcMTA1XDEwOVwxMDVcMTE2XDQxXDBcMjJcMFwwXDBcODJcMFwwXDBcMTFcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTE1XDExNlwxMDFcMTEyXDQxXDBcMjJcMFwwXDBcODJcMFwwXDBcMlwwXDBcMFwxMDVcMFwyM1wwXDBcMFw4MVwwXDBcMFwyXDBcMFwwXDEyMFwwXDQ0XDBcMFwwXDgxXDBcMFwwXDJcMFwwXDBcMTIxXDBcNTRcMFwwXDBcODFcMFwwXDBcN1wwXDBcMFwxMTZcNjdcMTExXDExN1wxMTBcMTE2XDBcODNcMFwwXDBcMjI5XDBcMFwwXDdcMFwwXDBcMTE2XDg2XDk3XDEwOFwxMTdcMTAxXDBcODRcMFwwXDBcMjI5XDBcMFwwXDEyXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDEwNVwxMTBcMTAwXDEwMVwxMjBcNDFcMFw4N1wwXDBcMFwyMjJcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA4XDEwNVwxMDlcMTA1XDExNlw0MVwwXDg3XDBcMFwwXDIyMlwwXDBcMFwxMVwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMTVcMTE2XDEwMVwxMTJcNDFcMFw4N1wwXDBcMFwyMjJcMFwwXDBcMlwwXDBcMFwxMDVcMFw4OFwwXDBcMFwyMjFcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA1XDExMFwxMDBcMTAxXDEyMFw0MVwwXDkxXDBcMFwwXDIyMVwwXDBcMFwxMlwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMDhcMTA1XDEwOVwxMDVcMTE2XDQxXDBcOTFcMFwwXDBcMjIxXDBcMFwwXDExXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDExNVwxMTZcMTAxXDExMlw0MVwwXDkxXDBcMFwwXDIyMVwwXDBcMFwyXDBcMFwwXDEwNlwwXDkyXDBcMFwwXDIyMFwwXDBcMFw5XDBcMFwwXDExNlwxMDlcMTEyXDY3XDExMVwxMTdcMTEwXDExNlwwXDkzXDBcMFwwXDIyMFwwXDBcMFw5XDBcMFwwXDExNlwxMDlcMTEyXDg2XDk3XDEwOFwxMTdcMTAxXDBcOTRcMFwwXDBcMjIwXDBcMFwwXDEyXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDEwNVwxMTBcMTAwXDEwMVwxMjBcNDFcMFw5N1wwXDBcMFwxNTBcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA4XDEwNVwxMDlcMTA1XDExNlw0MVwwXDk3XDBcMFwwXDE1MFwwXDBcMFwxMVwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMTVcMTE2XDEwMVwxMTJcNDFcMFw5N1wwXDBcMFwxNTBcMFwwXDBcMlwwXDBcMFwxMDdcMFw5OFwwXDBcMFwxNDlcMFwwXDBcMlwwXDBcMFwxMTRcMFw5OVwwXDBcMFwxNDlcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA1XDExMFwxMDBcMTAxXDEyMFw0MVwwXDEyMFwwXDBcMFwxNDlcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA4XDEwNVwxMDlcMTA1XDExNlw0MVwwXDEyMFwwXDBcMFwxNDlcMFwwXDBcMTFcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTE1XDExNlwxMDFcMTEyXDQxXDBcMTIwXDBcMFwwXDE0OVwwXDBcMFwyXDBcMFwwXDEwOFwwXDEyMVwwXDBcMFwxNDhcMFwwXDBcNFwwXDBcMFwxMTNcMTE5XDEwMVwwXDE2OVwwXDBcMFwyMjBcMFwwXDBcMVwwXDBcMFwxNFwwXDBcMFwxMTZcNjZcMTAxXDExNVwxMTZcODBcMTExXDExNVwxMDVcMTE2XDEwNVwxMTFcMTEwXDBcMFwwXDBcMFw3OFwwXDBcMFwxNTlcMFwwXDBcMVwzXDBcMTRcMTU1XDBcMFwwXDE5N1wwXDBcMFwxOThcNjRcMTkyXDFcMVwxMjlcMFwwXDIyMFwxMjhcMFwxXDEwXDFcMFwwXDY1XDE5M1wwXDBcMTI5XDFcMVwwXDE5M1wxOTNcMFwwXDk2XDFcMlwxMjhcNzRcMlwwXDBcOVw2NVwyXDRcNjVcMTk0XDBcMFwxMjlcNjZcMVwwXDE5M1wxOTRcMFwwXDk2XDY2XDBcMTI4XDcwXDNcMlwyXDczXDEzMVw2NVw2XDk1XDJcMjU1XDEyN1w5NVw2NVwyNTNcMTI3XDY1XDE5M1wwXDBcMTQ4XDFcMTI4XDFcMTkzXDE5M1wwXDBcOTZcNjVcMTRcMTI4XDcwXDJcMTMwXDFcNzVcMTk0XDE5M1w0XDkyXDEzMFwwXDFcOTBcMlwwXDBcMjJcMFwxM1wxMjhcNzBcMlwxMzBcMVw3NVwyXDE5NFw0XDkyXDEzMFwwXDFcOTBcMlwwXDBcMjJcMTkyXDExXDEyOFw2OVw2NlwyXDBcNzBcMTMwXDE5NFw0XDEyOFwyXDBcMFwxOThcMlwxMzBcMVwyMDNcMTk0XDE5NFw1XDIyMFwxMzBcMFwxXDJcM1wwXDBcOTJcMTMwXDBcMlw5MFwyXDBcMFwyMlw2NFw5XDEyOFw2NVwxMzBcMVwwXDEzM1wyXDBcMFwxMzRcMlw2N1w1XDE1NlwxMzBcMTI4XDBcMTM0XDY2XDY3XDVcMTk4XDJcMTMwXDFcMjAzXDJcMTk1XDVcMjIwXDEzMFwwXDFcMTk4XDY2XDE5NVw1XDc3XDE5NFwyXDVcMTI5XDEzMFwxXDBcMTk3XDJcMFwwXDE5OFwyXDE5NVw1XDIyMFwxMzBcMTI4XDBcMTk4XDEzMFwxOTVcNVw2XDNcMTMwXDFcMTFcM1w2N1w2XDI4XDEzMVwwXDFcNlwxMzFcNjdcNlwxNDFcMlwxMzFcNVwyMDVcNjZcMTMwXDEzNVw4OFwxOTJcMTkyXDVcMjJcMFwyXDEyOFwyMDVcMTMwXDJcMTM2XDg4XDE5MlwxOTJcNVwyMlw2NFwxXDEyOFwyMDVcNjZcMTMwXDEzNVw4OFwxOTJcMlwxMzBcMjJcMTI4XDBcMTI4XDIwNVwxMzBcMlwxMzZcMjRcMTkyXDEzMFwxMzBcMjJcNjRcMFwxMjhcNjVcMTk0XDBcMFwxMjlcMTk0XDBcMFwyMDVcNjZcMTMwXDEzNVwxOThcMTk0XDJcMlwxM1wxMzFcMlwxMzZcMjAxXDE5NFw2NFw2XDk1XDFcMjQxXDEyN1w2NVwxMjlcMVwwXDEyOVwxMjlcMVwwXDE5M1w2NVw0XDBcMjRcMTkyXDEyOVwwXDIyXDBcMFwxMjhcMTkyXDFcMTI4XDBcMTNcMTk0XDFcMTM2XDY1XDY2XDRcMFwxMjlcMTk0XDBcMFwzMlwxMzBcMFwxMjhcNlwxOTVcNjdcMlw2XDE5NVwyXDZcMTQwXDFcM1wzXDMxXDE5NFwyNTRcMTI3XDI0XDEyOFwxMjlcMlwyMlwxMjhcMFwxMjhcNjRcMVwwXDNcNVwxMzBcNFwwXDhcMlwwXDBcMTI5XDEyOVwxXDBcMVwxMzBcMFwwXDc2XDE5NFwxXDEzNlwxMjlcMTk0XDBcMFwzMlwxMzBcMFwxMjhcNlwxOTVcNjdcMlw2XDE5NVwyXDZcMTQwXDFcM1wzXDMxXDE5NFwyNTRcMTI3XDI0XDEyOFwxMjlcMlwyMlwxMjhcMFwxMjhcNjRcMVwwXDNcNVwxOTRcNFwwXDhcMlwwXDBcMVwxMzBcMFwwXDI0XDBcMTMwXDBcMjJcMFwwXDEyOFwwXDJcMTI4XDBcMTI5XDEyOVwxXDBcNzdcMlwxMzBcMTM1XDEyOVwxMzBcMFwwXDE5M1wxOTRcMFwwXDk2XDEzMFwwXDEyOFw3MFwzXDNcMlw3MFwzXDE5Nlw2XDE0MFw2NVwzXDNcOTVcMTk0XDI1NFwxMjdcMjRcMTI4XDEyOVwyXDIyXDEyOFwwXDEyOFw2NFwxXDBcM1w2OVwyXDVcMFw3MlwyXDBcMFwxMjlcMTI5XDFcMFw2NVw2Nlw1XDBcMTQwXDJcMTMwXDEzNVwxOTNcMTk0XDBcMFw5NlwxMzBcMFwxMjhcNzBcM1wzXDJcNzBcM1wxOTZcNlwxNDBcNjVcM1wzXDk1XDE5NFwyNTRcMTI3XDI0XDEyOFwxMjlcMlwyMlwxMjhcMFwxMjhcNjRcMVwwXDNcNjlcMTMwXDVcMFw3MlwyXDBcMFwyNVw2NFwxXDFcMjJcMTI4XDBcMTI4XDY2XDJcMTI4XDBcOTRcMlwwXDFcMjJcNjRcMFwxMjhcNjZcMlwwXDBcOTRcMlwwXDFcMzBcMFwxMjhcMFwyM1wwXDBcMFw0XDVcMFwwXDBcODNcMTAxXDEwOFwxMDJcMFw0XDExXDBcMFwwXDcxXDEwMVwxMTZcODRcOTdcMTE0XDEwM1wxMDFcMTE2XDExNVwwXDNcMFwwXDBcMFwwXDBcMjhcNjRcM1wwXDBcMFwwXDBcMFwyNDBcNjNcM1wwXDBcMFwwXDBcMFw0Nlw2NFwzXDBcMFwwXDBcMFwwXDM4XDY0XDNcMFwwXDBcMFwwXDBcMFwwXDRcMTFcMFwwXDBcMTA1XDExNVw3OVwxMTBcODNcOTlcMTE0XDEwMVwxMDFcMTEwXDBcNFw4XDBcMFwwXDEwNVwxMTVcNjVcMTA4XDEwNVwxMThcMTAxXDBcNFw2XDBcMFwwXDExNlw5N1w5OFwxMDhcMTAxXDBcNFw1XDBcMFwwXDEwMlwxMDVcMTEwXDEwMFwwXDRcNVwwXDBcMFw3OFw5N1wxMDlcMTAxXDBcNFw5XDBcMFwwXDgwXDExMVwxMTVcMTA1XDExNlwxMDVcMTExXDExMFwwXDRcMlwwXDBcMFwxMjBcMFw0XDJcMFwwXDBcMTIxXDBcM1wwXDBcMFwwXDBcMFwzMlw2NFwzXDBcMFwwXDBcMFwwXDI0XDY0XDNcMFwwXDBcMFwwXDBcMjBcNjRcNFw2XDBcMFwwXDc4XDc5XDgyXDg0XDcyXDBcNFw2XDBcMFwwXDgzXDc5XDg1XDg0XDcyXDBcNFw1XDBcMFwwXDg3XDY5XDgzXDg0XDBcM1wwXDBcMFwwXDBcMFwzNFw2NFw0XDVcMFwwXDBcNjlcNjVcODNcODRcMFwwXDBcMFwwXDE1NVwwXDBcMFw3OVwwXDBcMFw3OVwwXDBcMFw3OVwwXDBcMFw3OVwwXDBcMFw4MVwwXDBcMFw4MlwwXDBcMFw4MlwwXDBcMFw4MlwwXDBcMFw4MlwwXDBcMFw4M1wwXDBcMFw4M1wwXDBcMFw4NFwwXDBcMFw4NFwwXDBcMFw4NFwwXDBcMFw4NFwwXDBcMFw4NVwwXDBcMFw4NVwwXDBcMFw4NFwwXDBcMFw4MlwwXDBcMFw5MFwwXDBcMFw5MFwwXDBcMFw5MFwwXDBcMFw5MFwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MVwwXDBcMFw5MlwwXDBcMFw5M1wwXDBcMFw5M1wwXDBcMFw5M1wwXDBcMFw5M1wwXDBcMFw5M1wwXDBcMFw5M1wwXDBcMFw5M1wwXDBcMFw5M1wwXDBcMFw5M1wwXDBcMFw5NFwwXDBcMFw5NVwwXDBcMFw5NVwwXDBcMFw5NVwwXDBcMFw5NVwwXDBcMFw5NVwwXDBcMFw5NVwwXDBcMFw5NVwwXDBcMFw5NVwwXDBcMFw5NVwwXDBcMFw5NlwwXDBcMFw5NlwwXDBcMFw5NlwwXDBcMFw5NlwwXDBcMFw5NlwwXDBcMFw5NlwwXDBcMFw5NlwwXDBcMFw5NlwwXDBcMFw5NlwwXDBcMFw5NlwwXDBcMFw5NlwwXDBcMFw5NlwwXDBcMFw5N1wwXDBcMFw5OFwwXDBcMFwxMDBcMFwwXDBcMTAwXDBcMFwwXDEwMFwwXDBcMFwxMDBcMFwwXDBcOTBcMFwwXDBcMTA0XDBcMFwwXDEwNVwwXDBcMFwxMDhcMFwwXDBcMTA5XDBcMFwwXDEwOVwwXDBcMFwxMTBcMFwwXDBcMTEyXDBcMFwwXDExMlwwXDBcMFwxMTJcMFwwXDBcMTEyXDBcMFwwXDExM1wwXDBcMFwxMTNcMFwwXDBcMTEzXDBcMFwwXDExMlwwXDBcMFwxMTVcMFwwXDBcMTE1XDBcMFwwXDExNlwwXDBcMFwxMTdcMFwwXDBcMTE3XDBcMFwwXDEyMVwwXDBcMFwxMjJcMFwwXDBcMTIyXDBcMFwwXDEyMlwwXDBcMFwxMjJcMFwwXDBcMTIzXDBcMFwwXDEyM1wwXDBcMFwxMjNcMFwwXDBcMTIyXDBcMFwwXDEyNVwwXDBcMFwxMjVcMFwwXDBcMTI2XDBcMFwwXDEyN1wwXDBcMFwxMjdcMFwwXDBcMTMxXDBcMFwwXDEzMlwwXDBcMFwxMzJcMFwwXDBcMTMzXDBcMFwwXDEzNVwwXDBcMFwxMzZcMFwwXDBcMTM2XDBcMFwwXDEzNlwwXDBcMFwxMzZcMFwwXDBcMTM3XDBcMFwwXDEzN1wwXDBcMFwxMzdcMFwwXDBcMTM2XDBcMFwwXDEzOVwwXDBcMFwxMzlcMFwwXDBcMTQwXDBcMFwwXDE0MVwwXDBcMFwxNDFcMFwwXDBcMTQ1XDBcMFwwXDE0NlwwXDBcMFwxNDZcMFwwXDBcMTQ2XDBcMFwwXDE0NlwwXDBcMFwxNDdcMFwwXDBcMTQ3XDBcMFwwXDE0N1wwXDBcMFwxNDZcMFwwXDBcMTQ5XDBcMFwwXDE0OVwwXDBcMFwxNTBcMFwwXDBcMTUxXDBcMFwwXDE1MVwwXDBcMFwxNTRcMFwwXDBcMTU0XDBcMFwwXDE1NVwwXDBcMFwxNTVcMFwwXDBcMTU1XDBcMFwwXDE1N1wwXDBcMFwxNTdcMFwwXDBcMTU5XDBcMFwwXDM5XDBcMFwwXDhcMFwwXDBcMTE2XDk3XDExNFwxMDNcMTAxXDExNlwxMTVcMFwwXDBcMFwwXDE1NFwwXDBcMFw3XDBcMFwwXDExNFw5N1wxMDBcMTA1XDExN1wxMTVcMFwwXDBcMFwwXDE1NFwwXDBcMFw2XDBcMFwwXDk5XDExMVwxMTdcMTEwXDExNlwwXDBcMFwwXDBcMTU0XDBcMFwwXDVcMFwwXDBcMTA5XDExMVw5OFwxMTVcMFw0XDBcMFwwXDE1NFwwXDBcMFwxMlwwXDBcMFw3N1wxMTFcMTEwXDExNVwxMTZcMTAxXDExNFwxMTVcNzdcOTdcMTEyXDBcNVwwXDBcMFwxNTRcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA1XDExMFwxMDBcMTAxXDEyMFw0MVwwXDhcMFwwXDBcMTlcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA4XDEwNVwxMDlcMTA1XDExNlw0MVwwXDhcMFwwXDBcMTlcMFwwXDBcMTFcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTE1XDExNlwxMDFcMTEyXDQxXDBcOFwwXDBcMFwxOVwwXDBcMFwyXDBcMFwwXDEwNVwwXDlcMFwwXDBcMThcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA1XDExMFwxMDBcMTAxXDEyMFw0MVwwXDE0XDBcMFwwXDE4XDBcMFwwXDEyXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDEwOFwxMDVcMTA5XDEwNVwxMTZcNDFcMFwxNFwwXDBcMFwxOFwwXDBcMFwxMVwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMTVcMTE2XDEwMVwxMTJcNDFcMFwxNFwwXDBcMFwxOFwwXDBcMFwyXDBcMFwwXDEwNlwwXDE1XDBcMFwwXDE3XDBcMFwwXDEyXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDEwNVwxMTBcMTAwXDEwMVwxMjBcNDFcMFwyMlwwXDBcMFw4MlwwXDBcMFwxMlwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMDhcMTA1XDEwOVwxMDVcMTE2XDQxXDBcMjJcMFwwXDBcODJcMFwwXDBcMTFcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTE1XDExNlwxMDFcMTEyXDQxXDBcMjJcMFwwXDBcODJcMFwwXDBcMlwwXDBcMFwxMDVcMFwyM1wwXDBcMFw4MVwwXDBcMFwyXDBcMFwwXDEyMFwwXDQ0XDBcMFwwXDgxXDBcMFwwXDJcMFwwXDBcMTIxXDBcNTRcMFwwXDBcODFcMFwwXDBcN1wwXDBcMFwxMTZcNjdcMTExXDExN1wxMTBcMTE2XDBcODNcMFwwXDBcMTU0XDBcMFwwXDlcMFwwXDBcMTE2XDEwOVwxMTJcNjdcMTExXDExN1wxMTBcMTE2XDBcODRcMFwwXDBcMTU0XDBcMFwwXDJcMFwwXDBcMTE0XDBcODVcMFwwXDBcMTU0XDBcMFwwXDEyXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDEwNVwxMTBcMTAwXDEwMVwxMjBcNDFcMFw5MVwwXDBcMFw5NlwwXDBcMFwxMlwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMDhcMTA1XDEwOVwxMDVcMTE2XDQxXDBcOTFcMFwwXDBcOTZcMFwwXDBcMTFcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTE1XDExNlwxMDFcMTEyXDQxXDBcOTFcMFwwXDBcOTZcMFwwXDBcMlwwXDBcMFwxMDVcMFw5MlwwXDBcMFw5NVwwXDBcMFwxMlwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMDVcMTEwXDEwMFwxMDFcMTIwXDQxXDBcMTA1XDBcMFwwXDExMFwwXDBcMFwxMlwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMDhcMTA1XDEwOVwxMDVcMTE2XDQxXDBcMTA1XDBcMFwwXDExMFwwXDBcMFwxMVwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMTVcMTE2XDEwMVwxMTJcNDFcMFwxMDVcMFwwXDBcMTEwXDBcMFwwXDJcMFwwXDBcMTA1XDBcMTA2XDBcMFwwXDEwOVwwXDBcMFwyXDBcMFwwXDExNFwwXDExNlwwXDBcMFwxNTRcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA1XDExMFwxMDBcMTAxXDEyMFw0MVwwXDEyM1wwXDBcMFwxMjhcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA4XDEwNVwxMDlcMTA1XDExNlw0MVwwXDEyM1wwXDBcMFwxMjhcMFwwXDBcMTFcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTE1XDExNlwxMDFcMTEyXDQxXDBcMTIzXDBcMFwwXDEyOFwwXDBcMFwyXDBcMFwwXDEwNVwwXDEyNFwwXDBcMFwxMjdcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA1XDExMFwxMDBcMTAxXDEyMFw0MVwwXDEzN1wwXDBcMFwxNDJcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA4XDEwNVwxMDlcMTA1XDExNlw0MVwwXDEzN1wwXDBcMFwxNDJcMFwwXDBcMTFcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTE1XDExNlwxMDFcMTEyXDQxXDBcMTM3XDBcMFwwXDE0MlwwXDBcMFwyXDBcMFwwXDEwNVwwXDEzOFwwXDBcMFwxNDFcMFwwXDBcMVwwXDBcMFwxMFwwXDBcMFwxMTZcNjZcMTAxXDExNVwxMTZcODNcMTA1XDEwMFwxMDFcMFwwXDBcMFwwXDE2MVwwXDBcMFwxMzJcMVwwXDBcMVwzXDBcMTRcMjI4XDFcMFwwXDE5N1wwXDBcMFwxOThcNjRcMTkyXDFcMVwxMjlcMFwwXDIyMFwxMjhcMFwxXDEwXDFcMFwwXDY1XDE5M1wwXDBcMTI5XDFcMVwwXDE5M1wxOTNcMFwwXDk2XDFcMlwxMjhcNzRcMlwwXDBcOVw2NVwyXDRcNjVcMTk0XDBcMFwxMjlcNjZcMVwwXDE5M1wxOTRcMFwwXDk2XDY2XDBcMTI4XDcwXDNcMlwyXDczXDEzMVw2NVw2XDk1XDJcMjU1XDEyN1w5NVw2NVwyNTNcMTI3XDY1XDE5M1wwXDBcMTQ4XDFcMTI4XDFcMTkzXDE5M1wwXDBcOTZcNjVcMTRcMTI4XDcwXDJcMTMwXDFcNzVcMTk0XDE5M1w0XDkyXDEzMFwwXDFcOTBcMlwwXDBcMjJcMFwxM1wxMjhcNzBcMlwxMzBcMVw3NVwyXDE5NFw0XDkyXDEzMFwwXDFcOTBcMlwwXDBcMjJcMTkyXDExXDEyOFw2OVw2NlwyXDBcNzBcMTMwXDE5NFw0XDEyOFwyXDBcMFwxOThcMlwxMzBcMVwyMDNcMTk0XDE5NFw1XDIyMFwxMzBcMFwxXDJcM1wwXDBcOTJcMTMwXDBcMlw5MFwyXDBcMFwyMlw2NFw5XDEyOFw2NVwxMzBcMVwwXDEzM1wyXDBcMFwxMzRcMlw2N1w1XDE1NlwxMzBcMTI4XDBcMTM0XDY2XDY3XDVcMTk4XDJcMTMwXDFcMjAzXDJcMTk1XDVcMjIwXDEzMFwwXDFcMTk4XDY2XDE5NVw1XDc3XDE5NFwyXDVcMTI5XDEzMFwxXDBcMTk3XDJcMFwwXDE5OFwyXDE5NVw1XDIyMFwxMzBcMTI4XDBcMTk4XDEzMFwxOTVcNVw2XDNcMTMwXDFcMTFcM1w2N1w2XDI4XDEzMVwwXDFcNlwxMzFcNjdcNlwxNDFcMlwxMzFcNVwyMDVcNjZcMTMwXDEzNVw4OFwxOTJcMTkyXDVcMjJcMFwyXDEyOFwyMDVcMTMwXDJcMTM2XDg4XDE5MlwxOTJcNVwyMlw2NFwxXDEyOFwyMDVcNjZcMTMwXDEzNVw4OFwxOTJcMlwxMzBcMjJcMTI4XDBcMTI4XDIwNVwxMzBcMlwxMzZcMjRcMTkyXDEzMFwxMzBcMjJcNjRcMFwxMjhcNjVcMTk0XDBcMFwxMjlcMTk0XDBcMFwyMDVcNjZcMTMwXDEzNVwxOThcMTk0XDJcMlwxM1wxMzFcMlwxMzZcMjAxXDE5NFw2NFw2XDk1XDFcMjQxXDEyN1w2NVwxMjlcMVwwXDEyOVwxMjlcMVwwXDIzXDY0XDE5NlwwXDIyXDBcMzlcMTI4XDEyOVwxMjlcMVwwXDE5OFwxOTNcNjdcMlwxOThcNjVcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w2N1wyXDE5OFwxMjlcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDEyOVw2NFwyXDE5OFwxOTNcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w2N1wyXDE5OFwxOTNcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDFcNjlcMlwxOThcMTkzXDE5NlwzXDE0MFwxOTNcMVwzXDE5OFwxMjlcNjRcMlwxOThcNjVcMTk3XDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w2N1wyXDE5OFw2NVwxOTdcM1wxNDBcMTkzXDFcM1wxOThcMVw2OVwyXDE5OFw2NVwxOTdcM1wxNDBcMTkzXDFcM1wxOThcMTI5XDY0XDJcMTk4XDE5M1wxOTJcM1wxNDBcMTkzXDFcM1wxOThcMTkzXDY3XDJcMTk4XDE5M1wxOTJcM1wxNDBcMTkzXDFcM1wxOThcMVw2OVwyXDE5OFwxOTNcMTkyXDNcMTQwXDE5M1wxXDNcMjRcMTI4XDEyOVwyXDIyXDEyOFwwXDEyOFw2NFwxXDBcM1wxOTdcMTI5XDVcMFwyMDBcMVwwXDBcMTI5XDEyOVwxXDBcMTk4XDE5M1w2N1wyXDE5OFwxMjlcMTkyXDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w2N1wyXDE5OFwxOTNcMTk1XDNcMTQwXDE5M1wxXDNcMTk4XDEyOVw2NFwyXDE5OFwxXDE5N1wzXDE0MFwxOTNcMVwzXDE5OFwxOTNcNjdcMlwxOThcMVwxOTdcM1wxNDBcMTkzXDFcM1wxOThcMVw2OVwyXDE5OFwxXDE5N1wzXDE0MFwxOTNcMVwzXDE5OFwxMjlcNjRcMlwxOThcMTkzXDE5N1wzXDE0MFwxOTNcMVwzXDE5OFwxOTNcNjdcMlwxOThcMTkzXDE5N1wzXDE0MFwxOTNcMVwzXDE5OFwxXDY5XDJcMTk4XDE5M1wxOTdcM1wxNDBcMTkzXDFcM1wxOThcMTI5XDY0XDJcMTk4XDY1XDE5M1wzXDE0MFwxOTNcMVwzXDE5OFwxOTNcNjdcMlwxOThcNjVcMTkzXDNcMTQwXDE5M1wxXDNcMTk4XDFcNjlcMlwxOThcNjVcMTkzXDNcMTQwXDE5M1wxXDNcMjRcMTI4XDEyOVwyXDIyXDEyOFwwXDEyOFw2NFwxXDBcM1wxOTdcMVw2XDBcMjAwXDFcMFwwXDEyOVwxMjlcMVwwXDE5OFwxMjlcNjRcMlwxOThcMVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcMVw2OFwyXDE5OFwxXDE5NlwzXDE0MFwxOTNcMVwzXDE5OFw2NVw2OFwyXDE5OFw2NVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcNjVcNjhcMlwxOThcMVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcNjVcNjhcMlwxOThcMTI5XDE5MlwzXDE0MFwxOTNcMVwzXDE5OFwxMjlcNjhcMlwxOThcNjVcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDEyOVw2OFwyXDE5OFwxXDE5NlwzXDE0MFwxOTNcMVwzXDE5OFwxMjlcNjhcMlwxOThcMTI5XDE5MlwzXDE0MFwxOTNcMVwzXDE5OFwxOTNcNjhcMlwxOThcNjVcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w2OFwyXDE5OFwxXDE5NlwzXDE0MFwxOTNcMVwzXDE5OFwxOTNcNjhcMlwxOThcMTI5XDE5MlwzXDE0MFwxOTNcMVwzXDI0XDEyOFwxMjlcMlwyMlwxMjhcMFwxMjhcNjRcMVwwXDNcMTk3XDY1XDZcMFwyMDBcMVwwXDBcMTI5XDEyOVwxXDBcMTk4XDFcNjlcMlwxOThcMVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcMTkzXDY5XDJcMTk4XDFcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDY1XDY1XDJcMTk4XDY1XDE5NlwzXDE0MFwxOTNcMVwzXDE5OFw2NVw2NVwyXDE5OFwxXDE5NlwzXDE0MFwxOTNcMVwzXDE5OFw2NVw2NVwyXDE5OFwxMjlcMTkyXDNcMTQwXDE5M1wxXDNcMTk4XDEyOVw3MFwyXDE5OFw2NVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcMTI5XDcwXDJcMTk4XDFcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDEyOVw3MFwyXDE5OFwxMjlcMTkyXDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w3MFwyXDE5OFw2NVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcMTkzXDcwXDJcMTk4XDFcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w3MFwyXDE5OFwxMjlcMTkyXDNcMTQwXDE5M1wxXDNcMjRcMTI4XDEyOVwyXDIyXDBcNTlcMTI4XDY0XDFcMFwzXDE5N1wxXDdcMFwyMDBcMVwwXDBcMjJcMFw1OFwxMjhcMjNcMTI4XDE5NlwwXDIyXDBcNDJcMTI4XDEyOVwxMjlcMVwwXDE5OFwxOTNcNjdcMlwxOThcNjVcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDEyOVw2NFwyXDE5OFwxMjlcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w2N1wyXDE5OFwxMjlcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDFcNjlcMlwxOThcMTI5XDE5NlwzXDE0MFwxOTNcMVwzXDE5OFwxMjlcNjRcMlwxOThcMTkzXDE5NlwzXDE0MFwxOTNcMVwzXDE5OFwxOTNcNjdcMlwxOThcMTkzXDE5NlwzXDE0MFwxOTNcMVwzXDE5OFwxXDY5XDJcMTk4XDE5M1wxOTZcM1wxNDBcMTkzXDFcM1wxOThcMVw2OFwyXDE5OFw2NVwxOTdcM1wxNDBcMTkzXDFcM1wxOThcMTI5XDY0XDJcMTk4XDY1XDE5N1wzXDE0MFwxOTNcMVwzXDE5OFwxOTNcNjdcMlwxOThcNjVcMTk3XDNcMTQwXDE5M1wxXDNcMTk4XDFcNjlcMlwxOThcNjVcMTk3XDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w2OVwyXDE5OFw2NVwxOTdcM1wxNDBcMTkzXDFcM1wyNFwxMjhcMTI5XDJcMjJcMTI4XDBcMTI4XDY0XDFcMFwzXDE5N1wxMjlcNVwwXDIwMFwxXDBcMFwxMjlcMTI5XDFcMFwxOThcMTkzXDY3XDJcMTk4XDEyOVwxOTJcM1wxNDBcMTkzXDFcM1wxOThcMTI5XDY0XDJcMTk4XDE5M1wxOTVcM1wxNDBcMTkzXDFcM1wxOThcMTkzXDY3XDJcMTk4XDE5M1wxOTVcM1wxNDBcMTkzXDFcM1wxOThcMVw2OVwyXDE5OFwxOTNcMTk1XDNcMTQwXDE5M1wxXDNcMTk4XDEyOVw2NFwyXDE5OFwxXDE5N1wzXDE0MFwxOTNcMVwzXDE5OFwxOTNcNjdcMlwxOThcMVwxOTdcM1wxNDBcMTkzXDFcM1wxOThcMVw2OVwyXDE5OFwxXDE5N1wzXDE0MFwxOTNcMVwzXDE5OFwxXDY4XDJcMTk4XDE5M1wxOTdcM1wxNDBcMTkzXDFcM1wxOThcMTI5XDY0XDJcMTk4XDE5M1wxOTdcM1wxNDBcMTkzXDFcM1wxOThcMTkzXDY3XDJcMTk4XDE5M1wxOTdcM1wxNDBcMTkzXDFcM1wxOThcMVw2OVwyXDE5OFwxOTNcMTk3XDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w2OVwyXDE5OFwxOTNcMTk3XDNcMTQwXDE5M1wxXDNcMjRcMTI4XDEyOVwyXDIyXDEyOFwwXDEyOFw2NFwxXDBcM1wxOTdcMVw2XDBcMjAwXDFcMFwwXDEyOVwxMjlcMVwwXDE5OFwxMjlcNjRcMlwxOThcMVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcMVw2OFwyXDE5OFw2NVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcMVw2OFwyXDE5OFwxXDE5NlwzXDE0MFwxOTNcMVwzXDE5OFwxXDY4XDJcMTk4XDEyOVwxOTJcM1wxNDBcMTkzXDFcM1wxOThcNjVcNjhcMlwxOThcNjVcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDY1XDY4XDJcMTk4XDFcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDY1XDY4XDJcMTk4XDEyOVwxOTJcM1wxNDBcMTkzXDFcM1wxOThcMTI5XDY4XDJcMTk4XDEyOVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcMTI5XDY4XDJcMTk4XDY1XDE5NlwzXDE0MFwxOTNcMVwzXDE5OFwxMjlcNjhcMlwxOThcMVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcMTI5XDY4XDJcMTk4XDEyOVwxOTJcM1wxNDBcMTkzXDFcM1wxOThcMTI5XDY4XDJcMTk4XDE5M1wxOTVcM1wxNDBcMTkzXDFcM1wyNFwxMjhcMTI5XDJcMjJcMTI4XDBcMTI4XDY0XDFcMFwzXDE5N1w2NVw2XDBcMjAwXDFcMFwwXDEyOVwxMjlcMVwwXDE5OFwxXDY5XDJcMTk4XDFcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w2OVwyXDE5OFw2NVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcMTkzXDY5XDJcMTk4XDFcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w2OVwyXDE5OFwxMjlcMTkyXDNcMTQwXDE5M1wxXDNcMTk4XDY1XDY1XDJcMTk4XDY1XDE5NlwzXDE0MFwxOTNcMVwzXDE5OFw2NVw2NVwyXDE5OFwxXDE5NlwzXDE0MFwxOTNcMVwzXDE5OFw2NVw2NVwyXDE5OFwxMjlcMTkyXDNcMTQwXDE5M1wxXDNcMTk4XDEyOVw3MFwyXDE5OFwxMjlcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDEyOVw3MFwyXDE5OFw2NVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcMTI5XDcwXDJcMTk4XDFcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDEyOVw3MFwyXDE5OFwxMjlcMTkyXDNcMTQwXDE5M1wxXDNcMTk4XDEyOVw3MFwyXDE5OFwxOTNcMTk1XDNcMTQwXDE5M1wxXDNcMjRcMTI4XDEyOVwyXDIyXDY0XDE2XDEyOFw2NFwxXDBcM1wxOTdcMVw3XDBcMjAwXDFcMFwwXDIyXDY0XDE1XDEyOFwyM1wxOTJcMTkyXDBcMjJcMTkyXDE0XDEyOFwxMjlcMTI5XDFcMFwxOThcMTI5XDY0XDJcMTk4XDY1XDE5NlwzXDE0MFwxOTNcMVwzXDE5OFwxOTNcNjdcMlwxOThcNjVcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDFcNjlcMlwxOThcNjVcMTk2XDNcMTQwXDE5M1wxXDNcMjRcMTI4XDEyOVwyXDIyXDEyOFwwXDEyOFw2NFwxXDBcM1wxOTdcMTI5XDVcMFwyMDBcMVwwXDBcMTI5XDEyOVwxXDBcMTk4XDEyOVw2NFwyXDE5OFwxMjlcMTkyXDNcMTQwXDE5M1wxXDNcMTk4XDE5M1w2N1wyXDE5OFwxMjlcMTkyXDNcMTQwXDE5M1wxXDNcMTk4XDFcNjlcMlwxOThcMTI5XDE5MlwzXDE0MFwxOTNcMVwzXDI0XDEyOFwxMjlcMlwyMlwxMjhcMFwxMjhcNjRcMVwwXDNcMTk3XDFcNlwwXDIwMFwxXDBcMFwxMjlcMTI5XDFcMFwxOThcMTI5XDY0XDJcMTk4XDY1XDE5NlwzXDE0MFwxOTNcMVwzXDE5OFwxMjlcNjRcMlwxOThcMVwxOTZcM1wxNDBcMTkzXDFcM1wxOThcMTI5XDY0XDJcMTk4XDEyOVwxOTJcM1wxNDBcMTkzXDFcM1wyNFwxMjhcMTI5XDJcMjJcMTI4XDBcMTI4XDY0XDFcMFwzXDE5N1w2NVw2XDBcMjAwXDFcMFwwXDEyOVwxMjlcMVwwXDE5OFwxXDY5XDJcMTk4XDY1XDE5NlwzXDE0MFwxOTNcMVwzXDE5OFwxXDY5XDJcMTk4XDFcMTk2XDNcMTQwXDE5M1wxXDNcMTk4XDFcNjlcMlwxOThcMTI5XDE5MlwzXDE0MFwxOTNcMVwzXDI0XDEyOFwxMjlcMlwyMlwxMjhcMFwxMjhcNjRcMVwwXDNcMTk3XDFcN1wwXDIwMFwxXDBcMFwyNVw2NFwxXDFcMjJcMTI4XDBcMTI4XDE5NFwxXDEyOFwwXDIyMlwxXDBcMVwyMlw2NFwwXDEyOFwxOTRcMVwwXDBcMjIyXDFcMFwxXDMwXDBcMTI4XDBcMjlcMFwwXDBcNFw1XDBcMFwwXDgzXDEwMVwxMDhcMTAyXDBcNFwxMVwwXDBcMFw3MVwxMDFcMTE2XDg0XDk3XDExNFwxMDNcMTAxXDExNlwxMTVcMFwzXDBcMFwwXDBcMFwwXDI4XDY0XDNcMFwwXDBcMFwwXDBcMjQwXDYzXDNcMFwwXDBcMFwwXDBcNDZcNjRcM1wwXDBcMFwwXDBcMFwzOFw2NFwzXDBcMFwwXDBcMFwwXDBcMFw0XDExXDBcMFwwXDEwNVwxMTVcNzlcMTEwXDgzXDk5XDExNFwxMDFcMTAxXDExMFwwXDRcOFwwXDBcMFwxMDVcMTE1XDY1XDEwOFwxMDVcMTE4XDEwMVwwXDRcNlwwXDBcMFwxMTZcOTdcOThcMTA4XDEwMVwwXDRcNVwwXDBcMFwxMDJcMTA1XDExMFwxMDBcMFw0XDVcMFwwXDBcNzhcOTdcMTA5XDEwMVwwXDRcOVwwXDBcMFw4MFwxMTFcMTE1XDEwNVwxMTZcMTA1XDExMVwxMTBcMFw0XDJcMFwwXDBcMTIwXDBcNFwyXDBcMFwwXDEyMVwwXDNcMFwwXDBcMFwwXDBcMzJcNjRcM1wwXDBcMFwwXDBcMFwyNFw2NFwzXDBcMFwwXDBcMFwwXDIwXDY0XDNcMFwwXDBcMFwwXDBcMTZcNjRcM1wwXDBcMFwwXDBcMFw4XDY0XDNcMFwwXDBcMFwwXDBcMzRcNjRcM1wwXDBcMFwwXDBcMFwwXDY0XDRcNlwwXDBcMFw3OFw3OVw4Mlw4NFw3MlwwXDNcMFwwXDBcMFwwXDBcMzZcNjRcNFw2XDBcMFwwXDgzXDc5XDg1XDg0XDcyXDBcNFw1XDBcMFwwXDg3XDY5XDgzXDg0XDBcM1wwXDBcMFwwXDBcMFw0MFw2NFwzXDBcMFwwXDBcMFwwXDQyXDY0XDRcNVwwXDBcMFw2OVw2NVw4M1w4NFwwXDBcMFwwXDBcMjI4XDFcMFwwXDE2MlwwXDBcMFwxNjJcMFwwXDBcMTYyXDBcMFwwXDE2MlwwXDBcMFwxNjRcMFwwXDBcMTY1XDBcMFwwXDE2NVwwXDBcMFwxNjVcMFwwXDBcMTY1XDBcMFwwXDE2NlwwXDBcMFwxNjZcMFwwXDBcMTY3XDBcMFwwXDE2N1wwXDBcMFwxNjdcMFwwXDBcMTY3XDBcMFwwXDE2OFwwXDBcMFwxNjhcMFwwXDBcMTY3XDBcMFwwXDE2NVwwXDBcMFwxNzNcMFwwXDBcMTczXDBcMFwwXDE3M1wwXDBcMFwxNzNcMFwwXDBcMTc0XDBcMFwwXDE3NFwwXDBcMFwxNzRcMFwwXDBcMTc0XDBcMFwwXDE3NFwwXDBcMFwxNzRcMFwwXDBcMTc0XDBcMFwwXDE3NFwwXDBcMFwxNzRcMFwwXDBcMTc0XDBcMFwwXDE3NFwwXDBcMFwxNzRcMFwwXDBcMTc0XDBcMFwwXDE3NFwwXDBcMFwxNzRcMFwwXDBcMTc0XDBcMFwwXDE3NFwwXDBcMFwxNzRcMFwwXDBcMTc0XDBcMFwwXDE3NFwwXDBcMFwxNzVcMFwwXDBcMTc2XDBcMFwwXDE3NlwwXDBcMFwxNzZcMFwwXDBcMTc2XDBcMFwwXDE3NlwwXDBcMFwxNzZcMFwwXDBcMTc2XDBcMFwwXDE3NlwwXDBcMFwxNzZcMFwwXDBcMTc3XDBcMFwwXDE3OFwwXDBcMFwxNzhcMFwwXDBcMTc4XDBcMFwwXDE3OFwwXDBcMFwxNzhcMFwwXDBcMTc4XDBcMFwwXDE3OFwwXDBcMFwxNzhcMFwwXDBcMTc4XDBcMFwwXDE3OVwwXDBcMFwxNzlcMFwwXDBcMTc5XDBcMFwwXDE3OVwwXDBcMFwxNzlcMFwwXDBcMTc5XDBcMFwwXDE3OVwwXDBcMFwxNzlcMFwwXDBcMTc5XDBcMFwwXDE3OVwwXDBcMFwxNzlcMFwwXDBcMTc5XDBcMFwwXDE4MFwwXDBcMFwxODFcMFwwXDBcMTgzXDBcMFwwXDE4M1wwXDBcMFwxODNcMFwwXDBcMTgzXDBcMFwwXDE3M1wwXDBcMFwxODdcMFwwXDBcMTg4XDBcMFwwXDE5MFwwXDBcMFwxOTBcMFwwXDBcMTkzXDBcMFwwXDE5NFwwXDBcMFwxOTRcMFwwXDBcMTk0XDBcMFwwXDE5NVwwXDBcMFwxOTVcMFwwXDBcMTk1XDBcMFwwXDE5NlwwXDBcMFwxOTZcMFwwXDBcMTk2XDBcMFwwXDE5N1wwXDBcMFwxOTdcMFwwXDBcMTk3XDBcMFwwXDE5OFwwXDBcMFwxOThcMFwwXDBcMTk4XDBcMFwwXDE5OVwwXDBcMFwxOTlcMFwwXDBcMTk5XDBcMFwwXDIwMFwwXDBcMFwyMDBcMFwwXDBcMjAwXDBcMFwwXDIwMVwwXDBcMFwyMDFcMFwwXDBcMjAxXDBcMFwwXDIwMlwwXDBcMFwyMDJcMFwwXDBcMjAyXDBcMFwwXDIwM1wwXDBcMFwyMDNcMFwwXDBcMjAzXDBcMFwwXDIwNFwwXDBcMFwyMDRcMFwwXDBcMjA0XDBcMFwwXDIwNVwwXDBcMFwyMDVcMFwwXDBcMjA2XDBcMFwwXDIwN1wwXDBcMFwyMDdcMFwwXDBcMjExXDBcMFwwXDIxMlwwXDBcMFwyMTJcMFwwXDBcMjEyXDBcMFwwXDIxM1wwXDBcMFwyMTNcMFwwXDBcMjEzXDBcMFwwXDIxNFwwXDBcMFwyMTRcMFwwXDBcMjE0XDBcMFwwXDIxNVwwXDBcMFwyMTVcMFwwXDBcMjE1XDBcMFwwXDIxNlwwXDBcMFwyMTZcMFwwXDBcMjE2XDBcMFwwXDIxN1wwXDBcMFwyMTdcMFwwXDBcMjE3XDBcMFwwXDIxOFwwXDBcMFwyMThcMFwwXDBcMjE4XDBcMFwwXDIxOVwwXDBcMFwyMTlcMFwwXDBcMjE5XDBcMFwwXDIyMFwwXDBcMFwyMjBcMFwwXDBcMjIwXDBcMFwwXDIyMVwwXDBcMFwyMjFcMFwwXDBcMjIxXDBcMFwwXDIyMlwwXDBcMFwyMjJcMFwwXDBcMjIyXDBcMFwwXDIyM1wwXDBcMFwyMjNcMFwwXDBcMjI0XDBcMFwwXDIyNVwwXDBcMFwyMjVcMFwwXDBcMjI5XDBcMFwwXDIzMFwwXDBcMFwyMzBcMFwwXDBcMjMwXDBcMFwwXDIzMVwwXDBcMFwyMzFcMFwwXDBcMjMxXDBcMFwwXDIzMlwwXDBcMFwyMzJcMFwwXDBcMjMyXDBcMFwwXDIzM1wwXDBcMFwyMzNcMFwwXDBcMjMzXDBcMFwwXDIzNFwwXDBcMFwyMzRcMFwwXDBcMjM0XDBcMFwwXDIzNVwwXDBcMFwyMzVcMFwwXDBcMjM1XDBcMFwwXDIzNlwwXDBcMFwyMzZcMFwwXDBcMjM2XDBcMFwwXDIzN1wwXDBcMFwyMzdcMFwwXDBcMjM3XDBcMFwwXDIzOFwwXDBcMFwyMzhcMFwwXDBcMjM4XDBcMFwwXDIzOVwwXDBcMFwyMzlcMFwwXDBcMjM5XDBcMFwwXDI0MFwwXDBcMFwyNDBcMFwwXDBcMjQwXDBcMFwwXDI0MVwwXDBcMFwyNDFcMFwwXDBcMjQyXDBcMFwwXDI0M1wwXDBcMFwyNDNcMFwwXDBcMjQ3XDBcMFwwXDI0OFwwXDBcMFwyNDhcMFwwXDBcMjQ4XDBcMFwwXDI0OVwwXDBcMFwyNDlcMFwwXDBcMjQ5XDBcMFwwXDI1MFwwXDBcMFwyNTBcMFwwXDBcMjUwXDBcMFwwXDI1MVwwXDBcMFwyNTFcMFwwXDBcMjUxXDBcMFwwXDI1MlwwXDBcMFwyNTJcMFwwXDBcMjUyXDBcMFwwXDI1M1wwXDBcMFwyNTNcMFwwXDBcMjUzXDBcMFwwXDI1NFwwXDBcMFwyNTRcMFwwXDBcMjU0XDBcMFwwXDI1NVwwXDBcMFwyNTVcMFwwXDBcMjU1XDBcMFwwXDBcMVwwXDBcMFwxXDBcMFwwXDFcMFwwXDFcMVwwXDBcMVwxXDBcMFwxXDFcMFwwXDJcMVwwXDBcMlwxXDBcMFwyXDFcMFwwXDNcMVwwXDBcM1wxXDBcMFw0XDFcMFwwXDVcMVwwXDBcNVwxXDBcMFw2XDFcMFwwXDdcMVwwXDBcN1wxXDBcMFwxMFwxXDBcMFwxMVwxXDBcMFwxMVwxXDBcMFwxMVwxXDBcMFwxMlwxXDBcMFwxMlwxXDBcMFwxMlwxXDBcMFwxM1wxXDBcMFwxM1wxXDBcMFwxM1wxXDBcMFwxNFwxXDBcMFwxNFwxXDBcMFwxNFwxXDBcMFwxNVwxXDBcMFwxNVwxXDBcMFwxNVwxXDBcMFwxNlwxXDBcMFwxNlwxXDBcMFwxNlwxXDBcMFwxN1wxXDBcMFwxN1wxXDBcMFwxN1wxXDBcMFwxOFwxXDBcMFwxOFwxXDBcMFwxOFwxXDBcMFwxOVwxXDBcMFwxOVwxXDBcMFwxOVwxXDBcMFwyMFwxXDBcMFwyMFwxXDBcMFwyMFwxXDBcMFwyMVwxXDBcMFwyMVwxXDBcMFwyMVwxXDBcMFwyMlwxXDBcMFwyMlwxXDBcMFwyMlwxXDBcMFwyM1wxXDBcMFwyM1wxXDBcMFwyNFwxXDBcMFwyNVwxXDBcMFwyNVwxXDBcMFwyOVwxXDBcMFwzMFwxXDBcMFwzMFwxXDBcMFwzMFwxXDBcMFwzMVwxXDBcMFwzMVwxXDBcMFwzMVwxXDBcMFwzMlwxXDBcMFwzMlwxXDBcMFwzMlwxXDBcMFwzM1wxXDBcMFwzM1wxXDBcMFwzM1wxXDBcMFwzNFwxXDBcMFwzNFwxXDBcMFwzNFwxXDBcMFwzNVwxXDBcMFwzNVwxXDBcMFwzNVwxXDBcMFwzNlwxXDBcMFwzNlwxXDBcMFwzNlwxXDBcMFwzN1wxXDBcMFwzN1wxXDBcMFwzN1wxXDBcMFwzOFwxXDBcMFwzOFwxXDBcMFwzOFwxXDBcMFwzOVwxXDBcMFwzOVwxXDBcMFwzOVwxXDBcMFw0MFwxXDBcMFw0MFwxXDBcMFw0MFwxXDBcMFw0MVwxXDBcMFw0MVwxXDBcMFw0MVwxXDBcMFw0MlwxXDBcMFw0MlwxXDBcMFw0M1wxXDBcMFw0NFwxXDBcMFw0NFwxXDBcMFw0OFwxXDBcMFw0OVwxXDBcMFw0OVwxXDBcMFw0OVwxXDBcMFw1MFwxXDBcMFw1MFwxXDBcMFw1MFwxXDBcMFw1MVwxXDBcMFw1MVwxXDBcMFw1MVwxXDBcMFw1MlwxXDBcMFw1MlwxXDBcMFw1MlwxXDBcMFw1M1wxXDBcMFw1M1wxXDBcMFw1M1wxXDBcMFw1NFwxXDBcMFw1NFwxXDBcMFw1NFwxXDBcMFw1NVwxXDBcMFw1NVwxXDBcMFw1NVwxXDBcMFw1NlwxXDBcMFw1NlwxXDBcMFw1NlwxXDBcMFw1N1wxXDBcMFw1N1wxXDBcMFw1N1wxXDBcMFw1OFwxXDBcMFw1OFwxXDBcMFw1OFwxXDBcMFw1OVwxXDBcMFw1OVwxXDBcMFw1OVwxXDBcMFw2MFwxXDBcMFw2MFwxXDBcMFw2MFwxXDBcMFw2MVwxXDBcMFw2MVwxXDBcMFw2MlwxXDBcMFw2M1wxXDBcMFw2M1wxXDBcMFw2N1wxXDBcMFw2OFwxXDBcMFw2OFwxXDBcMFw2OFwxXDBcMFw2OVwxXDBcMFw2OVwxXDBcMFw2OVwxXDBcMFw3MFwxXDBcMFw3MFwxXDBcMFw3MFwxXDBcMFw3MVwxXDBcMFw3MVwxXDBcMFw3MVwxXDBcMFw3MlwxXDBcMFw3MlwxXDBcMFw3MlwxXDBcMFw3M1wxXDBcMFw3M1wxXDBcMFw3M1wxXDBcMFw3NFwxXDBcMFw3NFwxXDBcMFw3NFwxXDBcMFw3NVwxXDBcMFw3NVwxXDBcMFw3NVwxXDBcMFw3NlwxXDBcMFw3NlwxXDBcMFw3NlwxXDBcMFw3N1wxXDBcMFw3N1wxXDBcMFw3N1wxXDBcMFw3OFwxXDBcMFw3OFwxXDBcMFw3OFwxXDBcMFw3OVwxXDBcMFw3OVwxXDBcMFw3OVwxXDBcMFw4MFwxXDBcMFw4MFwxXDBcMFw4MVwxXDBcMFw4MlwxXDBcMFw4MlwxXDBcMFw4M1wxXDBcMFw4NFwxXDBcMFw4NFwxXDBcMFw4N1wxXDBcMFw4OFwxXDBcMFw4OFwxXDBcMFw4OFwxXDBcMFw4OVwxXDBcMFw4OVwxXDBcMFw4OVwxXDBcMFw5MFwxXDBcMFw5MFwxXDBcMFw5MFwxXDBcMFw5MVwxXDBcMFw5MVwxXDBcMFw5MlwxXDBcMFw5M1wxXDBcMFw5M1wxXDBcMFw5N1wxXDBcMFw5OFwxXDBcMFw5OFwxXDBcMFw5OFwxXDBcMFw5OVwxXDBcMFw5OVwxXDBcMFw5OVwxXDBcMFwxMDBcMVwwXDBcMTAwXDFcMFwwXDEwMFwxXDBcMFwxMDFcMVwwXDBcMTAxXDFcMFwwXDEwMlwxXDBcMFwxMDNcMVwwXDBcMTAzXDFcMFwwXDEwN1wxXDBcMFwxMDhcMVwwXDBcMTA4XDFcMFwwXDEwOFwxXDBcMFwxMDlcMVwwXDBcMTA5XDFcMFwwXDEwOVwxXDBcMFwxMTBcMVwwXDBcMTEwXDFcMFwwXDExMFwxXDBcMFwxMTFcMVwwXDBcMTExXDFcMFwwXDExMlwxXDBcMFwxMTNcMVwwXDBcMTEzXDFcMFwwXDExN1wxXDBcMFwxMThcMVwwXDBcMTE4XDFcMFwwXDExOFwxXDBcMFwxMTlcMVwwXDBcMTE5XDFcMFwwXDExOVwxXDBcMFwxMjBcMVwwXDBcMTIwXDFcMFwwXDEyMFwxXDBcMFwxMjFcMVwwXDBcMTIxXDFcMFwwXDEyMlwxXDBcMFwxMjNcMVwwXDBcMTIzXDFcMFwwXDEyN1wxXDBcMFwxMjdcMVwwXDBcMTI4XDFcMFwwXDEyOFwxXDBcMFwxMjhcMVwwXDBcMTMwXDFcMFwwXDEzMFwxXDBcMFwxMzJcMVwwXDBcMjFcMFwwXDBcOFwwXDBcMFwxMTZcOTdcMTE0XDEwM1wxMDFcMTE2XDExNVwwXDBcMFwwXDBcMjI3XDFcMFwwXDdcMFwwXDBcMTE0XDk3XDEwMFwxMDVcMTE3XDExNVwwXDBcMFwwXDBcMjI3XDFcMFwwXDZcMFwwXDBcOTlcMTExXDExN1wxMTBcMTE2XDBcMFwwXDBcMFwyMjdcMVwwXDBcNVwwXDBcMFwxMDlcMTExXDk4XDExNVwwXDRcMFwwXDBcMjI3XDFcMFwwXDEyXDBcMFwwXDc3XDExMVwxMTBcMTE1XDExNlwxMDFcMTE0XDExNVw3N1w5N1wxMTJcMFw1XDBcMFwwXDIyN1wxXDBcMFwxMlwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMDVcMTEwXDEwMFwxMDFcMTIwXDQxXDBcOFwwXDBcMFwxOVwwXDBcMFwxMlwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMDhcMTA1XDEwOVwxMDVcMTE2XDQxXDBcOFwwXDBcMFwxOVwwXDBcMFwxMVwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMTVcMTE2XDEwMVwxMTJcNDFcMFw4XDBcMFwwXDE5XDBcMFwwXDJcMFwwXDBcMTA1XDBcOVwwXDBcMFwxOFwwXDBcMFwxMlwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMDVcMTEwXDEwMFwxMDFcMTIwXDQxXDBcMTRcMFwwXDBcMThcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA4XDEwNVwxMDlcMTA1XDExNlw0MVwwXDE0XDBcMFwwXDE4XDBcMFwwXDExXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDExNVwxMTZcMTAxXDExMlw0MVwwXDE0XDBcMFwwXDE4XDBcMFwwXDJcMFwwXDBcMTA2XDBcMTVcMFwwXDBcMTdcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA1XDExMFwxMDBcMTAxXDEyMFw0MVwwXDIyXDBcMFwwXDgyXDBcMFwwXDEyXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDEwOFwxMDVcMTA5XDEwNVwxMTZcNDFcMFwyMlwwXDBcMFw4MlwwXDBcMFwxMVwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMTVcMTE2XDEwMVwxMTJcNDFcMFwyMlwwXDBcMFw4MlwwXDBcMFwyXDBcMFwwXDEwNVwwXDIzXDBcMFwwXDgxXDBcMFwwXDJcMFwwXDBcMTIwXDBcNDRcMFwwXDBcODFcMFwwXDBcMlwwXDBcMFwxMjFcMFw1NFwwXDBcMFw4MVwwXDBcMFw3XDBcMFwwXDExNlw2N1wxMTFcMTE3XDExMFwxMTZcMFw4M1wwXDBcMFwyMjdcMVwwXDBcOVwwXDBcMFwxMTZcMTA5XDExMlw2N1wxMTFcMTE3XDExMFwxMTZcMFw4NFwwXDBcMFwyMjdcMVwwXDBcMVwwXDBcMFwxMFwwXDBcMFwxMTZcNjZcMTAxXDExNVwxMTZcODNcMTA1XDEwMFwxMDFcMFwyNTFcMlwwXDBcM1wwXDBcMFwzXDBcMFwwXDNcMFwwXDBcNVwwXDBcMFw1XDBcMFwwXDVcMFwwXDBcNlwwXDBcMFw3NVwwXDBcMFw3NVwwXDBcMFw3NVwwXDBcMFw3N1wwXDBcMFw3OFwwXDBcMFwxNTlcMFwwXDBcMTU5XDBcMFwwXDE1OVwwXDBcMFwxNjFcMFwwXDBcMTMyXDFcMFwwXDEzMlwxXDBcMFwxMzJcMVwwXDBcMTM1XDFcMFwwXDEzNVwxXDBcMFwxMzVcMVwwXDBcMTM1XDFcMFwwXDEzNVwxXDBcMFwxMzZcMVwwXDBcMTM3XDFcMFwwXDEzN1wxXDBcMFwxMzdcMVwwXDBcMTM4XDFcMFwwXDEzOFwxXDBcMFwxMzhcMVwwXDBcMTM4XDFcMFwwXDEzOFwxXDBcMFwxMzhcMVwwXDBcMTM4XDFcMFwwXDEzOFwxXDBcMFwxMzhcMVwwXDBcMTQwXDFcMFwwXDE0MFwxXDBcMFwxNDBcMVwwXDBcMTQwXDFcMFwwXDE0MFwxXDBcMFwxNDBcMVwwXDBcMTQwXDFcMFwwXDE0MVwxXDBcMFwxNDFcMVwwXDBcMTQxXDFcMFwwXDE0MVwxXDBcMFwxNDFcMVwwXDBcMTQxXDFcMFwwXDE0MVwxXDBcMFwxNDFcMVwwXDBcMTQxXDFcMFwwXDE0MVwxXDBcMFwxNDJcMVwwXDBcMTQyXDFcMFwwXDE0MlwxXDBcMFwxNDJcMVwwXDBcMTQyXDFcMFwwXDE0MlwxXDBcMFwxNDNcMVwwXDBcMTQzXDFcMFwwXDE0M1wxXDBcMFwxNDNcMVwwXDBcMTQzXDFcMFwwXDE0M1wxXDBcMFwxNDRcMVwwXDBcMTQ1XDFcMFwwXDE0NVwxXDBcMFwxNDVcMVwwXDBcMTQ1XDFcMFwwXDE0NlwxXDBcMFwxNDZcMVwwXDBcMTQ2XDFcMFwwXDE0NlwxXDBcMFwxNDZcMVwwXDBcMTQ2XDFcMFwwXDE0NlwxXDBcMFwxNDZcMVwwXDBcMTQ2XDFcMFwwXDE0NlwxXDBcMFwxNDZcMVwwXDBcMTQ2XDFcMFwwXDE0NlwxXDBcMFwxNDZcMVwwXDBcMTQ2XDFcMFwwXDE0NlwxXDBcMFwxNDdcMVwwXDBcMTQ1XDFcMFwwXDE1MFwxXDBcMFwxNTBcMVwwXDBcMTUwXDFcMFwwXDE1MFwxXDBcMFwxNTBcMVwwXDBcMTUwXDFcMFwwXDE1MFwxXDBcMFwxNTBcMVwwXDBcMTUwXDFcMFwwXDE1MFwxXDBcMFwxNTBcMVwwXDBcMTUwXDFcMFwwXDE1MFwxXDBcMFwxNTBcMVwwXDBcMTUwXDFcMFwwXDE1MVwxXDBcMFwxNTFcMVwwXDBcMTUxXDFcMFwwXDE1MVwxXDBcMFwxNTFcMVwwXDBcMTUxXDFcMFwwXDE1MVwxXDBcMFwxNTFcMVwwXDBcMTUxXDFcMFwwXDE1MVwxXDBcMFwxNTFcMVwwXDBcMTUxXDFcMFwwXDE1MVwxXDBcMFwxNTFcMVwwXDBcMTUxXDFcMFwwXDE1MVwxXDBcMFwxNTFcMVwwXDBcMTUxXDFcMFwwXDE1MVwxXDBcMFwxNTFcMVwwXDBcMTUxXDFcMFwwXDE1MVwxXDBcMFwxNTFcMVwwXDBcMTUxXDFcMFwwXDE1MVwxXDBcMFwxNTFcMVwwXDBcMTUxXDFcMFwwXDE1MVwxXDBcMFwxNTFcMVwwXDBcMTUxXDFcMFwwXDE1MVwxXDBcMFwxNTFcMVwwXDBcMTUxXDFcMFwwXDE1MVwxXDBcMFwxNTJcMVwwXDBcMTUyXDFcMFwwXDE1MlwxXDBcMFwxNTJcMVwwXDBcMTUyXDFcMFwwXDE1MlwxXDBcMFwxNTJcMVwwXDBcMTUyXDFcMFwwXDE1M1wxXDBcMFwxNTVcMVwwXDBcMTU3XDFcMFwwXDE1N1wxXDBcMFwxNTdcMVwwXDBcMTU3XDFcMFwwXDE1N1wxXDBcMFwxNTdcMVwwXDBcMTU3XDFcMFwwXDE1N1wxXDBcMFwxNTdcMVwwXDBcMTU3XDFcMFwwXDE1N1wxXDBcMFwxNTdcMVwwXDBcMTU3XDFcMFwwXDE1N1wxXDBcMFwxNTdcMVwwXDBcMTU4XDFcMFwwXDE1OFwxXDBcMFwxNThcMVwwXDBcMTU5XDFcMFwwXDE1OVwxXDBcMFwxNTlcMVwwXDBcMTU5XDFcMFwwXDE1OVwxXDBcMFwxNTlcMVwwXDBcMTU5XDFcMFwwXDE1OVwxXDBcMFwxNTlcMVwwXDBcMTU5XDFcMFwwXDE1OVwxXDBcMFwxNTlcMVwwXDBcMTU5XDFcMFwwXDE1OVwxXDBcMFwxNTlcMVwwXDBcMTU5XDFcMFwwXDE1OVwxXDBcMFwxNTlcMVwwXDBcMTU5XDFcMFwwXDE1OVwxXDBcMFwxNTlcMVwwXDBcMTU5XDFcMFwwXDE1OVwxXDBcMFwxNTlcMVwwXDBcMTU5XDFcMFwwXDE1OVwxXDBcMFwxNTlcMVwwXDBcMTYwXDFcMFwwXDE2MFwxXDBcMFwxNjBcMVwwXDBcMTYwXDFcMFwwXDE2MFwxXDBcMFwxNjBcMVwwXDBcMTYwXDFcMFwwXDE2MFwxXDBcMFwxNjBcMVwwXDBcMTYwXDFcMFwwXDE2MFwxXDBcMFwxNjBcMVwwXDBcMTYwXDFcMFwwXDE2MFwxXDBcMFwxNjBcMVwwXDBcMTYwXDFcMFwwXDE2MFwxXDBcMFwxNjBcMVwwXDBcMTYwXDFcMFwwXDE2MFwxXDBcMFwxNjBcMVwwXDBcMTYwXDFcMFwwXDE2MVwxXDBcMFwxNjRcMVwwXDBcMTY2XDFcMFwwXDE2NlwxXDBcMFwxNjZcMVwwXDBcMTY2XDFcMFwwXDE2NlwxXDBcMFwxNjZcMVwwXDBcMTY2XDFcMFwwXDE2NlwxXDBcMFwxNjZcMVwwXDBcMTY2XDFcMFwwXDE2NlwxXDBcMFwxNjZcMVwwXDBcMTY2XDFcMFwwXDE2NlwxXDBcMFwxNjZcMVwwXDBcMTY2XDFcMFwwXDE2NlwxXDBcMFwxNjZcMVwwXDBcMTY3XDFcMFwwXDE2N1wxXDBcMFwxNjdcMVwwXDBcMTY3XDFcMFwwXDE2N1wxXDBcMFwxNjdcMVwwXDBcMTY4XDFcMFwwXDE2OFwxXDBcMFwxNjhcMVwwXDBcMTY4XDFcMFwwXDE2OFwxXDBcMFwxNjhcMVwwXDBcMTY5XDFcMFwwXDE3MFwxXDBcMFwxNzBcMVwwXDBcMTcwXDFcMFwwXDE3MFwxXDBcMFwxNzFcMVwwXDBcMTcxXDFcMFwwXDE3MVwxXDBcMFwxNzFcMVwwXDBcMTcxXDFcMFwwXDE3MVwxXDBcMFwxNzFcMVwwXDBcMTcxXDFcMFwwXDE3MVwxXDBcMFwxNzFcMVwwXDBcMTcxXDFcMFwwXDE3MVwxXDBcMFwxNzFcMVwwXDBcMTcxXDFcMFwwXDE3MVwxXDBcMFwxNzFcMVwwXDBcMTcyXDFcMFwwXDE3MFwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc1XDFcMFwwXDE3NVwxXDBcMFwxNzVcMVwwXDBcMTc2XDFcMFwwXDE3NlwxXDBcMFwxNzZcMVwwXDBcMTc2XDFcMFwwXDE3NlwxXDBcMFwxNzZcMVwwXDBcMTc2XDFcMFwwXDE3NlwxXDBcMFwxNzZcMVwwXDBcMTc2XDFcMFwwXDE3NlwxXDBcMFwxNzdcMVwwXDBcMTc3XDFcMFwwXDE3N1wxXDBcMFwxNzdcMVwwXDBcMTc3XDFcMFwwXDE3N1wxXDBcMFwxNzdcMVwwXDBcMTc3XDFcMFwwXDE3N1wxXDBcMFwxNzhcMVwwXDBcMTgwXDFcMFwwXDE4MVwxXDBcMFwxODFcMVwwXDBcMTgxXDFcMFwwXDE4MVwxXDBcMFwxODFcMVwwXDBcMTgxXDFcMFwwXDE4MVwxXDBcMFwxODFcMVwwXDBcMTgxXDFcMFwwXDE4MVwxXDBcMFwxODFcMVwwXDBcMTgxXDFcMFwwXDE4MVwxXDBcMFwxODFcMVwwXDBcMTgxXDFcMFwwXDE4MVwxXDBcMFwxODFcMVwwXDBcMTgyXDFcMFwwXDE4MlwxXDBcMFwxODJcMVwwXDBcMTgyXDFcMFwwXDE4MlwxXDBcMFwxODJcMVwwXDBcMTgyXDFcMFwwXDE4MlwxXDBcMFwxODJcMVwwXDBcMTgyXDFcMFwwXDE4MlwxXDBcMFwxODJcMVwwXDBcMTgyXDFcMFwwXDE4MlwxXDBcMFwxODJcMVwwXDBcMTgyXDFcMFwwXDE4M1wxXDBcMFwxODNcMVwwXDBcMTgzXDFcMFwwXDE4M1wxXDBcMFwxODNcMVwwXDBcMTgzXDFcMFwwXDE4M1wxXDBcMFwxODNcMVwwXDBcMTgzXDFcMFwwXDE4M1wxXDBcMFwxODNcMVwwXDBcMTgzXDFcMFwwXDE4M1wxXDBcMFwxODNcMVwwXDBcMTgzXDFcMFwwXDE4M1wxXDBcMFwxODNcMVwwXDBcMTgzXDFcMFwwXDE4M1wxXDBcMFwxODNcMVwwXDBcMTgzXDFcMFwwXDE4M1wxXDBcMFwxODNcMVwwXDBcMTgzXDFcMFwwXDE4M1wxXDBcMFwxODNcMVwwXDBcMTgzXDFcMFwwXDE4M1wxXDBcMFwxODNcMVwwXDBcMTgzXDFcMFwwXDE4M1wxXDBcMFwxODNcMVwwXDBcMTgzXDFcMFwwXDE4M1wxXDBcMFwxODNcMVwwXDBcMTg0XDFcMFwwXDE4NFwxXDBcMFwxODRcMVwwXDBcMTg1XDFcMFwwXDE4NVwxXDBcMFwxODVcMVwwXDBcMTg1XDFcMFwwXDE4NlwxXDBcMFwxODZcMVwwXDBcMTg2XDFcMFwwXDE4N1wxXDBcMFwxODdcMVwwXDBcMTg3XDFcMFwwXDE4N1wxXDBcMFwxODdcMVwwXDBcMTg4XDFcMFwwXDE4OFwxXDBcMFwxODhcMVwwXDBcMTg4XDFcMFwwXDE4OFwxXDBcMFwxODhcMVwwXDBcMTg4XDFcMFwwXDE4OFwxXDBcMFwxODhcMVwwXDBcMTg5XDFcMFwwXDE5MVwxXDBcMFwxOTJcMVwwXDBcMTkyXDFcMFwwXDE5MlwxXDBcMFwxOTJcMVwwXDBcMTkyXDFcMFwwXDE5MlwxXDBcMFwxOTJcMVwwXDBcMTkyXDFcMFwwXDE5MlwxXDBcMFwxOTJcMVwwXDBcMTkyXDFcMFwwXDE5MlwxXDBcMFwxOTJcMVwwXDBcMTkyXDFcMFwwXDE5MlwxXDBcMFwxOTJcMVwwXDBcMTkzXDFcMFwwXDE5M1wxXDBcMFwxOTNcMVwwXDBcMTkzXDFcMFwwXDE5M1wxXDBcMFwxOTNcMVwwXDBcMTkzXDFcMFwwXDE5M1wxXDBcMFwxOTNcMVwwXDBcMTkzXDFcMFwwXDE5M1wxXDBcMFwxOTNcMVwwXDBcMTkzXDFcMFwwXDE5M1wxXDBcMFwxOTNcMVwwXDBcMTkzXDFcMFwwXDE5M1wxXDBcMFwxOTNcMVwwXDBcMTkzXDFcMFwwXDE5M1wxXDBcMFwxOTNcMVwwXDBcMTkzXDFcMFwwXDE5M1wxXDBcMFwxOTNcMVwwXDBcMTkzXDFcMFwwXDE5M1wxXDBcMFwxOTNcMVwwXDBcMTkzXDFcMFwwXDE5M1wxXDBcMFwxOTNcMVwwXDBcMTkzXDFcMFwwXDE5M1wxXDBcMFwxOTNcMVwwXDBcMTk0XDFcMFwwXDE5NFwxXDBcMFwxOTRcMVwwXDBcMTk1XDFcMFwwXDE5NVwxXDBcMFwxOTVcMVwwXDBcMTk1XDFcMFwwXDE5NlwxXDBcMFwxOTZcMVwwXDBcMTk2XDFcMFwwXDE5N1wxXDBcMFwxOTdcMVwwXDBcMTk3XDFcMFwwXDE5N1wxXDBcMFwxOTdcMVwwXDBcMTk4XDFcMFwwXDE5OFwxXDBcMFwxOThcMVwwXDBcMTk4XDFcMFwwXDE5OFwxXDBcMFwxOThcMVwwXDBcMTk4XDFcMFwwXDE5OFwxXDBcMFwxOThcMVwwXDBcMTk5XDFcMFwwXDIwMVwxXDBcMFwyMDJcMVwwXDBcMjAyXDFcMFwwXDIwMlwxXDBcMFwyMDJcMVwwXDBcMjAyXDFcMFwwXDIwMlwxXDBcMFwyMDJcMVwwXDBcMjAyXDFcMFwwXDIwMlwxXDBcMFwyMDJcMVwwXDBcMjAyXDFcMFwwXDIwMlwxXDBcMFwyMDJcMVwwXDBcMjAyXDFcMFwwXDIwMlwxXDBcMFwyMDJcMVwwXDBcMjAyXDFcMFwwXDIwMlwxXDBcMFwyMDJcMVwwXDBcMjAyXDFcMFwwXDIwMlwxXDBcMFwyMDJcMVwwXDBcMjAyXDFcMFwwXDIwMlwxXDBcMFwyMDNcMVwwXDBcMjAzXDFcMFwwXDIwM1wxXDBcMFwyMDNcMVwwXDBcMjAzXDFcMFwwXDIwM1wxXDBcMFwyMDNcMVwwXDBcMjAzXDFcMFwwXDIwM1wxXDBcMFwyMDNcMVwwXDBcMjAzXDFcMFwwXDIwM1wxXDBcMFwyMDNcMVwwXDBcMjAzXDFcMFwwXDIwM1wxXDBcMFwyMDNcMVwwXDBcMjAzXDFcMFwwXDIwM1wxXDBcMFwyMDNcMVwwXDBcMjAzXDFcMFwwXDIwM1wxXDBcMFwyMDNcMVwwXDBcMjAzXDFcMFwwXDIwM1wxXDBcMFwyMDNcMVwwXDBcMjAzXDFcMFwwXDIwM1wxXDBcMFwyMDNcMVwwXDBcMjAzXDFcMFwwXDIwM1wxXDBcMFwyMDNcMVwwXDBcMjAzXDFcMFwwXDIwM1wxXDBcMFwyMDRcMVwwXDBcMjA0XDFcMFwwXDIwNFwxXDBcMFwyMDVcMVwwXDBcMjA1XDFcMFwwXDIwNVwxXDBcMFwyMDVcMVwwXDBcMjA2XDFcMFwwXDIwNlwxXDBcMFwyMDZcMVwwXDBcMjA3XDFcMFwwXDIwN1wxXDBcMFwyMDdcMVwwXDBcMjA3XDFcMFwwXDIwN1wxXDBcMFwyMDhcMVwwXDBcMjA4XDFcMFwwXDIwOFwxXDBcMFwyMDhcMVwwXDBcMjA4XDFcMFwwXDIwOFwxXDBcMFwyMDhcMVwwXDBcMjA4XDFcMFwwXDIwOFwxXDBcMFwyMDlcMVwwXDBcMjExXDFcMFwwXDIxMlwxXDBcMFwyMTJcMVwwXDBcMjEyXDFcMFwwXDIxMlwxXDBcMFwyMTJcMVwwXDBcMjEyXDFcMFwwXDIxMlwxXDBcMFwyMTJcMVwwXDBcMjEzXDFcMFwwXDIxM1wxXDBcMFwyMTNcMVwwXDBcMjEzXDFcMFwwXDIxM1wxXDBcMFwyMTNcMVwwXDBcMjEzXDFcMFwwXDIxM1wxXDBcMFwyMTNcMVwwXDBcMjEzXDFcMFwwXDIxM1wxXDBcMFwyMTNcMVwwXDBcMjEzXDFcMFwwXDIxM1wxXDBcMFwyMTNcMVwwXDBcMjEzXDFcMFwwXDIxM1wxXDBcMFwyMTNcMVwwXDBcMjEzXDFcMFwwXDIxM1wxXDBcMFwyMTNcMVwwXDBcMjEzXDFcMFwwXDIxM1wxXDBcMFwyMTNcMVwwXDBcMjEzXDFcMFwwXDIxM1wxXDBcMFwyMTNcMVwwXDBcMjEzXDFcMFwwXDIxM1wxXDBcMFwyMTNcMVwwXDBcMjEzXDFcMFwwXDIxM1wxXDBcMFwyMTNcMVwwXDBcMjE0XDFcMFwwXDIxNFwxXDBcMFwyMTRcMVwwXDBcMjE1XDFcMFwwXDIxNVwxXDBcMFwyMTVcMVwwXDBcMjE1XDFcMFwwXDIxNlwxXDBcMFwyMTZcMVwwXDBcMjE2XDFcMFwwXDIxN1wxXDBcMFwyMTdcMVwwXDBcMjE3XDFcMFwwXDIxN1wxXDBcMFwyMTdcMVwwXDBcMjE4XDFcMFwwXDIxOFwxXDBcMFwyMThcMVwwXDBcMjE4XDFcMFwwXDIxOFwxXDBcMFwyMThcMVwwXDBcMjE4XDFcMFwwXDIxOFwxXDBcMFwyMThcMVwwXDBcMjE5XDFcMFwwXDIxOVwxXDBcMFwyMTlcMVwwXDBcMjIxXDFcMFwwXDIyM1wxXDBcMFwyMjRcMVwwXDBcMjI0XDFcMFwwXDIyNFwxXDBcMFwyMjRcMVwwXDBcMjI0XDFcMFwwXDIyNFwxXDBcMFwyMjRcMVwwXDBcMjI0XDFcMFwwXDIyNFwxXDBcMFwyMjRcMVwwXDBcMjI0XDFcMFwwXDIyNFwxXDBcMFwyMjRcMVwwXDBcMjI0XDFcMFwwXDIyNFwxXDBcMFwyMjRcMVwwXDBcMjI0XDFcMFwwXDIyNFwxXDBcMFwyMjRcMVwwXDBcMjI0XDFcMFwwXDIyNFwxXDBcMFwyMjRcMVwwXDBcMjI0XDFcMFwwXDIyNFwxXDBcMFwyMjVcMVwwXDBcMjI1XDFcMFwwXDIyNVwxXDBcMFwyMjVcMVwwXDBcMjI1XDFcMFwwXDIyNVwxXDBcMFwyMjZcMVwwXDBcMjI3XDFcMFwwXDIyN1wxXDBcMFwyMjdcMVwwXDBcMjI3XDFcMFwwXDIyOFwxXDBcMFwyMjhcMVwwXDBcMjI4XDFcMFwwXDIyOFwxXDBcMFwyMjhcMVwwXDBcMjI4XDFcMFwwXDIyOFwxXDBcMFwyMjhcMVwwXDBcMjI4XDFcMFwwXDIyOFwxXDBcMFwyMjhcMVwwXDBcMjI4XDFcMFwwXDIyOFwxXDBcMFwyMjhcMVwwXDBcMjI4XDFcMFwwXDIyOFwxXDBcMFwyMjlcMVwwXDBcMjI3XDFcMFwwXDIzMlwxXDBcMFwyMzJcMVwwXDBcMjMyXDFcMFwwXDIzMlwxXDBcMFwyMzJcMVwwXDBcMjMyXDFcMFwwXDIzMlwxXDBcMFwyMzJcMVwwXDBcMjMyXDFcMFwwXDIzMlwxXDBcMFwyMzJcMVwwXDBcMjMyXDFcMFwwXDIzMlwxXDBcMFwyMzJcMVwwXDBcMjMyXDFcMFwwXDIzMlwxXDBcMFwyMzJcMVwwXDBcMjMyXDFcMFwwXDIzMlwxXDBcMFwyMzJcMVwwXDBcMjMyXDFcMFwwXDIzMlwxXDBcMFwyMzJcMVwwXDBcMjMyXDFcMFwwXDIzM1wxXDBcMFwyMzNcMVwwXDBcMjMzXDFcMFwwXDIzM1wxXDBcMFwyMzNcMVwwXDBcMjMzXDFcMFwwXDIzM1wxXDBcMFwyMzNcMVwwXDBcMjMzXDFcMFwwXDIzNFwxXDBcMFwyMzRcMVwwXDBcMjM0XDFcMFwwXDIzNlwxXDBcMFwxMzVcMVwwXDBcMjQzXDFcMFwwXDI0M1wxXDBcMFwyNDNcMVwwXDBcMjQzXDFcMFwwXDI0M1wxXDBcMFwyNDZcMVwwXDBcMjdcMFwwXDBcMTRcMFwwXDBcMTE2XDY2XDEwMVwxMTVcMTE2XDgwXDExMVwxMTVcMTA1XDExNlwxMDVcMTExXDExMFwwXDZcMFwwXDBcMjUwXDJcMFwwXDEwXDBcMFwwXDExNlw2NlwxMDFcMTE1XDExNlw4M1wxMDVcMTAwXDEwMVwwXDExXDBcMFwwXDI1MFwyXDBcMFwxMlwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMDVcMTEwXDEwMFwxMDFcMTIwXDQxXDBcMjNcMFwwXDBcMjQ1XDJcMFwwXDEyXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDEwOFwxMDVcMTA5XDEwNVwxMTZcNDFcMFwyM1wwXDBcMFwyNDVcMlwwXDBcMTFcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTE1XDExNlwxMDFcMTEyXDQxXDBcMjNcMFwwXDBcMjQ1XDJcMFwwXDJcMFwwXDBcMTA1XDBcMjRcMFwwXDBcMjQ0XDJcMFwwXDdcMFwwXDBcMTA1XDExNVw4M1w5N1wxMDJcMTAxXDBcMjVcMFwwXDBcMjQ0XDJcMFwwXDJcMFwwXDBcOTlcMFw2MFwwXDBcMFwxNDdcMFwwXDBcNVwwXDBcMFwxMDlcMTExXDk4XDExNVwwXDY2XDBcMFwwXDE0N1wwXDBcMFw2XDBcMFwwXDk5XDExMVwxMTdcMTEwXDExNlwwXDY3XDBcMFwwXDE0N1wwXDBcMFwxMlwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMDVcMTEwXDEwMFwxMDFcMTIwXDQxXDBcNzBcMFwwXDBcODlcMFwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA4XDEwNVwxMDlcMTA1XDExNlw0MVwwXDcwXDBcMFwwXDg5XDBcMFwwXDExXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDExNVwxMTZcMTAxXDExMlw0MVwwXDcwXDBcMFwwXDg5XDBcMFwwXDJcMFwwXDBcMTA2XDBcNzFcMFwwXDBcODhcMFwwXDBcMlwwXDBcMFw5OVwwXDI0MVwwXDBcMFw4N1wxXDBcMFw1XDBcMFwwXDEwOVwxMTFcOThcMTE1XDBcMjQ3XDBcMFwwXDg3XDFcMFwwXDZcMFwwXDBcOTlcMTExXDExN1wxMTBcMTE2XDBcMjQ4XDBcMFwwXDg3XDFcMFwwXDEyXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDEwNVwxMTBcMTAwXDEwMVwxMjBcNDFcMFwyNTFcMFwwXDBcMTRcMVwwXDBcMTJcMFwwXDBcNDBcMTAyXDExMVwxMTRcMzJcMTA4XDEwNVwxMDlcMTA1XDExNlw0MVwwXDI1MVwwXDBcMFwxNFwxXDBcMFwxMVwwXDBcMFw0MFwxMDJcMTExXDExNFwzMlwxMTVcMTE2XDEwMVwxMTJcNDFcMFwyNTFcMFwwXDBcMTRcMVwwXDBcMlwwXDBcMFwxMDZcMFwyNTJcMFwwXDBcMTNcMVwwXDBcNVwwXDBcMFwxMDlcMTExXDk4XDExNVwwXDE4NFwyXDBcMFwyNDRcMlwwXDBcNlwwXDBcMFw5OVwxMTFcMTE3XDExMFwxMTZcMFwxODVcMlwwXDBcMjQ0XDJcMFwwXDEyXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDEwNVwxMTBcMTAwXDEwMVwxMjBcNDFcMFwxODhcMlwwXDBcMjA3XDJcMFwwXDEyXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDEwOFwxMDVcMTA5XDEwNVwxMTZcNDFcMFwxODhcMlwwXDBcMjA3XDJcMFwwXDExXDBcMFwwXDQwXDEwMlwxMTFcMTE0XDMyXDExNVwxMTZcMTAxXDExMlw0MVwwXDE4OFwyXDBcMFwyMDdcMlwwXDBcMlwwXDBcMFwxMDZcMFwxODlcMlwwXDBcMjA2XDJcMFwwXDBcMFwwXDAnDQoNCmxvYWRzdHJpbmcoY29kZSkgKCk=]]></script>
+		<script name="[RP] North Sea Serpents.lua"><![CDATA[LS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQotLS0tLS0tIE5vcnRoIFNlYSBTZXJwZW50cyAtLS0tLS0NCi0tLS1CeSBYaWFvc3Bpa2UgJiBKb3Nod2E1MzQtLS0tLQ0KLS0tLS0tLS0tLS0tRW5qb3khISEtLS0tLS0tLS0tLS0tDQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCg0KLS0tLS0tLS0tLS0gQlAgU0VUVVAgLS0tLS0tLS0tLS0tDQotLSBbQlAgMV0gLSBNYWluDQotLSBbQlAgMl0gLSBQb3Rpb25zDQotLSBbQlAgM10gLSBBbW11bml0aW9uDQotLSBbQlAgNF0gLSBQcm9kdWN0cw0KLS0gW0JQIDVdIC0gUmFyZXMNCi0tIFtCUCA2XSAtIEdvbGQNCg0KLS0tLS0tLS0tLS0gRFAgU0VUVVAgLS0tLS0tLS0tLS0tDQotLSBbRFAgMV0gLS0gUmFyZXMNCi0tIFtEUCAyXSAtLSBQcm9kdWN0cw0KLS0gW0RQIDNdIC0tIFJpbmdzDQotLSBbRFAgNF0gLS0gTGV2aWF0aGFuIExvb3QgKFRhc2tlciB3aWxsIGJlIGltcGxlbWVudGVkKQ0KDQotLS0tLS0tLS0tIFNldHRpbmdzIC0tLS0tLS0tLQ0KbG9jYWwgTWluTWFuYSA9IDEwMCAtLS0gSG93IG1hbnkgbWFuYSBwb3Rpb25zIHVudGlsIHlvdSBsZWF2ZSB0aGUgaHVudC4NCmxvY2FsIE1heE1hbmEgPSA3MDAgLS0tIEhvdyBtYW55IG1hbmEgcG90aW9ucyB5b3UgYmVnaW4gdGhlIGh1bnQgd2l0aC4NCg0KbG9jYWwgTWluSGVhbHRoID0gMjAgLS0tIEhvdyBtYW55IGhlYWx0aCBwb3Rpb25zIHVudGlsIHlvdSBsZWF2ZSB0aGUgaHVudC4NCmxvY2FsIE1heEhlYWx0aCA9IDUwIC0tLSBIb3cgbWFueSBoZWFsdGggcG90aW9ucyB5b3UgYmVnaW4gdGhlIGh1bnQgd2l0aC4NCg0KbG9jYWwgQW1tb0lEID0gMTU3OTMgLS0tIFRoZSBpdGVtIElEIG9mIHRoZSBhbW11bml0aW9uIHlvdSB3aWxsIHVzZS4NCmxvY2FsIE1pbkFtbW8gPSAyMDAgLS0tIEhvdyBtdWNoIGFtbXVuaXRpb24gdW50aWwgeW91IGxlYXZlIHRoZSBodW50Lg0KbG9jYWwgTWF4QW1tbyA9IDEzMDAgLS0tIEhvdyBtdWNoIGFtbXVuaXRpb24geW91IGJlZ2luIHRoZSBodW50IHdpdGguDQpsb2NhbCBBbW1vUHJpY2UgPSAyMCAtLS0gSG93IG11Y2ggZG9lcyB5b3VyIGFtbXVuaXRpb24gY29zdC4NCg0KLS0tLS0tLS0tIEhVTlQgU0VUVElOR1MgLS0tLS0tLS0tDQpsb2NhbCBHb2xkQlAgPSA4ODYwIC0tLSBJdGVtIElEIG9mIHlvdXIgZ29sZCBiYWNrcGFjay4NCmxvY2FsIE1pbkNhcCA9IDEwMCAtLS0tIGlmIGxlc3MgdGhlbiBzY3JpcHQgd2lsbCBleGl0IHNwYXduDQpsb2NhbCBIdW50TG9jYXRpb24gPSAnYm90aCcgLS0tIENob29zZSBpZiB5b3Ugd2FudCB0byBodW50IHRoZSAnbm9ydGgnIHBhcnQgb3IgJ3NvdXRoJyBwYXJ0IG9yICdib3RoJyBvZiBOb3J0aCBTZWEgU2VycGVudHMNCg0KLS0tLS0tLS0tIEVYVFJBIFNFVFRJTkdTIC0tLS0tLS0tDQpsb2NhbCBTb2Z0Ym9vdHMgPSB0cnVlDQpsb2NhbCBMb2dvdXRTdGFtaW5hID0gdHJ1ZSAtLS0gRG8geW91IHdhbnQgdG8gbG9nb3V0IGlmIGxvdyBzdGFtaW5hPw0KbG9jYWwgTWluU3RhbWluYSA9IDE4MDAgLS0tIEhvdyBtdWNoIHN0YW1pbmEgZG8geW91IHdhbnQgdG8gbG9nIG91dCBhdD8gKDYwID0gMSBob3VyKQ0KbG9jYWwgU2tpbGwgPSAnZGlzdGFuY2UnIC0tLSBXaGF0IHNraWxsIGRvIHlvdSB3YW50IHRvIHRyYWluPyAoc3dvcmQsIGNsdWIsIGF4ZSwgZGlzdGFuY2UsIG1hZ2ljKQ0KDQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQotLS0tLS0tLS0tLS0tLS0tLS0gRE8gTk9UIFRPVUNIIFRISVMgQ09ERSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KLS0tLS0tLS0tLS0tLS0tLS0tLS0gSUYgWU9VIERPIE5PVCBLTk9XIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCi0tLS0tLS0tLS0tLS0tLS0tLS0tIFdIQVQgWU9VIEFSRSBET0lORyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQoNClRhcmdldGluZy5TdGFydCgpDQpMb290ZXIuU3RhcnQoKQ0KDQpyZWdpc3RlckV2ZW50TGlzdGVuZXIoV0FMS0VSX1NFTEVDVExBQkVMLCAib25XYWxrZXJTZWxlY3RMYWJlbCIpDQoNCiAgICBwcmludChbWw0KICAgIE5vcnRoIFNlYSBTZXJwZW50cyBieSBYaWFvc3Bpa2UgJiBKb3Nod2E1MzRdXSkNCiAgICB3YWl0KDUwMDApDQoJDQpmdW5jdGlvbiBvbldhbGtlclNlbGVjdExhYmVsKGxhYmVsTmFtZSkNCglpZiAobGFiZWxOYW1lID09ICJDaGVja2VyTiIpIHRoZW4NCgkJaWYgKEh1bnRMb2NhdGlvbiA9PSAnbm9ydGgnKSB0aGVuDQoJCQlpZiAoU2VsZi5JdGVtQ291bnQoMjM3KSA8PSBNaW5NYW5hKSBvciAoU2VsZi5DYXAoKSA8IE1pbkNhcCkgb3IgKFNlbGYuSXRlbUNvdW50KDc2NDIpIDw9IE1pbkhlYWx0aCkgb3IgKChMb2dvdXRTdGFtaW5hKSBhbmQgKFNlbGYuU3RhbWluYSgpIDwgODQwKSkgdGhlbiANCgkJCQlXYWxrZXIuR290bygiTGVhdmUiKQ0KCQkJZWxzZQ0KCQkJCVdhbGtlci5Hb3RvKCJLZWVwSHVudGluZ04iKQ0KCQkJZW5kCQ0KCQllbHNlaWYgKEh1bnRMb2NhdGlvbiA9PSAnYm90aCcpIHRoZW4NCgkJCWlmIChTZWxmLkl0ZW1Db3VudCgyMzcpIDw9IE1pbk1hbmEpIG9yIChTZWxmLkNhcCgpIDwgTWluQ2FwKSBvciAoU2VsZi5JdGVtQ291bnQoNzY0MikgPD0gTWluSGVhbHRoKSBvciAoKExvZ291dFN0YW1pbmEpIGFuZCAoU2VsZi5TdGFtaW5hKCkgPCA4NDApKSB0aGVuIA0KCQkJCVdhbGtlci5Hb3RvKCJMZWF2ZSIpDQoJCQllbHNlDQoJCQkJV2Fsa2VyLkdvdG8oIktlZXBIdW50aW5nUyIpDQoJCQllbmQJDQoJCWVuZA0KCQkJDQoJZWxzZWlmIChsYWJlbE5hbWUgPT0gIkNoZWNrZXJTIikgdGhlbg0KCQlpZiAoSHVudExvY2F0aW9uID09ICdzb3V0aCcpIHRoZW4NCgkJCWlmIChTZWxmLkl0ZW1Db3VudCgyMzcpIDw9IE1pbk1hbmEpIG9yIChTZWxmLkNhcCgpIDwgTWluQ2FwKSBvciAoU2VsZi5JdGVtQ291bnQoNzY0MikgPD0gTWluSGVhbHRoKSBvciAoKExvZ291dFN0YW1pbmEpIGFuZCAoU2VsZi5TdGFtaW5hKCkgPCA4NDApKSB0aGVuIA0KCQkJCVdhbGtlci5Hb3RvKCJMZWF2ZSIpDQoJCQllbHNlDQoJCQkJV2Fsa2VyLkdvdG8oIktlZXBIdW50aW5nUyIpDQoJCQllbmQNCgkJZWxzZWlmIChIdW50TG9jYXRpb24gPT0gJ2JvdGgnKSB0aGVuDQoJCQlpZiAoU2VsZi5JdGVtQ291bnQoMjM3KSA8PSBNaW5NYW5hKSBvciAoU2VsZi5DYXAoKSA8IE1pbkNhcCkgb3IgKFNlbGYuSXRlbUNvdW50KDc2NDIpIDw9IE1pbkhlYWx0aCkgb3IgKChMb2dvdXRTdGFtaW5hKSBhbmQgKFNlbGYuU3RhbWluYSgpIDwgODQwKSkgdGhlbiANCgkJCQlXYWxrZXIuR290bygiTGVhdmUiKQ0KCQkJZWxzZQ0KCQkJCVdhbGtlci5Hb3RvKCJDaGVja0h1bnQiKQ0KCQkJZW5kDQoJCWVuZA0KCQkNCgllbHNlaWYgKGxhYmVsTmFtZSA9PSAiY2hlY2ttYW5heiIpIHRoZW4NCgkJaWYgKFNlbGYuSXRlbUNvdW50KDIzNykgPD0gTWluTWFuYSkgb3IgKFNlbGYuQ2FwKCkgPCBNaW5DYXApIG9yIChTZWxmLkl0ZW1Db3VudCg3NjQyKSA8PSBNaW5IZWFsdGgpIG9yICgoTG9nb3V0U3RhbWluYSkgYW5kIChTZWxmLlN0YW1pbmEoKSA8IDg0MCkpIHRoZW4gDQoJCQlXYWxrZXIuR290bygiTGVhdmUiKQ0KCQllbmQNCgkJDQoJZWxzZWlmIChsYWJlbE5hbWUgPT0gImNoZWNrc3R1ZmYiKSB0aGVuDQoJCWxvY2FsIEVTVE1hbmEgPSAoTWF4TWFuYS0yMCkNCgkJV2Fsa2VyLkNvbmRpdGlvbmFsR290bygoU2VsZi5JdGVtQ291bnQoMjM3KSA8IEVTVE1hbmEpIG9yIChTZWxmLkl0ZW1Db3VudCg3NjQyKSA8IE1heEhlYWx0aCksICJSZXN1cHBseSIsICJjaGVja3NvZnQiKQ0KCQkNCgllbHNlaWYgKGxhYmVsTmFtZSA9PSAiY2hlY2tzb2Z0IikgdGhlbg0KCQlXYWxrZXIuQ29uZGl0aW9uYWxHb3RvKChTb2Z0Ym9vdHMpIGFuZCAoU2VsZi5JdGVtQ291bnQoNjUzMCkgPiAwKSwgIlJlZmlsbFNvZnRzIiwgIk5vU29mdHMiKQ0KDQoJZWxzZWlmIChsYWJlbE5hbWUgPT0gIkNoZWNrSHVudCIpIHRoZW4NCgkJV2Fsa2VyLkNvbmRpdGlvbmFsR290bygoSHVudExvY2F0aW9uID09ICdub3J0aCcpLCAiS2VlcEh1bnRpbmdOIiwgIktlZXBIdW50aW5nUyIpDQoJCQ0KCWVsc2VpZiAobGFiZWxOYW1lID09ICJHbzJMZWF2ZSIpIHRoZW4NCiAgICAgICAgV2Fsa2VyLkdvdG8oIkxlYXZlIikNCgkJDQoJZWxzZWlmIChsYWJlbE5hbWUgPT0gIkJhbmsiKSB0aGVuDQoJCWxvY2FsIHdpdGhkcmF3TWFuYXMgPSBtYXRoLm1heChNYXhNYW5hIC0gU2VsZi5JdGVtQ291bnQoMjM3KSwgMCkqODANCgkJbG9jYWwgd2l0aGRyYXdIZWFsdGhzID0gbWF0aC5tYXgoTWF4SGVhbHRoIC0gU2VsZi5JdGVtQ291bnQoNzY0MiksIDApKjE5MA0KCQlsb2NhbCB3aXRoZHJhd0FtbW8gPSBtYXRoLm1heChNYXhBbW1vIC0gU2VsZi5JdGVtQ291bnQoQW1tb0lEKSwgMCkqQW1tb1ByaWNlDQoJCWxvY2FsIHdpdGhkcmF3U29mdGJvb3RzID0gbWF0aC5tYXgoU2VsZi5JdGVtQ291bnQoNjUzMCksIDApKjExMDAwDQoJCWxvY2FsIHRvdGFsbW9uZXluZWVkZWQgPSAod2l0aGRyYXdNYW5hcyArIHdpdGhkcmF3SGVhbHRocyArIHdpdGhkcmF3QW1tbyArIHdpdGhkcmF3U29mdGJvb3RzKQ0KCQlsb2NhbCBNQVRIQ0VJTCA9IChtYXRoLmNlaWwoKHRvdGFsbW9uZXluZWVkZWQvMTAwMCkpKSoxMDAwDQoJCVdhbGtlci5TdG9wKCkNCgkJU2VsZi5TYXlUb05wYyh7ImhpIiwgImRlcG9zaXQgYWxsIiwgInllcyJ9LCA2NSkNCgkJaWYgKHRvdGFsbW9uZXluZWVkZWQgPiAwKSB0aGVuDQoJCQlTZWxmLlNheVRvTnBjKHsid2l0aGRyYXcgIiAuLiBNQVRIQ0VJTCwgInllcyJ9LCA2NSkgICANCgkJZW5kICANCgkJd2FpdCgyMDAwKQ0KCQlXYWxrZXIuU3RhcnQoKQ0KDQoJZWxzZWlmIChsYWJlbE5hbWUgPT0gImRlcG9zaXQiKSB0aGVuDQoJCVdhbGtlci5TdG9wKCkNCgkJU2VsZi5SZWFjaERlcG90KCkNCgkJU2VsZi5EZXBvc2l0SXRlbXMoezgwNTAsMH0sezgyMywwfSx7ODA0MywwfSx7OTMwMywwfSx7ODA4MywwfSx7ODE1LDB9LHszMjk3LDB9LHs4MDQyLDB9KQ0KCQlTZWxmLkRlcG9zaXRJdGVtcyh7MzAyOSwxfSx7MjM4LDF9LHsyMzYsMX0sezMwNjEsMX0sezk2NjYsMX0pDQoJCVNlbGYuRGVwb3NpdEl0ZW1zKHszMDQ5LDJ9LHszMDk4LDJ9KQ0KCQlTZWxmLkRlcG9zaXRJdGVtcyh7NzQyOCwzfSx7OTYxMywzfSkNCgkJd2FpdCgxNTAwLDE5MDApDQoJCQ0KCWVsc2VpZiAobGFiZWxOYW1lID09ICJwb3Rpb25zIikgdGhlbg0KCQlXYWxrZXIuU3RvcCgpDQoJCWlmIChTZWxmLkl0ZW1Db3VudCgyMzcpIDwgTWF4TWFuYSkgb3IgKFNlbGYuSXRlbUNvdW50KDc2NDIpIDwgTWF4SGVhbHRoKSB0aGVuDQoJCQlTZWxmLlNheVRvTnBjKHsiaGkiLCAiZmxhc2tzIiwgInllcyIsICJ5ZXMiLCAieWVzIiwgInllcyIsICJ5ZXMiLCAieWVzIiwgInRyYWRlIn0sIDY1KQ0KCQkJd2FpdCgyMDAwKQ0KCQkJaWYgKFNlbGYuSXRlbUNvdW50KDIzNykgPCBNYXhNYW5hKSB0aGVuDQoJCQkJQnV5SXRlbXMoMjM3LCBNYXhNYW5hKQ0KCQkJCXdhaXQoNTAwKQ0KCQkJCUJ1eUl0ZW1zKDIzNywgTWF4TWFuYSkNCgkJCQl3YWl0KDUwMCkNCgkJCQlCdXlJdGVtcygyMzcsIE1heE1hbmEpDQoJCQkJd2FpdCg1MDApDQoJCQkJQnV5SXRlbXMoMjM3LCBNYXhNYW5hKQ0KCQkJCXdhaXQoNTAwKQ0KCQkJCUJ1eUl0ZW1zKDIzNywgTWF4TWFuYSkNCgkJCQl3YWl0KDUwMCkNCgkJCQlCdXlJdGVtcygyMzcsIE1heE1hbmEpDQoJCQkJd2FpdCg1MDApDQoJCQllbmQNCgkJCWlmIChTZWxmLkl0ZW1Db3VudCg3NjQyKSA8IE1heEhlYWx0aCkgdGhlbg0KCQkJCUJ1eUl0ZW1zKDc2NDIsIE1heEhlYWx0aCkNCgkJCQl3YWl0KDUwMCkNCgkJCWVuZA0KCQkJd2FpdCgyMDAsIDUwMCkNCgkJZW5kDQoJCVdhbGtlci5TdGFydCgpDQoNCgllbHNlaWYgKGxhYmVsTmFtZSA9PSAiYnV5YW1tbyIpIHRoZW4NCgkJV2Fsa2VyLlN0b3AoKQ0KCQlDcmVhdHVyZS5Gb2xsb3coIlJvYmVydCIpDQoJCVNlbGYuU2F5VG9OcGMoeyJoaSIsICJ0cmFkZSJ9LCA2NSkNCgkJd2FpdCgxMDAwKQ0KCQlpZiAoU2VsZi5JdGVtQ291bnQoQW1tb0lEKSA8IChNYXhBbW1vKSkgdGhlbg0KCQkJQnV5SXRlbXMoQW1tb0lELCBNYXhBbW1vKQ0KCQkJd2FpdCg1MDApDQoJCQlCdXlJdGVtcyhBbW1vSUQsIE1heEFtbW8pDQoJCQl3YWl0KDUwMCkNCgkJCUJ1eUl0ZW1zKEFtbW9JRCwgTWF4QW1tbykNCgkJCXdhaXQoNTAwKQ0KCQkJQnV5SXRlbXMoQW1tb0lELCBNYXhBbW1vKQ0KCQkJd2FpdCg1MDApDQoJCQlCdXlJdGVtcyhBbW1vSUQsIE1heEFtbW8pDQoJCQl3YWl0KDUwMCkNCgkJCUJ1eUl0ZW1zKEFtbW9JRCwgTWF4QW1tbykNCgkJCXdhaXQoNTAwKQ0KCQkJQnV5SXRlbXMoQW1tb0lELCBNYXhBbW1vKQ0KCQkJd2FpdCg1MDApDQoJCQlCdXlJdGVtcyhBbW1vSUQsIE1heEFtbW8pDQoJCQl3YWl0KDUwMCkNCgkJZW5kDQoJCVdhbGtlci5TdGFydCgpDQoJCQ0KCWVsc2VpZiAobGFiZWxOYW1lID09ICJjaGVja3N0YW1pbmEiKSB0aGVuDQoJCWlmIChMb2dvdXRTdGFtaW5hKSBhbmQgKFNlbGYuU3RhbWluYSgpIDw9IE1pblN0YW1pbmEpIHRoZW4NCgkJCWdvdG9MYWJlbCgibm9zdGFtaW5hIikNCgkJZWxzZQ0KCQkJZ290b0xhYmVsKCJoYXZlc3RhbWluYSIpDQoJCWVuZA0KCQ0KCWVsc2VpZiAobGFiZWxOYW1lID09ICJjaGVja3NraWxsIikgdGhlbg0KCQlpZiBTa2lsbCA9PSAnc3dvcmQnIHRoZW4NCgkJCVNlbGYuVXNlSXRlbUZyb21Hcm91bmQoMzIyNDcsIDMxMDY0LCA2KQ0KCQllbHNlaWYgU2tpbGwgPT0gJ2F4ZScgdGhlbg0KCQkJU2VsZi5Vc2VJdGVtRnJvbUdyb3VuZCgzMjI0OSwgMzEwNjQsIDYpDQoJCWVsc2VpZiBTa2lsbCA9PSAnY2x1YicgdGhlbg0KCQkJU2VsZi5Vc2VJdGVtRnJvbUdyb3VuZCgzMjI1MSwgMzEwNjQsIDYpDQoJCWVsc2VpZiBTa2lsbCA9PSAnZGlzdGFuY2UnIHRoZW4NCgkJCVNlbGYuVXNlSXRlbUZyb21Hcm91bmQoMzIyNDYsIDMxMDY2LCA2KQ0KCQllbHNlaWYgU2tpbGwgPT0gJ21hZ2ljJyB0aGVuDQoJCQlTZWxmLlVzZUl0ZW1Gcm9tR3JvdW5kKDMyMjUyLCAzMTA2NiwgNikNCgkJZW5kDQoNCgllbHNlaWYgKGxhYmVsTmFtZSA9PSAicmVzZXRicCIpIHRoZW4NCgkJV2Fsa2VyLlN0b3AoKQ0KCQlDb250YWluZXIuQ2xvc2UoR29sZEJQKQ0KCQl3YWl0KDEwMDApCQkNCgkJQ29udGFpbmVyLkdldEZpcnN0KCk6T3BlbkNoaWxkcmVuKEdvbGRCUCkNCgkJd2FpdCgxMDAwKQ0KCQlDb250YWluZXIuR2V0QnlOYW1lKEdvbGRCUCk6TWluaW1pemUoKQ0KCQlXYWxrZXIuU3RhcnQoKQkNCgllbmQNCmVuZA0KDQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBGdW5jdGlvbnMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KZnVuY3Rpb24gU2VsbEl0ZW1zKGl0ZW0pIC0tIGl0ZW0gPSBpdGVtIElEDQoJd2FpdCgzMDAsIDE3MDApDQoJU2VsZi5TaG9wU2VsbEl0ZW0oaXRlbSwgU2VsZi5TaG9wR2V0SXRlbVNhbGVDb3VudChpdGVtKSkNCgl3YWl0KDkwMCwgMTIwMCkNCmVuZA0KDQpmdW5jdGlvbiBCdXlJdGVtcyhpdGVtLCBjb3VudCkgLS0gaXRlbSA9IGl0ZW0gaWQsIGNvdW50ID0gaG93IG1hbnkgeW91IHdhbnQgdG8gYnV5IHVwIHRvDQoJd2FpdCg5MDAsIDEyMDApDQoJaWYgKFNlbGYuSXRlbUNvdW50KGl0ZW0pIDwgY291bnQpIHRoZW4NCgkJU2VsZi5TaG9wQnV5SXRlbShpdGVtLCAoY291bnQtU2VsZi5JdGVtQ291bnQoaXRlbSkpKQ0KCQl3YWl0KDIwMCwgNTAwKQ0KCWVuZA0KZW5kDQoNClNlbGYuUmVhY2hEZXBvdCA9IGZ1bmN0aW9uICh0cmllcykNCglsb2NhbCB0cmllcyA9IHRyaWVzIG9yIDMNCglXYWxrZXIuU3RvcCgpDQoJbG9jYWwgRGVwb3RJRHMgPSB7MzQ5NywgMzQ5OCwgMzQ5OSwgMzUwMH0NCglsb2NhbCBEZXBvdFBvcyA9IHt9DQoJZm9yIGkgPSAxLCAjRGVwb3RJRHMgZG8NCgkJbG9jYWwgZHBzID0gTWFwLkdldFVzZUl0ZW1zKERlcG90SURzW2ldKQ0KCQlmb3IgaiA9IDEsICNkcHMgZG8NCgkJCXRhYmxlLmluc2VydChEZXBvdFBvcywgZHBzW2pdKQ0KCQllbmQNCgllbmQNCglsb2NhbCBmdW5jdGlvbiBnb3RvRGVwb3QoKQ0KCQlsb2NhbCBwb3MgPSBTZWxmLlBvc2l0aW9uKCkNCgkJcHJpbnQoIkRlcG90cyBmb3VuZDogIiAuLiB0b3N0cmluZygjRGVwb3RQb3MpKQ0KCQlmb3IgaSA9IDEsICNEZXBvdFBvcyBkbw0KCQkJbG9jYXRpb24gPSBEZXBvdFBvc1tpXQ0KCQkJU2VsZi5Vc2VJdGVtRnJvbUdyb3VuZChsb2NhdGlvbi54LCBsb2NhdGlvbi55LCBsb2NhdGlvbi56KQ0KCQkJd2FpdCgxMDAwLCAyMDAwKQ0KCQkJaWYgU2VsZi5EaXN0YW5jZUZyb21Qb3NpdGlvbihwb3MueCwgcG9zLnksIHBvcy56KSA+PSAxIHRoZW4NCgkJCQl3YWl0KDUwMDAsIDYwMDApDQoJCQkJaWYgU2VsZi5EaXN0YW5jZUZyb21Qb3NpdGlvbihsb2NhdGlvbi54LCBsb2NhdGlvbi55LCBsb2NhdGlvbi56KSA9PSAxIHRoZW4NCgkJCQkJV2Fsa2VyLlN0YXJ0KCkNCgkJCQkJcmV0dXJuIHRydWUNCgkJCQllbmQNCgkJCWVsc2UNCgkJCQlwcmludCgiU29tZXRoaW5nIGlzIGJsb2NraW5nIHRoZSBwYXRoLiBUcnlpbmcgbmV4dCBkZXBvdC4iKQ0KCQkJZW5kDQoJCWVuZA0KCQlyZXR1cm4gZmFsc2UNCgllbmQNCgkNCglyZXBlYXQNCgkJcmVhY2hlZERQID0gZ290b0RlcG90KCkNCgkJaWYgcmVhY2hlZERQIHRoZW4NCgkJCXJldHVybiB0cnVlDQoJCWVuZA0KCQl0cmllcyA9IHRyaWVzIC0gMQ0KCQlzbGVlcCgxMDApDQoJCXByaW50KCJBdHRlbXB0IHRvIHJlYWNoIGRlcG90IHdhcyB1bnN1Y2Nlc3NmdWxsLiAiIC4uIHRyaWVzIC4uICIgdHJpZXMgbGVmdC4iKQ0KCXVudGlsIHRyaWVzIDw9IDANCg0KCXJldHVybiBmYWxzZQ0KZW5kDQoNCk1hcC5HZXRVc2VJdGVtcyA9IGZ1bmN0aW9uIChpZCkNCiAgICBpZiB0eXBlKGlkKSA9PSAic3RyaW5nIiB0aGVuDQogICAgICAgIGlkID0gSXRlbS5HZXRJRChpZCkNCiAgICBlbmQNCiAgICBsb2NhbCBwb3MgPSBTZWxmLlBvc2l0aW9uKCkNCglsb2NhbCBzdG9yZSA9IHt9DQogICAgZm9yIHggPSAtNywgNyBkbw0KICAgICAgICBmb3IgeSA9IC01LCA1IGRvDQogICAgICAgICAgICBpZiBNYXAuR2V0VG9wVXNlSXRlbShwb3MueCArIHgsIHBvcy55ICsgeSwgcG9zLnopLmlkID09IGlkIHRoZW4NCiAgICAgICAgICAgICAgICBpdGVtUG9zID0ge3ggPSBwb3MueCArIHgsIHkgPSBwb3MueSArIHksIHogPSBwb3Muen0NCgkJCQl0YWJsZS5pbnNlcnQoc3RvcmUsIGl0ZW1Qb3MpDQogICAgICAgICAgICBlbmQNCiAgICAgICAgZW5kDQogICAgZW5kDQogICAgcmV0dXJuIHN0b3JlDQplbmQ=]]></script>
+	</control>
+</panel>
+<panel name="Advertising">
+	<control name="watchSellingWords" value="item, item2"/>
+	<control name="watchSellingEnable" value="0"/>
+	<control name="watchBuyingWords" value="item, item2"/>
+	<control name="watchBuyingEnable" value="0"/>
+	<control name="blockLinksEnable" value="0"/>
+	<control name="reduceSpamEnable" value="0"/>
+</panel>

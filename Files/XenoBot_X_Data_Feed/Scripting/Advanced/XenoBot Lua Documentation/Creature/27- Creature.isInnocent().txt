@@ -1,0 +1,3 @@
+Creature:isInnocent()
+Returns true if the creature object is innocent.
+returns boolean

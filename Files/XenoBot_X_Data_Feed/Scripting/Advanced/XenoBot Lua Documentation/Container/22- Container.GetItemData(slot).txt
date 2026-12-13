@@ -1,0 +1,4 @@
+Container:GetItemData(slot)
+Returns the item data from the specified slot in the container.
+parameter slot The container slot to get information.
+returns table containing item 'count' and item 'id'

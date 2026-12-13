@@ -1,0 +1,3 @@
+LootMessageProxy:Close()
+Stops the loot message proxy permanently.
+returns void

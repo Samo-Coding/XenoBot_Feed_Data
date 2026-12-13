@@ -1,0 +1,19 @@
+GenericTextMessageProxy Class
+
+The following functions belong to the generic text message proxy class:
+
+EffectMessageProxy.New(key)
+
+EffectMessageProxy:OnReceive(callback)
+
+EffectMessageProxy:Execute(key, callback)
+
+EffectMessageProxy:Key()
+
+EffectMessageProxy:Close()
+
+Example:
+
+function messageProxyCallback(proxy, message)     print(message) end
+
+GenericTextMessageProxy.OnReceive("GenericTextMessageProxy", messageProxyCallback)

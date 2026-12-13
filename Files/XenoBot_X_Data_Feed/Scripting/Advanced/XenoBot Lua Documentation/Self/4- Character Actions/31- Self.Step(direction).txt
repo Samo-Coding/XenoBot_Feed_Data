@@ -1,0 +1,4 @@
+Self.Step(direction)
+Moves your character to the direction.
+parameter direction The direction you want to move your character. It can be NORTH, EAST, SOUTH, WEST, SOUTHWEST, SOUTHEAST, NORTHWEST or NORTHEAST.
+returns integer

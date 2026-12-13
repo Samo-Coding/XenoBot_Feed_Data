@@ -1,0 +1,3 @@
+Container:isEmpty()
+Returns true if the container is empty, false if not.
+returns boolean

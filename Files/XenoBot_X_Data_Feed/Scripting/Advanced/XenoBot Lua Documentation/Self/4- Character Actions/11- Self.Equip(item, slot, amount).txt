@@ -1,0 +1,9 @@
+Self.Equip(item, slot, amount)
+Equip the item on the equipment slot.
+parameter item The item to be equipped.
+
+parameter slot The equipment slot to equip item.
+
+parameter amount The amount of items to equip, default is 1. (optional)
+
+returns boolean

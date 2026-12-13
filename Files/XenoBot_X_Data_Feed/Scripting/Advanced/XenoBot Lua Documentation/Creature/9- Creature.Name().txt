@@ -1,0 +1,3 @@
+Creature:Name()
+Returns the creature object's name.
+returns string

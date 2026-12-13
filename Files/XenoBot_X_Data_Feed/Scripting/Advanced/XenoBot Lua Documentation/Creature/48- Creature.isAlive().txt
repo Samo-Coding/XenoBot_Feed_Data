@@ -1,0 +1,3 @@
+Creature:isAlive()
+Returns true if the creature is alive.
+returns boolean

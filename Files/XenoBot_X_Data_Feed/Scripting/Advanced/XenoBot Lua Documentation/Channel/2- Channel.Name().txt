@@ -1,0 +1,3 @@
+Channel:Name()
+Returns the name of the channel object.
+returns string

@@ -1,0 +1,7 @@
+Self.Cast(spell, mana)
+Casts a spell.
+parameter spell The spell to be casted.
+
+parameter mana The amount of mana points needed to cast spell. (optional)
+
+returns integer

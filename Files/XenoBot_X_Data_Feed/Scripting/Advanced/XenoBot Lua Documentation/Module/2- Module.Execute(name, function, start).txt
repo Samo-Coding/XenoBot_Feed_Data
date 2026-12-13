@@ -1,0 +1,9 @@
+Module:Execute(name, function, start)
+Manually triggers the module function.
+parameter name The module name.
+
+parameter function The module function to run.
+
+parameter start True if you want to run this module after it's created, false if not, default is true. (optional)
+
+returns function

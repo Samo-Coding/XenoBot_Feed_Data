@@ -1,0 +1,9 @@
+Creature.New(value)
+Creates and returns a creature object using it's a name, creature ID, or index.
+parameter value The creature name, ID or index.
+
+returns Creature Object
+
+Alternate Invocation:
+
+Creature(value)

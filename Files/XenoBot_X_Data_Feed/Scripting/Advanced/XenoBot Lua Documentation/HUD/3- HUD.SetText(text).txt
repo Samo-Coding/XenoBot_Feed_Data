@@ -1,0 +1,4 @@
+HUD:SetText(text)
+Adjust an existing display's text.
+parameter text The text to draw on the screen.
+returns boolean

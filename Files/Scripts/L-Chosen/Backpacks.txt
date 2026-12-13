@@ -1,0 +1,8 @@
+Main_BP = "Crystal Backpack"                        --~ A1_:  Main
+A2_BP   = "Orange Backpack"                         --~ A2_:  Loot
+A3_BP   = "Camouflage Backpack"                 --~ A3_:  Stackable
+A4_BP   = "Jewelled Backpack"                       --~ A4_:  Rings
+A5_BP   = "Mushroom Backpack"                   --~ A5_:  Diamond Arrows
+A6_BP   = "Fur Backpack"                                --~ A6_:  Spectral Bolts
+A7_BP   = "Beach Backpack"                           --~ A7_:  Potions & Runes
+Num_BPs = 7                                                     --~ Number of Backpacks

@@ -1,0 +1,4 @@
+Self.Turn(direction)
+Turns your character to the direction.
+parameter direction The direction you want to move your character. It can be NORTH, EAST, SOUTH or WEST.
+returns integer

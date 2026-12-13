@@ -1,0 +1,3 @@
+Container:Minimize()
+Minimizes the container (it will fail if any dialog windows are open)
+returns boolean

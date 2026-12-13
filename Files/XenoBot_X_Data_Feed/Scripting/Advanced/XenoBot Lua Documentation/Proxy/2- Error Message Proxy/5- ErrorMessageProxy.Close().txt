@@ -1,0 +1,3 @@
+ErrorMessageProxy:Close()
+Stops the error message proxy permanently.
+returns void

@@ -1,0 +1,3 @@
+Self.PvPIcon()
+Returns the PvP icon type ID of your character.
+returns integer

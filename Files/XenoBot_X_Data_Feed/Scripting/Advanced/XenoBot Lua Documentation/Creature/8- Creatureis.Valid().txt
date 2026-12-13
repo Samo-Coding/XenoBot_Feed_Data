@@ -1,0 +1,3 @@
+Creature:isValid()
+Returns true if the creature object is valid/possible.
+returns boolean

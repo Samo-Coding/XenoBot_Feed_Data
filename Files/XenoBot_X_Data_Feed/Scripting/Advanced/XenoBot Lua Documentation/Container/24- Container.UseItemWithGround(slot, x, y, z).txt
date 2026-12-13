@@ -1,0 +1,11 @@
+Container:UseItemWithGround(slot, x, y, z)
+Uses an item in a specific spot in the container on a specific position.
+parameter slot The container slot item to use.
+
+parameter x The X coordinate of the position.
+
+parameter y The Y coordinate of the position.
+
+parameter z The Z coordinate of the position.
+
+returns boolean

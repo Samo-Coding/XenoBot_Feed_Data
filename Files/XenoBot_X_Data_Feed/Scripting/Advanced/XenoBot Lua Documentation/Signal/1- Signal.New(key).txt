@@ -1,0 +1,8 @@
+Signal.New(key)
+Registers the specified function to loop as a signal.
+parameter key The key type to run. It can be "blue-script" or "red-script". Blue scripts runs a static based communication while Red runs in a object-oriented.
+returns Signal Object
+
+Alternate Invocation:
+
+Signal(key)

@@ -1,0 +1,15 @@
+HUD.New(x, y, value, r, g, b)
+Draws a Head-Up Display with the specified text/item.
+parameter x Coordinate of the game window on the x-axis.
+
+parameter y Coordinate of the game window on the y-axis.
+
+parameter value The text or item ID to draw on the screen.
+
+parameter r The intensity of the color red (0-255) or the item size if drawing an item.
+
+parameter g The intensity of the color green (0-255) or the item count if drawing an item.
+
+parameter b The intensity of the color blue (0-255), do not enter this if drawing an item.
+
+returns Display Object

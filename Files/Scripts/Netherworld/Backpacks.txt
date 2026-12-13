@@ -1,0 +1,7 @@
+Main_BP = "Crystal Backpack"                               --~ A1_:  Main
+A2_BP   = "Jewelled Backpack"                             --~ A2_:  Energy Rings
+A3_BP   = "Backpack of Holding"                          --~ A3_:  Diamond Arrows_1
+A4_BP   = "Energetic Backpack"                           --~ A4_:  Diamond Arrows_2
+A5_BP   = "Mushroom Backpack"                         --~ A5_:  Spectral Bolts
+A6_BP   = "Beach Backpack"                                --~ A6_:  Potions
+Num_BPs = 6                                                          --~ Number of Backpacks

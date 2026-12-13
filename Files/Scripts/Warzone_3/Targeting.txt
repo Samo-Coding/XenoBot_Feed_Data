@@ -1,0 +1,12 @@
+Cliff Strider
+Orewalker
+Lost Berserker
+Ironblight
+------------------------------------------------------------------------------------------------------------------------
+Bestiary:
+----------------
+!bestiary Cliff Strider
+!bestiary Orewalker
+!bestiary Lost Berserker
+!bestiary Ironblight
+------------------------------------------------------------------------------------------------------------------------

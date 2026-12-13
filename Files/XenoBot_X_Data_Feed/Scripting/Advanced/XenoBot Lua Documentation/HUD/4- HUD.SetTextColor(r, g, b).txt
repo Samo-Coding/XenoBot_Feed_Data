@@ -1,0 +1,9 @@
+HUD:SetTextColor(r, g, b)
+Adjust an existing display's text.
+parameter r The intensity of the color red (0-255).
+
+parameter g The intensity of the color green (0-255).
+
+parameter b The intensity of the color blue (0-255).
+
+returns boolean

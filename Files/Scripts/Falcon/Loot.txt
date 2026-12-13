@@ -1,0 +1,23 @@
+Backpack (1)
+-----------------------
+Gold Coin
+Platinum Coin
+-------------------------------------------------------------------------------------------
+Backpack (3)
+-----------------------
+Small Amethyst
+Small Diamond
+Small Emerald
+Small Ruby
+Small Topaz
+Green Gem
+Red Gem
+Violet Gem
+-------------------------------------------------------------------------------------------
+Backpack (2)
+-----------------------
+Demonbone Amulet
+Golden Armor
+Heavy Mace
+Mastermind Shield
+War Axe

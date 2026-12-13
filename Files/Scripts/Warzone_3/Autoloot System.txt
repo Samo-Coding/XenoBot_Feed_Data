@@ -1,0 +1,44 @@
+!autoloot add,Gold Coin
+!autoloot add,Platinum Coin
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Springsprout Rod
+!autoloot add,Glacial Rod
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Wand of Defiance
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Fire Axe
+!autoloot add,Royal Helmet
+!autoloot add,Crown Armor
+!autoloot add,Crusader Helmet
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Spiked Squelcher
+!autoloot add,Terra Boots
+!autoloot add,Chaos Mace
+!autoloot add,Epee
+!autoloot add,Crystal Mace
+!autoloot add,Sapphire Hammer
+!autoloot add,Terra Legs
+!autoloot add,Composite Hornbow
+!autoloot add,Crystal Crossbow
+!autoloot add,Crystalline Armor
+!autoloot add,Steel Boots
+!autoloot add,Hammer of Wrath
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Iron Ore
+!autoloot add,Magic Sulphur
+!autoloot add,Cliff Strider Claw
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Violet Crystal Shard
+!autoloot add,Small Topaz
+!autoloot add,Brown Crystal Splinter
+!autoloot add,Green Crystal Fragment
+!autoloot add,Blue Crystal Splinter
+!autoloot add,Red Crystal Fragment
+!autoloot add,Small Emerald
+!autoloot add,Green Crystal Shard
+!autoloot add,Small Amethyst
+!autoloot add,Cyan Crystal Fragment
+!autoloot add,White Pearl
+!autoloot add,Blue Crystal Shard
+!autoloot add,Black Pearl
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

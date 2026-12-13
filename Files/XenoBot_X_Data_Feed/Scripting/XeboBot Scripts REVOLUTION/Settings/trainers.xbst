@@ -1,0 +1,43 @@
+<panel name="Walker">
+	<control name="WaypointList">
+		<item text="checkstamina:" tag="255"/>
+		<item text="nostamina:" tag="255"/>
+		<item text="Stand (33024, 31531, 10)" tag="1"/>
+		<item text="Stand (33029, 31521, 11)" tag="1"/>
+		<item text="adstone:" tag="255"/>
+		<item text="usestone:" tag="255"/>
+		<item text="checkpos:" tag="255"/>
+		<item text="Stand (32203, 32299, 6)" tag="1"/>
+		<item text="Node (32201, 32293, 7)" tag="0"/>
+		<item text="checkskill:" tag="255"/>
+		<item text="sword 16198:" tag="255"/>
+		<item text="Stand (32196, 32292, 7)" tag="1"/>
+		<item text="axe 16199:" tag="255"/>
+		<item text="Stand (32198, 32292, 7)" tag="1"/>
+		<item text="club 16200:" tag="255"/>
+		<item text="Stand (32200, 32292, 7)" tag="1"/>
+		<item text="distance 16201:" tag="255"/>
+		<item text="Stand (32202, 32292, 7)" tag="1"/>
+		<item text="magic 16202:" tag="255"/>
+		<item text="Stand (32204, 32292, 7)" tag="1"/>
+		<item text="havestamina:" tag="255"/>
+	</control>
+</panel>
+<panel name="Looter">
+	<control name="LootList" first="0" unlisted="0">
+	</control>
+</panel>
+<panel name="Targeting">
+	<control name="TargetingList">
+	</control>
+</panel>
+<panel name="Walker Options">
+	<control name="ropeOption" value="0"/>
+	<control name="shovelOption" value="0"/>
+</panel>
+<panel name="Pathfinder">
+	<control name="walkOnFireEnable" value="0"/>
+	<control name="walkOnFurnitureEnable" value="0"/>
+	<control name="showDiagnoticEnable" value="0"/>
+	<control name="walkWithMapclicks" value="0"/>
+</panel>

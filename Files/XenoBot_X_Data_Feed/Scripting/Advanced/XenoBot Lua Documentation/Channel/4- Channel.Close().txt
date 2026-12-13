@@ -1,0 +1,3 @@
+Channel:Close()
+Closes the channel and destroys it's object.
+returns void

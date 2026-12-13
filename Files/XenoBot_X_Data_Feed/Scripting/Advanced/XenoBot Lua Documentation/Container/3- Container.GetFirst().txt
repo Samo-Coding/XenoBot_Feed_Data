@@ -1,0 +1,3 @@
+Container.GetFirst()
+Creates a container object from the first open container.
+returns Container Object

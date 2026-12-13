@@ -1,0 +1,3 @@
+Client.HideEquipment()
+Minimizes the equipment window dialog windows must be closed.
+returns void

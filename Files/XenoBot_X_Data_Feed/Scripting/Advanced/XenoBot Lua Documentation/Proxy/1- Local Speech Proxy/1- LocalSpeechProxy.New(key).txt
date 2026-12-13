@@ -1,0 +1,8 @@
+LocalSpeechProxy.New(key)
+Registers the local speech proxy callback.
+parameter key The speech type key.
+returns Local Speech Object {proxy object, message type, sender name, sender level, text}
+
+Alternate Invocation:
+
+LocalSpeechProxy(key)

@@ -1,0 +1,3 @@
+Self.Shield()
+Returns the data structure of the item in your shield slot. You can access it's id or count by appending the .id or .count properties.
+returns table

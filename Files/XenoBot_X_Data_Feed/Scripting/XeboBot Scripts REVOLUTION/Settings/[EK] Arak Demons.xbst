@@ -1,0 +1,524 @@
+<panel name="Self Healer">
+	<control name="SpellList">
+		<item spell="exura ico" mana="40" vcomp="0" vsign="1" vrandom="1" vvalue="85" enabled="1"/>
+		<item spell="utura gran" mana="120" vcomp="0" vsign="1" vrandom="1" vvalue="87" enabled="1"/>
+	</control>
+	<control name="ItemList">
+		<item id="239" vcomp="0" vsign="1" vrandom="1" vvalue="45" enabled="1"/>
+		<item id="268" vcomp="0" vsign="3" vrandom="1" vvalue="70" enabled="1"/>
+		<item id="236" vcomp="0" vsign="1" vrandom="1" vvalue="65" enabled="1"/>
+	</control>
+</panel>
+<panel name="Support">
+	<control name="HiHealSpell" value="Exura"/>
+	<control name="HiHealHealth" value="90"/>
+	<control name="HiHealRange" value="5"/>
+	<control name="HiHealMana" value="20"/>
+	<control name="HiHealEnable" value="0"/>
+	<control name="LoHealSpell" value="Exura Gran"/>
+	<control name="LoHealHealth" value="55"/>
+	<control name="LoHealPerc" value="5"/>
+	<control name="LoHealMana" value="70"/>
+	<control name="LoHealEnable" value="0"/>
+	<control name="PotHealID" value="266"/>
+	<control name="PotHealHealth" value="50"/>
+	<control name="PotHealRange" value="5"/>
+	<control name="PotHealEnable" value="0"/>
+	<control name="ManaRestoreID" value="268"/>
+	<control name="ManaRestoreMana" value="50"/>
+	<control name="ManaRestoreEnable" value="0"/>
+</panel>
+<panel name="Frag Helper">
+	<control name="HoldTarg" value="0"/>
+	<control name="ComboEnable" value="0"/>
+</panel>
+<panel name="Tools">
+	<control name="LightEnable" value="0"/>
+	<control name="XRayEnable" value="0"/>
+	<control name="ShowLookIDs" value="1"/>
+	<control name="ShowManaBar" value="0"/>
+	<control name="ShowBPInfo" value="1"/>
+	<control name="EnableAntiIdle" value="0"/>
+	<control name="EnableEatFood" value="1"/>
+	<control name="EnableAdvancedInfo" value="0"/>
+</panel>
+<panel name="Combo Options">
+	<control name="ComboSayLeader" value=""/>
+	<control name="ComboSayPhrase" value=""/>
+	<control name="ComboSayEnable" value="0"/>
+	<control name="ComboShotLeader" value=""/>
+	<control name="ComboShotType" value="0"/>
+	<control name="ComboShotEnable" value="0"/>
+	<control name="ComboExivaLeader" value=""/>
+	<control name="ComboExivaEnable" value="0"/>
+	<control name="ComboParaWatch" value="0"/>
+	<control name="ComboParaEnable" value="0"/>
+	<control name="ComboPartyWatch" value="0"/>
+	<control name="ComboPartyEnable" value="0"/>
+	<control name="ComboAttackSpell" value="Exevo Gran Mas Frigo"/>
+	<control name="ComboAttackSpellEnable" value="0"/>
+	<control name="ComboAttackRuneID" value="3155"/>
+	<control name="ComboAttackRuneEnable" value="0"/>
+	<control name="ComboFocusType" value="0"/>
+</panel>
+<panel name="HUD">
+	<control name="HUDItemList">
+		<item textColor="9" x="5" y="5" pos="4" checked="1"/>
+		<item textColor="8" x="5" y="5" pos="6" checked="0"/>
+		<item textColor="7" x="5" y="5" pos="0" checked="1"/>
+		<item textColor="6" x="5" y="5" pos="8" checked="0"/>
+		<item textColor="4" x="5" y="5" pos="10" checked="0"/>
+		<item textColor="13" x="5" y="5" pos="0" checked="0"/>
+		<item textColor="13" x="5" y="5" pos="2" checked="1"/>
+		<item textColor="0" x="0" y="0" pos="0" checked="0"/>
+	</control>
+	<control name="HPPercOnClick" value="0"/>
+	<control name="MPPercOnClick" value="0"/>
+	<control name="MPPercClickEnable" value="0"/>
+	<control name="MPPercClickEnable" value="0"/>
+</panel>
+<panel name="Recent Loot">
+	<control name="LootMonsterList">
+	</control>
+	<control name="DisplaySelectLoot" value="0"/>
+	<control name="HideNothingLoot" value="0"/>
+</panel>
+<panel name="Spell Timers">
+	<control name="ShowHasteTimer" value="1"/>
+	<control name="ShowManaTimer" value="1"/>
+	<control name="ShowInvisibleTimer" value="1"/>
+	<control name="ShowBuffTimers" value="1"/>
+</panel>
+<panel name="Kill Counters">
+	<control name="KillCounterBox">
+	</control>
+	<control name="DisplaySelectCounters" value="0"/>
+	<control name="DisplayCountRatios" value="0"/>
+</panel>
+<panel name="Battle Information">
+	<control name="ShowTakenDamage" value="1"/>
+	<control name="ShowDealtDamage" value="1"/>
+	<control name="ShowTarget" value="1"/>
+	<control name="ShowFollow" value="1"/>
+	<control name="ShowExiva" value="1"/>
+</panel>
+<panel name="Experience Information">
+	<control name="ShowHourlyExp" value="1"/>
+	<control name="ShowExpTogo" value="1"/>
+	<control name="ShowTimeLeft" value="1"/>
+</panel>
+<panel name="Condition Manager">
+	<control name="PoisonCureLimit" value="6"/>
+	<control name="PoisonCureMana" value="20"/>
+	<control name="PoisonCureEnable" value="0"/>
+	<control name="DeathCureLimit" value="10"/>
+	<control name="DeathCureMana" value="40"/>
+	<control name="DeathCureEnable" value="0"/>
+	<control name="PhysicalCureLimit" value="5"/>
+	<control name="PhysicalCureMana" value="30"/>
+	<control name="PhysicalCureEnable" value="0"/>
+	<control name="FireCureLimit" value="20"/>
+	<control name="FireCureMana" value="30"/>
+	<control name="FireCureEnable" value="0"/>
+	<control name="EnergyCureLimit" value="15"/>
+	<control name="EnergyCureMana" value="30"/>
+	<control name="EnergyCureEnable" value="0"/>
+	<control name="ParaCureEnable" value="1"/>
+	<control name="ParaCureMana" value="40"/>
+	<control name="ParaCureSpell" value="exura ico"/>
+	<control name="HasteCastMana" value="50"/>
+	<control name="HasteCastSpell" value="Utani Hur"/>
+	<control name="HasteCastEnable" value="0"/>
+	<control name="InvisibleCastMana" value="50"/>
+	<control name="InvisibleCastEnable" value="0"/>
+	<control name="ShieldCastMana" value="50"/>
+	<control name="ShieldCastEnable" value="0"/>
+	<control name="RecoveryCastEnable" value="0"/>
+	<control name="RecoveryCastType" value="0"/>
+	<control name="RecoveryCastMana" value="75"/>
+	<control name="RecoveryCheckPzEnable" value="1"/>
+</panel>
+<panel name="Equipment Manager">
+	<control name="AmmoRefillID" value="3450"/>
+	<control name="AmmoRefillEnable" value="0"/>
+	<control name="WeaponRefillID" value="7368"/>
+	<control name="WeaponRefillEnable" value="0"/>
+</panel>
+<panel name="Targeting">
+	<control name="TargetingList">
+		<item type="Hunter" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Demon Skeleton" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Dark Magician" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Wild Warrior" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Priestess" spl="exori con" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Bat" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Bear" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Wolf" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Necromancer" spl="exori con" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Hero" spl="exori con" rne="3158" chs="0" atk="0" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Dragon" spl="exori vis" rne="3158" chs="1" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Dragon Hatchling" spl="exori vis" rne="3158" chs="1" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Bonelord" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Monk" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Skeleton" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Dark Apprentice" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Slime" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Poison Spider" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Orc Shaman" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Ghoul" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Snake" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Minotaur Mage" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Stalker" spl="exori vis" rne="3158" chs="0" atk="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Askarak Prince" spl="exori con" rne="3158" chs="1" atk="0" max="100" min="0" prio="4" prox="7" count="1"/>
+		<item type="Askarak Lord" spl="exori con" rne="3158" chs="1" atk="0" max="100" min="0" prio="3" prox="7" count="1"/>
+		<item type="Askarak Demon" spl="exori con" rne="3158" chs="1" atk="0" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Shaburak Demon" spl="exori con" rne="3158" chs="1" atk="0" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Shaburak Lord" spl="exori con" rne="3158" chs="1" atk="0" max="100" min="0" prio="3" prox="7" count="1"/>
+		<item type="Shaburak Prince" spl="exori con" rne="3158" chs="1" atk="0" max="100" min="0" prio="4" prox="7" count="1"/>
+	</control>
+</panel>
+<panel name="Walker">
+	<control name="WaypointList">
+		<item text="Start:" tag="255"/>
+		<item text="Stand (33168, 31800, 8)" tag="1"/>
+		<item text="Depositer():" tag="255"/>
+		<item text="Stand (33170, 31806, 8)" tag="1"/>
+		<item text="Stand (33172, 31807, 8)" tag="1"/>
+		<item text="Stand (33172, 31811, 8)" tag="1"/>
+		<item text="Stand (33169, 31812, 8)" tag="1"/>
+		<item text="Stand (33173, 31803, 7)" tag="1"/>
+		<item text="Bank():" tag="255"/>
+		<item text="Stand (33169, 31810, 7)" tag="1"/>
+		<item text="Stand (33171, 31811, 7)" tag="1"/>
+		<item text="Node (33173, 31818, 7)" tag="0"/>
+		<item text="Node (33191, 31820, 7)" tag="0"/>
+		<item text="Node (33192, 31835, 7)" tag="0"/>
+		<item text="Node (33198, 31842, 7)" tag="0"/>
+		<item text="Node (33217, 31842, 7)" tag="0"/>
+		<item text="Node (33244, 31841, 7)" tag="0"/>
+		<item text="Stand (33247, 31841, 7)" tag="1"/>
+		<item text="Stand (33255, 31838, 6)" tag="1"/>
+		<item text="Stand (33255, 31840, 7)" tag="1"/>
+		<item text="PotionShop():" tag="255"/>
+		<item text="Stand (33255, 31838, 7)" tag="1"/>
+		<item text="Stand (33247, 31841, 6)" tag="1"/>
+		<item text="Node (33238, 31840, 7)" tag="0"/>
+		<item text="Node (33238, 31824, 7)" tag="0"/>
+		<item text="Node (33243, 31824, 7)" tag="0"/>
+		<item text="Node (33243, 31793, 7)" tag="0"/>
+		<item text="Node (33251, 31783, 7)" tag="0"/>
+		<item text="ReopenBps():" tag="255"/>
+		<item text="Node (33246, 31767, 7)" tag="0"/>
+		<item text="Stand (33241, 31767, 7)" tag="1"/>
+		<item text="Stand (33216, 31757, 6)" tag="1"/>
+		<item text="Node (33214, 31750, 7)" tag="0"/>
+		<item text="Node (33202, 31747, 7)" tag="0"/>
+		<item text="Node (33177, 31678, 7)" tag="0"/>
+		<item text="Node (33165, 31649, 7)" tag="0"/>
+		<item text="Node (33162, 31640, 7)" tag="0"/>
+		<item text="Stand (33163, 31636, 7)" tag="1"/>
+		<item text="Stand (33161, 31624, 8)" tag="1"/>
+		<item text="Node (33141, 31624, 9)" tag="0"/>
+		<item text="Node (33140, 31607, 9)" tag="0"/>
+		<item text="Node (33149, 31606, 9)" tag="0"/>
+		<item text="Node (33149, 31596, 9)" tag="0"/>
+		<item text="Node (33138, 31595, 9)" tag="0"/>
+		<item text="Stand (33136, 31593, 9)" tag="1"/>
+		<item text="Node (33141, 31595, 10)" tag="0"/>
+		<item text="Node (33168, 31597, 10)" tag="0"/>
+		<item text="Node (33168, 31591, 10)" tag="0"/>
+		<item text="Stand (33169, 31588, 10)" tag="1"/>
+		<item text="Node (33163, 31594, 11)" tag="0"/>
+		<item text="Node (33153, 31594, 11)" tag="0"/>
+		<item text="Stand (33150, 31595, 11)" tag="1"/>
+		<item text="Node (33138, 31596, 12)" tag="0"/>
+		<item text="Stand (33144, 31589, 12)" tag="1"/>
+		<item text="Node (33147, 31595, 13)" tag="0"/>
+		<item text="Node (33146, 31602, 13)" tag="0"/>
+		<item text="Node (33146, 31625, 13)" tag="0"/>
+		<item text="Node (33191, 31642, 13)" tag="0"/>
+		<item text="Stand (33192, 31658, 13)" tag="1"/>
+		<item text="Node (33192, 31665, 14)" tag="0"/>
+		<item text="Node (33197, 31670, 14)" tag="0"/>
+		<item text="Node (33200, 31674, 14)" tag="0"/>
+		<item text="Stand (33205, 31672, 14)" tag="1"/>
+		<item text="StepNorth():" tag="255"/>
+		<item text="Stand (33262, 31939, 15)" tag="1"/>
+		<item text="Hunt:" tag="255"/>
+		<item text="Node (33255, 31927, 14)" tag="0"/>
+		<item text="Node (33255, 31937, 14)" tag="0"/>
+		<item text="Check():" tag="255"/>
+		<item text="Node (33245, 31937, 14)" tag="0"/>
+		<item text="Node (33237, 31944, 14)" tag="0"/>
+		<item text="Check():" tag="255"/>
+		<item text="Node (33238, 31924, 14)" tag="0"/>
+		<item text="Node (33238, 31938, 14)" tag="0"/>
+		<item text="Check():" tag="255"/>
+		<item text="Node (33247, 31929, 14)" tag="0"/>
+		<item text="GoWest():" tag="255"/>
+		<item text="Stand (33246, 31932, 14)" tag="1"/>
+		<item text="Node (33243, 31941, 13)" tag="0"/>
+		<item text="Node (33249, 31941, 13)" tag="0"/>
+		<item text="Node (33249, 31926, 13)" tag="0"/>
+		<item text="Node (33249, 31941, 13)" tag="0"/>
+		<item text="Node (33237, 31947, 13)" tag="0"/>
+		<item text="Node (33235, 31937, 13)" tag="0"/>
+		<item text="Stand (33235, 31922, 13)" tag="1"/>
+		<item text="Node (33227, 31922, 12)" tag="0"/>
+		<item text="Node (33227, 31932, 12)" tag="0"/>
+		<item text="Node (33245, 31934, 12)" tag="0"/>
+		<item text="Node (33245, 31947, 12)" tag="0"/>
+		<item text="Node (33245, 31933, 12)" tag="0"/>
+		<item text="Node (33237, 31934, 12)" tag="0"/>
+		<item text="Node (33237, 31950, 12)" tag="0"/>
+		<item text="Node (33230, 31942, 12)" tag="0"/>
+		<item text="Node (33237, 31950, 12)" tag="0"/>
+		<item text="Node (33237, 31933, 12)" tag="0"/>
+		<item text="Node (33249, 31932, 12)" tag="0"/>
+		<item text="Node (33249, 31922, 12)" tag="0"/>
+		<item text="Node (33248, 31932, 12)" tag="0"/>
+		<item text="Node (33227, 31932, 12)" tag="0"/>
+		<item text="Node (33228, 31922, 12)" tag="0"/>
+		<item text="Stand (33235, 31922, 12)" tag="1"/>
+		<item text="Node (33235, 31941, 13)" tag="0"/>
+		<item text="Node (33240, 31947, 13)" tag="0"/>
+		<item text="Node (33243, 31938, 13)" tag="0"/>
+		<item text="Stand (33246, 31932, 13)" tag="1"/>
+		<item text="SkipWest:" tag="255"/>
+		<item text="Node (33247, 31920, 14)" tag="0"/>
+		<item text="Check():" tag="255"/>
+		<item text="Node (33277, 31920, 14)" tag="0"/>
+		<item text="Node (33270, 31925, 14)" tag="0"/>
+		<item text="Check():" tag="255"/>
+		<item text="Node (33290, 31934, 14)" tag="0"/>
+		<item text="GoEast():" tag="255"/>
+		<item text="Stand (33286, 31930, 14)" tag="1"/>
+		<item text="Node (33297, 31931, 13)" tag="0"/>
+		<item text="Node (33297, 31924, 13)" tag="0"/>
+		<item text="Node (33280, 31924, 13)" tag="0"/>
+		<item text="Node (33276, 31931, 13)" tag="0"/>
+		<item text="Node (33277, 31943, 13)" tag="0"/>
+		<item text="Node (33297, 31943, 13)" tag="0"/>
+		<item text="Stand (33296, 31948, 13)" tag="1"/>
+		<item text="Node (33296, 31941, 12)" tag="0"/>
+		<item text="Node (33279, 31941, 12)" tag="0"/>
+		<item text="Node (33279, 31921, 12)" tag="0"/>
+		<item text="Node (33289, 31931, 12)" tag="0"/>
+		<item text="Node (33296, 31942, 12)" tag="0"/>
+		<item text="Stand (33296, 31948, 12)" tag="1"/>
+		<item text="Node (33296, 31943, 13)" tag="0"/>
+		<item text="Node (33276, 31942, 13)" tag="0"/>
+		<item text="Node (33280, 31924, 13)" tag="0"/>
+		<item text="Node (33297, 31924, 13)" tag="0"/>
+		<item text="Node (33288, 31931, 13)" tag="0"/>
+		<item text="Stand (33286, 31930, 13)" tag="1"/>
+		<item text="SkipEast:" tag="255"/>
+		<item text="Node (33279, 31941, 14)" tag="0"/>
+		<item text="Check():" tag="255"/>
+		<item text="Node (33289, 31947, 14)" tag="0"/>
+		<item text="Node (33281, 31950, 14)" tag="0"/>
+		<item text="Check():" tag="255"/>
+		<item text="Node (33269, 31949, 14)" tag="0"/>
+		<item text="Node (33267, 31933, 14)" tag="0"/>
+		<item text="Check():" tag="255"/>
+		<item text="Node (33264, 31949, 14)" tag="0"/>
+		<item text="Node (33254, 31947, 14)" tag="0"/>
+		<item text="Check():" tag="255"/>
+		<item text="Node (33260, 31947, 14)" tag="0"/>
+		<item text="ResetHunt():" tag="255"/>
+		<item text="Leave:" tag="255"/>
+		<item text="Stand (33262, 31939, 14)" tag="1"/>
+		<item text="Stand (33259, 31941, 15)" tag="1"/>
+		<item text="StepSouth():" tag="255"/>
+		<item text="Node (33199, 31674, 14)" tag="0"/>
+		<item text="Node (33194, 31669, 14)" tag="0"/>
+		<item text="Node (33192, 31665, 14)" tag="0"/>
+		<item text="Stand (33192, 31658, 14)" tag="1"/>
+		<item text="Node (33191, 31642, 13)" tag="0"/>
+		<item text="Node (33146, 31642, 13)" tag="0"/>
+		<item text="Node (33146, 31610, 13)" tag="0"/>
+		<item text="Node (33144, 31592, 13)" tag="0"/>
+		<item text="Ladder (33144, 31589, 13)" tag="2"/>
+		<item text="Node (33138, 31595, 12)" tag="0"/>
+		<item text="Node (33138, 31596, 12)" tag="0"/>
+		<item text="Rope (33150, 31595, 12)" tag="3"/>
+		<item text="Node (33155, 31594, 11)" tag="0"/>
+		<item text="Node (33164, 31592, 11)" tag="0"/>
+		<item text="Rope (33169, 31588, 11)" tag="3"/>
+		<item text="Node (33168, 31592, 10)" tag="0"/>
+		<item text="Node (33138, 31595, 10)" tag="0"/>
+		<item text="Rope (33136, 31593, 10)" tag="3"/>
+		<item text="Node (33141, 31596, 9)" tag="0"/>
+		<item text="Node (33149, 31606, 9)" tag="0"/>
+		<item text="Node (33141, 31624, 9)" tag="0"/>
+		<item text="Rope (33161, 31624, 9)" tag="3"/>
+		<item text="Rope (33163, 31636, 8)" tag="3"/>
+		<item text="Node (33165, 31648, 7)" tag="0"/>
+		<item text="Node (33176, 31682, 7)" tag="0"/>
+		<item text="Node (33202, 31747, 7)" tag="0"/>
+		<item text="Stand (33216, 31756, 7)" tag="1"/>
+		<item text="Stand (33241, 31767, 6)" tag="1"/>
+		<item text="Node (33250, 31784, 7)" tag="0"/>
+		<item text="Node (33243, 31793, 7)" tag="0"/>
+		<item text="Node (33243, 31824, 7)" tag="0"/>
+		<item text="Node (33235, 31836, 7)" tag="0"/>
+		<item text="Node (33217, 31840, 7)" tag="0"/>
+		<item text="Node (33196, 31842, 7)" tag="0"/>
+		<item text="Node (33191, 31820, 7)" tag="0"/>
+		<item text="Stand (33169, 31812, 7)" tag="1"/>
+		<item text="Node (33172, 31808, 8)" tag="0"/>
+	</control>
+</panel>
+<panel name="Walker Options">
+	<control name="ropeOption" value="4"/>
+	<control name="shovelOption" value="4"/>
+</panel>
+<panel name="Looter">
+	<control name="LootList" first="1" unlisted="0">
+		<item ID="3006" action="2"/>
+		<item ID="3360" action="2"/>
+		<item ID="825" action="2"/>
+		<item ID="3567" action="2"/>
+		<item ID="11454" action="3"/>
+		<item ID="3081" action="2"/>
+		<item ID="12308" action="2"/>
+		<item ID="5907" action="2"/>
+		<item ID="3554" action="2"/>
+		<item ID="3079" action="2"/>
+		<item ID="5911" action="3"/>
+		<item ID="7412" action="2"/>
+		<item ID="3281" action="2"/>
+		<item ID="7419" action="2"/>
+		<item ID="3381" action="2"/>
+		<item ID="3382" action="2"/>
+		<item ID="821" action="2"/>
+		<item ID="826" action="2"/>
+		<item ID="811" action="2"/>
+		<item ID="812" action="2"/>
+		<item ID="7456" action="2"/>
+		<item ID="3419" action="2"/>
+		<item ID="8073" action="2"/>
+		<item ID="5904" action="3"/>
+		<item ID="3324" action="2"/>
+		<item ID="7397" action="2"/>
+		<item ID="7440" action="3"/>
+		<item ID="3416" action="2"/>
+		<item ID="3280" action="2"/>
+		<item ID="5898" action="3"/>
+		<item ID="8084" action="2"/>
+		<item ID="7400" action="2"/>
+		<item ID="3071" action="2"/>
+		<item ID="7394" action="2"/>
+		<item ID="3067" action="2"/>
+		<item ID="3574" action="2"/>
+		<item ID="7430" action="2"/>
+		<item ID="3385" action="2"/>
+		<item ID="7443" action="3"/>
+		<item ID="5875" action="2"/>
+		<item ID="3322" action="2"/>
+		<item ID="3065" action="2"/>
+		<item ID="3415" action="2"/>
+		<item ID="5896" action="3"/>
+		<item ID="3418" action="2"/>
+		<item ID="3279" action="2"/>
+		<item ID="3069" action="2"/>
+		<item ID="3072" action="2"/>
+		<item ID="5894" action="3"/>
+		<item ID="12541" action="3"/>
+		<item ID="3297" action="2"/>
+		<item ID="3429" action="2"/>
+		<item ID="3034" action="3"/>
+		<item ID="3028" action="3"/>
+		<item ID="3027" action="3"/>
+		<item ID="3048" action="2"/>
+		<item ID="3032" action="3"/>
+		<item ID="11475" action="3"/>
+		<item ID="3030" action="3"/>
+		<item ID="11510" action="3"/>
+		<item ID="3049" action="2"/>
+		<item ID="3051" action="2"/>
+		<item ID="3075" action="2"/>
+		<item ID="5897" action="3"/>
+		<item ID="5902" action="3"/>
+		<item ID="3076" action="2"/>
+		<item ID="9645" action="3"/>
+		<item ID="239" action="0"/>
+		<item ID="10320" action="3"/>
+		<item ID="9639" action="3"/>
+		<item ID="3085" action="2"/>
+		<item ID="7368" action="3"/>
+		<item ID="11457" action="3"/>
+		<item ID="5877" action="3"/>
+		<item ID="236" action="3"/>
+		<item ID="3035" action="3"/>
+		<item ID="5913" action="3"/>
+		<item ID="5920" action="3"/>
+		<item ID="11512" action="3"/>
+		<item ID="3061" action="3"/>
+		<item ID="237" action="3"/>
+		<item ID="9647" action="3"/>
+		<item ID="11474" action="3"/>
+		<item ID="3052" action="2"/>
+		<item ID="268" action="0"/>
+		<item ID="10303" action="3"/>
+		<item ID="266" action="3"/>
+		<item ID="3029" action="3"/>
+		<item ID="3031" action="4"/>
+		<item ID="2995" action="2"/>
+	</control>
+</panel>
+<panel name="Pathfinder">
+	<control name="walkOnFireEnable" value="1"/>
+	<control name="walkOnFurnitureEnable" value="0"/>
+	<control name="showDiagnoticEnable" value="0"/>
+	<control name="walkWithMapclicks" value="0"/>
+</panel>
+<panel name="Mount">
+</panel>
+<panel name="Special Areas">
+	<control name="AreaList">
+		<item title="nogo" consider="3" width="1" height="2" x="33152" y="31591" z="12"/>
+		<item title="New Area" consider="1" width="1" height="3" x="33254" y="31936" z="14"/>
+		<item title="New Area" consider="1" width="2" height="1" x="33246" y="31928" z="14"/>
+		<item title="New Area" consider="1" width="3" height="1" x="33237" y="31936" z="14"/>
+		<item title="New Area" consider="1" width="1" height="2" x="33275" y="31920" z="14"/>
+		<item title="New Area" consider="1" width="3" height="1" x="33289" y="31935" z="14"/>
+		<item title="New Area" consider="1" width="1" height="4" x="33283" y="31948" z="14"/>
+		<item title="New Area" consider="1" width="1" height="4" x="33263" y="31948" z="14"/>
+		<item title="New Area" consider="1" width="6" height="1" x="33264" y="31947" z="14"/>
+		<item title="New Area" consider="1" width="6" height="1" x="33264" y="31939" z="14"/>
+		<item title="New Area" consider="1" width="4" height="1" x="33259" y="31947" z="14"/>
+	</control>
+</panel>
+<panel name="Alarms">
+	<control name="disAlarm" value="0"/>
+	<control name="damAlarm" value="0"/>
+	<control name="lhpAlarm" value="0"/>
+	<control name="lhpAlarmPercent" value="50"/>
+	<control name="pmAlarm" value="1"/>
+	<control name="creatureAlarm" value="0"/>
+	<control name="attackAlarm" value="1"/>
+	<control name="playerAlarm" value="0"/>
+	<control name="playerAlarmLog" value="0"/>
+	<control name="stuckAlarm" value="0"/>
+	<control name="alarmPartyIgnore" value="0"/>
+</panel>
+<panel name="Scripter">
+	<control name="RunningScriptList">
+		<script name="[EK] Arak Demons.lua"><![CDATA[LS1JdGVtIElEcy0tCk1hbmFQb3QgPSAyNjgKSGVhbHRoUG90ID0gMjM5CgotLURpc3RhbmNldW50IHRvIEJ1eS0tCkJ1eU1hbmEgPSAyMDAwCkJ1eUhlYWx0aCA9IDIwMAoKLS1EaXN0YW5jZXVudCB0byBSZWZpbGwtLQpNaW5DYXAgPSAxMDAKTmVlZE1hbmEgPSAzMDAKTmVlZEhlYWx0aCA9IDEwMAoKLS1QcmljZSBvZiBJdGVtcy0tCk1hbmFQcmljZSA9IDUwCkhlYWx0aFByaWNlID0gMTkwCgpHb2xkQlAgPSA4ODYwICAgICAgICAgICAgICAtLUlEIG9mIHlvdXIgZ29sZCBiYWNrcGFjayAoY2FzY2FkZWQpLgogCi0tLS1ETyBOT1QgQ0hBTkdFIEFOWVRISU5HIEJFTE9XIElGIFlPVVIgTk9UIDEwMCUgU1VSRSBXSEFUIFlPVVIgRE9JTkctLS0tCgotLT09PT09PT09PT09IyNbTEFCRUwgTUFOQUdFUl0jIz09PT09PT09PT09LS0KICAgICAKZGlzcGxheUluZm9ybWF0aW9uTWVzc2FnZSgiQXJhayBEZW1vbnMgTWFkZSBieSBSb3khIikKcmVnaXN0ZXJFdmVudExpc3RlbmVyKFdBTEtFUl9TRUxFQ1RMQUJFTCwgIm9uV2Fsa2VyU2VsZWN0TGFiZWwiKQpmdW5jdGlvbiBvbldhbGtlclNlbGVjdExhYmVsKGxhYmVsTmFtZSkKICAgIGxvY2FsIGZ1bmMgPSBsb2Fkc3RyaW5nKGxhYmVsTmFtZSkKICAgIGlmKGZ1bmMpdGhlbiBmdW5jKCkKICAgIGVuZAplbmQgIAogCi0tPT09PT09PT09PT0jI1tGVU5DVElPTlNdIyM9PT09PT09PT09PS0tCiAKZnVuY3Rpb24gQ2hlY2soKQogICAgaWYgKChTZWxmLkNhcCgpIDw9IE1pbkNhcCkpIG9yICgoU2VsZi5JdGVtQ291bnQoTWFuYVBvdCkgPD0gTmVlZE1hbmEpKSBvciAoKFNlbGYuSXRlbUNvdW50KEhlYWx0aFBvdCkgPD0gTmVlZEhlYWx0aCkpIHRoZW4KICAgICAgICBnb3RvTGFiZWwoIkxlYXZlIikKICAgIGVsc2UKCWVuZAplbmQKCmZ1bmN0aW9uIFJlc2V0SHVudCgpCglnb3RvTGFiZWwoIkh1bnQiKQplbmQKCmZ1bmN0aW9uIFN0ZXBOb3J0aCgpCglzZXRXYWxrZXJFbmFibGVkKGZhbHNlKQoJZGVsYXlXYWxrZXIoNTAwMCkKCVNlbGYuU3RlcChOT1JUSCkKCXdhaXQoMTAwMCwgMjAwMCkKCXNldFdhbGtlckVuYWJsZWQodHJ1ZSkKZW5kCiAKZnVuY3Rpb24gU3RlcFNvdXRoKCkKCXNldFdhbGtlckVuYWJsZWQoZmFsc2UpCglkZWxheVdhbGtlcig1MDAwKQoJU2VsZi5TdGVwKFNPVVRIKQoJd2FpdCgxMDAwLCAyMDAwKQoJc2V0V2Fsa2VyRW5hYmxlZCh0cnVlKQplbmQKIApmdW5jdGlvbiBEZXBvc2l0ZXIoKQoJc2V0V2Fsa2VyRW5hYmxlZChmYWxzZSkKCVNlbGYuUmVhY2hEZXBvdCgpCglTZWxmLkRlcG9zaXRJdGVtcyh7MzAwNiwgMH0sIHszMzYwLCAwfSwgezgyNSwgMH0sIHszNTY3LCAwfSwgezExNDU0LCAxfSwgezMwODEsIDB9LCB7MTIzMDgsIDB9LCB7NTkwNywgMH0sIHszNTU0LCAwfSwgCgl7MzA3OSwgMH0sIHs1OTExLCAxfSwgezc0MTIsIDB9LCB7MzI4MSwgMH0sIHs3NDE5LCAwfSwgezMzODEsIDB9LCB7MzM4MiwgMH0sIHs4MjEsIDB9LCB7ODI2LCAwfSwgezgxMSwgMH0sIHs4MTIsIDB9LAoJezc0NTYsIDB9LCB7MzQxOSwgMH0sIHs4MDczLCAwfSwgezU5MDQsIDF9LCB7MzMyNCwgMH0sIHs3Mzk3LCAwfSwgezc0NDAsIDF9LCB7MzQxNiwgMH0sIHszMjgwLCAwfSwgezU4OTgsIDF9LCB7ODA4NCwgMH0sCgl7NzQwMCwgMH0sIHszMDcxLCAwfSwgezczOTQsIDB9LCB7MzA2NywgMH0sIHszNTc0LCAwfSwgezc0MzAsIDB9LCB7MzM4NSwgMH0sIHs3NDQzLCAxfSwgezU4NzUsIDB9LCB7MzMyMiwgMH0sIHszMDY1LCAwfSwKCXszNDE1LCAwfSwgezU4OTYsIDF9LCB7MzQxOCwgMH0sIHszMjc5LCAwfSwgezMwNjksIDB9LCB7MzA3MiwgMH0sIHs1ODk0LCAxfSwgezEyNTQxLCAxfSwgezMyOTcsIDB9LCB7MzQyOSwgMH0sIHszMDM0LCAxfSwKCXszMDI4LCAxfSwgezMwMjcsIDF9LCB7MzA0OCwgMH0sIHszMDMyLCAxfSwgezExNDc1LCAxfSwgezMwMzAsIDF9LCB7MTE1MTAsIDF9LCB7MzA0OSwgMH0sIHszMDUxLCAwfSwgezMwNzUsIDB9LCB7NTg5NywgMX0sCgl7NTkwMiwgMX0sIHszMDc2LCAwfSwgezk2NDUsIDF9LCB7MTAzMjAsIDF9LCB7OTYzOSwgMX0sIHszMDg1LCAwfSwgezczNjgsIDF9LCB7MTE0NTcsIDF9LCB7NTg3NywgMX0sIHs1OTEzLCAxfSwKCXs1OTIwLCAxfSwgezExNTEyLCAxfSwgezMwNjEsIDF9LCB7OTY0NywgMX0sIHsxMTQ3NCwgMX0sIHszMDUyLCAwfSwgezEwMzAzLCAxfSwgezI2NiwgMX0sIHszMDI5LCAxfSwgezIzNiwgMX0sIHsyMzcsIDF9KQoJd2FpdCgxNTAwLDE5MDApCglzZXRXYWxrZXJFbmFibGVkKHRydWUpCmVuZAoKZnVuY3Rpb24gQmFuaygpCglzZXRXYWxrZXJFbmFibGVkKGZhbHNlKQoJU2VsZi5TYXlUb05wYygiaGkiKQoJc2xlZXAobWF0aC5yYW5kb20oODAwLCAxNzAwKSkKCVNlbGYuU2F5VG9OcGMoImRlcG9zaXQgYWxsIikKCXNsZWVwKG1hdGgucmFuZG9tKDgwMCwgMTcwMCkpCglTZWxmLlNheVRvTnBjKCJ5ZXMiKQoJc2xlZXAobWF0aC5yYW5kb20oODAwLCAxNzAwKSkKCWlmCgkJKFNlbGYuSXRlbUNvdW50KE1hbmFQb3QpIDwgQnV5TWFuYSkgdGhlbgoJCVNlbGYuV2l0aGRyYXdNb25leSgoTWFuYVByaWNlKihCdXlNYW5hLVNlbGYuSXRlbUNvdW50KE1hbmFQb3QpKSkpCgllbmQKCWlmCgkJKFNlbGYuSXRlbUNvdW50KEhlYWx0aFBvdCkgPCBCdXlIZWFsdGgpIHRoZW4KCQlTZWxmLldpdGhkcmF3TW9uZXkoKEhlYWx0aFByaWNlKihCdXlIZWFsdGgtU2VsZi5JdGVtQ291bnQoSGVhbHRoUG90KSkpKQoJZW5kCglTZWxmLlNheVRvTnBjKCJ3aXRoZHJhdyAzMDAwIikKCXNsZWVwKG1hdGgucmFuZG9tKDgwMCwgMTcwMCkpCglTZWxmLlNheVRvTnBjKCJ5ZXMiKQoJc2xlZXAobWF0aC5yYW5kb20oODAwLCAxNzAwKSkKCXNldFdhbGtlckVuYWJsZWQodHJ1ZSkKZW5kCgpmdW5jdGlvbiBQb3Rpb25TaG9wKCkKCXNldFdhbGtlckVuYWJsZWQoZmFsc2UpCgkJZGVsYXlXYWxrZXIoNzAwMCkgCgkJU2VsZi5TYXlUb05wYyh7ImhpIiwgImZsYXNrcyIsICJ5ZXMiLCAieWVzIiwgInllcyIsICJ5ZXMiLCAieWVzIiwgInllcyIsICJ5ZXMiLCAieWVzIiwgInllcyIsICJ5ZXMiLCAieWVzIiwgInllcyIsCgkJInllcyIsICJ5ZXMiLCAieWVzIiwgInllcyIsICJ5ZXMiLCAidHJhZGUifSwgNjUpCgkJc2xlZXAobWF0aC5yYW5kb20oMTIwMCwgMTcwMCkpCgkJaWYgKFNlbGYuSXRlbUNvdW50KE1hbmFQb3QpIDwgQnV5TWFuYSkgdGhlbgoJCQlCdXlJdGVtcyhNYW5hUG90LCBCdXlNYW5hKQoJCQl3YWl0KDUwMCkKCQkJQnV5SXRlbXMoTWFuYVBvdCwgQnV5TWFuYSkKCQkJd2FpdCgxNTAwKQoJCQlCdXlJdGVtcyhNYW5hUG90LCBCdXlNYW5hKQoJCQl3YWl0KDUwMCkKCQkJQnV5SXRlbXMoTWFuYVBvdCwgQnV5TWFuYSkKCQkJd2FpdCgxNTAwKQoJCQlCdXlJdGVtcyhNYW5hUG90LCBCdXlNYW5hKQoJCQl3YWl0KDUwMCkKCQkJQnV5SXRlbXMoTWFuYVBvdCwgQnV5TWFuYSkKCQkJd2FpdCgxNTAwKQoJCQlCdXlJdGVtcyhNYW5hUG90LCBCdXlNYW5hKQoJCQl3YWl0KDUwMCkKCQkJQnV5SXRlbXMoTWFuYVBvdCwgQnV5TWFuYSkKCQkJd2FpdCgxNTAwKQoJCQlCdXlJdGVtcyhNYW5hUG90LCBCdXlNYW5hKQoJCQl3YWl0KDUwMCkKCQkJQnV5SXRlbXMoTWFuYVBvdCwgQnV5TWFuYSkKCQkJd2FpdCgxNTAwKQoJCQlCdXlJdGVtcyhNYW5hUG90LCBCdXlNYW5hKQoJCQl3YWl0KDUwMCkKCQkJQnV5SXRlbXMoTWFuYVBvdCwgQnV5TWFuYSkKCQkJd2FpdCgxNTAwKQoJCQlCdXlJdGVtcyhNYW5hUG90LCBCdXlNYW5hKQoJCQl3YWl0KDUwMCkKCQkJQnV5SXRlbXMoTWFuYVBvdCwgQnV5TWFuYSkKCQkJd2FpdCgxNTAwKQoJCQlCdXlJdGVtcyhNYW5hUG90LCBCdXlNYW5hKQoJCQl3YWl0KDUwMCkKCQkJQnV5SXRlbXMoTWFuYVBvdCwgQnV5TWFuYSkKCQkJd2FpdCgxNTAwKQoJCQlCdXlJdGVtcyhNYW5hUG90LCBCdXlNYW5hKQoJCQl3YWl0KDUwMCkKCQkJQnV5SXRlbXMoTWFuYVBvdCwgQnV5TWFuYSkKCQkJd2FpdCgxNTAwKQoJCQlCdXlJdGVtcyhNYW5hUG90LCBCdXlNYW5hKQoJCQl3YWl0KDUwMCkKCQkJQnV5SXRlbXMoTWFuYVBvdCwgQnV5TWFuYSkKCQkJd2FpdCgxNTAwKQoJCQlCdXlJdGVtcyhNYW5hUG90LCBCdXlNYW5hKQoJCQl3YWl0KDE1MDApCgkJZW5kCgkJaWYgKFNlbGYuSXRlbUNvdW50KEhlYWx0aFBvdCkgPCBCdXlIZWFsdGgpIHRoZW4KCQkJQnV5SXRlbXMoSGVhbHRoUG90LCBCdXlIZWFsdGgpCgkJCXdhaXQoNTAwKQoJCQlCdXlJdGVtcyhIZWFsdGhQb3QsIEJ1eUhlYWx0aCkKCQkJd2FpdCg1MDApCgkJZW5kCgl3YWl0KDIwMCwgNTAwKQkJCglzZXRXYWxrZXJFbmFibGVkKHRydWUpCmVuZAoKZnVuY3Rpb24gUmVvcGVuQnBzKCkKCQlzZXRXYWxrZXJFbmFibGVkKGZhbHNlKQoJCUNvbnRhaW5lci5DbG9zZShHb2xkQlApCgkJd2FpdCgxMDAwKQkJCgkJQ29udGFpbmVyLkdldEZpcnN0KCk6T3BlbkNoaWxkcmVuKEdvbGRCUCkKCQl3YWl0KDEwMDApCgkJQ29udGFpbmVyLkdldEJ5TmFtZShHb2xkQlApOk1pbmltaXplKCkKCQlzZXRXYWxrZXJFbmFibGVkKHRydWUpCmVuZAkJCgotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KLS0tLS0tLS0tLU90aGVyIEZ1bmN0aW9ucy0tLS0tLS0tLS0tCi0tLS0tLS0tLS1ETyBOT1QgTUVTUyBIRVJFLS0tLS0tLS0tLQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCmZ1bmN0aW9uIEJ1eUl0ZW1zKGl0ZW0sIGNvdW50KSAtLSBpdGVtID0gaXRlbSBpZCwgY291bnQgPSBob3cgbWFueSB5b3Ugd2FudCB0byBidXkgdXAgdG8KCXdhaXQoOTAwLCAxMjAwKQoJaWYgKFNlbGYuSXRlbUNvdW50KGl0ZW0pIDwgY291bnQpIHRoZW4KCQlTZWxmLlNob3BCdXlJdGVtKGl0ZW0sIChjb3VudC1TZWxmLkl0ZW1Db3VudChpdGVtKSkpCgkJd2FpdCgyMDAsIDUwMCkKCWVuZAplbmQKCk1hcC5HZXRVc2VJdGVtcyA9IGZ1bmN0aW9uIChpZCkKICAgIGlmIHR5cGUoaWQpID09ICJzdHJpbmciIHRoZW4KICAgICAgICBpZCA9IEl0ZW0uR2V0SUQoaWQpCiAgICBlbmQKICAgIGxvY2FsIHBvcyA9IFNlbGYuUG9zaXRpb24oKQogICAgbG9jYWwgc3RvcmUgPSB7fQogICAgZm9yIHggPSAtNywgNyBkbwogICAgICAgIGZvciB5ID0gLTUsIDUgZG8KICAgICAgICAgICAgaWYgTWFwLkdldFRvcFVzZUl0ZW0ocG9zLnggKyB4LCBwb3MueSArIHksIHBvcy56KS5pZCA9PSBpZCB0aGVuCiAgICAgICAgICAgICAgICBpdGVtUG9zID0ge3ggPSBwb3MueCArIHgsIHkgPSBwb3MueSArIHksIHogPSBwb3Muen0KICAgICAgICAgICAgICAgIHRhYmxlLmluc2VydChzdG9yZSwgaXRlbVBvcykKICAgICAgICAgICAgZW5kCiAgICAgICAgZW5kCiAgICBlbmQKICAgIHJldHVybiBzdG9yZQplbmQKClNlbGYuUmVhY2hEZXBvdCA9IGZ1bmN0aW9uICh0cmllcykKICAgIGxvY2FsIHRyaWVzID0gdHJpZXMgb3IgMwogICAgc2V0V2Fsa2VyRW5hYmxlZChmYWxzZSkKICAgIGxvY2FsIERlcG90SURzID0gezM0OTcsIDM0OTgsIDM0OTksIDM1MDB9CiAgICBsb2NhbCBEZXBvdFBvcyA9IHt9CiAgICBmb3IgaSA9IDEsICNEZXBvdElEcyBkbwogICAgICAgIGxvY2FsIGRwcyA9IE1hcC5HZXRVc2VJdGVtcyhEZXBvdElEc1tpXSkKICAgICAgICBmb3IgaiA9IDEsICNkcHMgZG8KICAgICAgICAgICAgdGFibGUuaW5zZXJ0KERlcG90UG9zLCBkcHNbal0pCiAgICAgICAgZW5kCiAgICBlbmQKICAgIGxvY2FsIGZ1bmN0aW9uIGdvdG9EZXBvdCgpCiAgICAgICAgbG9jYWwgcG9zID0gU2VsZi5Qb3NpdGlvbigpCiAgICAgICAgcHJpbnQoIkRlcG90cyBmb3VuZDogIiAuLiB0b3N0cmluZygjRGVwb3RQb3MpKQogICAgICAgIGZvciBpID0gMSwgI0RlcG90UG9zIGRvCiAgICAgICAgICAgIGxvY2F0aW9uID0gRGVwb3RQb3NbaV0KICAgICAgICAgICAgU2VsZi5Vc2VJdGVtRnJvbUdyb3VuZChsb2NhdGlvbi54LCBsb2NhdGlvbi55LCBsb2NhdGlvbi56KQogICAgICAgICAgICB3YWl0KDEwMDAsIDIwMDApCiAgICAgICAgICAgIGlmIFNlbGYuRGlzdGFuY2VGcm9tUG9zaXRpb24ocG9zLngsIHBvcy55LCBwb3MueikgPj0gMSB0aGVuCiAgICAgICAgICAgICAgICB3YWl0KDUwMDAsIDYwMDApCiAgICAgICAgICAgICAgICBpZiBTZWxmLkRpc3RhbmNlRnJvbVBvc2l0aW9uKGxvY2F0aW9uLngsIGxvY2F0aW9uLnksIGxvY2F0aW9uLnopID09IDEgdGhlbgogICAgICAgICAgICAgICAgICAgIHNldFdhbGtlckVuYWJsZWQodHJ1ZSkKICAgICAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgICAgICAgICAgZW5kCiAgICAgICAgICAgIGVsc2UKICAgICAgICAgICAgICAgIHByaW50KCJTb21ldGhpbmcgaXMgYmxvY2tpbmcgdGhlIHBhdGguIFRyeWluZyBuZXh0IGRlcG90LiIpCiAgICAgICAgICAgIGVuZAogICAgICAgIGVuZAogICAgICAgIHJldHVybiBmYWxzZQogICAgZW5kCiAgICAKICAgIHJlcGVhdAogICAgICAgIHJlYWNoZWREUCA9IGdvdG9EZXBvdCgpCiAgICAgICAgaWYgcmVhY2hlZERQIHRoZW4KICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICBlbmQKICAgICAgICB0cmllcyA9IHRyaWVzIC0gMQogICAgICAgIHNsZWVwKDEwMCkKICAgICAgICBwcmludCgiQXR0ZW1wdCB0byByZWFjaCBkZXBvdCB3YXMgdW5zdWNjZXNzZnVsbC4gIiAuLiB0cmllcyAuLiAiIHRyaWVzIGxlZnQuIikKICAgIHVudGlsIHRyaWVzIDw9IDAKCgogICAgcmV0dXJuIGZhbHNlCmVuZA==]]></script>
+		<script name="[EK] Arak Demons Settings.lua"><![CDATA[bG9jYWwgRGVmYXVsdEJvb3RzID0gNDAzMyAtLSBZb3VyIEJvb3RzIElELCBEcmFrZW4gQm9vdHMgSUQgaXMgNDAzMywgQm9vdHMgb2YgSGFzdGUgSUQgaXMgMzA3OQpsb2NhbCBNYW5hVG9FcXVpcCA9IDkwIC0tIE1hbmEgQW1vdW50IHRvIGVxdWlwIG9yIHVuZXF1aXAgU29mdCBCb290cyBpbiBwZXJjZW50YWdlCmxvY2FsIE1hbmFCUCA9ICJCbHVlIEJhY2twYWNrIgpsb2NhbCBNYW5hSUQgPSAyNjgKbG9jYWwgQ2FwX1RvX1N0YXJ0X0Ryb3BwaW5nX2ZsYXNrcyA9IDI1MAoKICAgICAKcHJpbnQoW1sKTmFtZTogRWxpdGUgS25pZ2h0IFNldHRpbmdzCkRlc2NyaXB0aW9uOiBTbyB3ZSBoZWFyZCB5b3UgbGlrZSB0byBQRy4KQ29tcGlsZWQgQnkgWGlhb3NwaWtlICYgSm9zaHdhNTM0ClZlcnNpb246IDEuMC4xICh1cGRhdGVkIDAxLzEyLzIwMTIpXV0pCndhaXQoNTAwMCkKICAgICAKCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCi0tLURPIE5PVCBFRElUIElGIFlPVSBET04nVCBLTk9XIFdIQVQgWU9VJ1JFIERPSU5HLS0tCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpmdW5jdGlvbiBlcXVpcFNvZnRCb290cygpCiAgICBsb2NhbCBCT09UUzFJRCA9IDY1MjkgLS0gU29mdCBCb290cyBJRAogICAgbG9jYWwgU09GVFNJTlVTRSA9IDM1NDkgLS0gc29mdHMgYmVpbmcgaW4gdXNlICAgIAogICAgbG9jYWwgQmFja3BhY2sgPSBDb250YWluZXIuR2V0Rmlyc3QoKQogICAgaWYgKFNlbGYuRmVldCgpLmlkID09IDY1MzApIHRoZW4KICAgICAgICBmb3IgU3BvdCA9IDAsIEJhY2twYWNrOkl0ZW1Db3VudCgpIGRvCiAgICAgICAgICAgIGxvY2FsIEJvb3RzID0gQmFja3BhY2s6R2V0SXRlbURhdGEoU3BvdCkKICAgICAgICAgICAgaWYgKEJvb3RzLmlkID09IERlZmF1bHRCb290cykgdGhlbgogICAgICAgICAgICAgICAgQmFja3BhY2s6TW92ZUl0ZW1Ub0VxdWlwbWVudChTcG90LCAiZmVldCIpCiAgICAgICAgICAgIGVuZAogICAgICAgIGVuZAogICAgZWxzZWlmIChtYXRoLmZsb29yKChTZWxmLk1hbmEoKSAvIFNlbGYuTWF4TWFuYSgpKSAqIDEwMCkpIDwgTWFuYVRvRXF1aXAgYW5kIChTZWxmLkZlZXQoKS5pZCB+PSBTT0ZUU0lOVVNFKSB0aGVuCiAgICAgICAgZm9yIFNwb3QgPSAwLCBCYWNrcGFjazpJdGVtQ291bnQoKSBkbwogICAgICAgICAgICBsb2NhbCBCb290cyA9IEJhY2twYWNrOkdldEl0ZW1EYXRhKFNwb3QpCiAgICAgICAgICAgIGlmIChCb290cy5pZCA9PSBCT09UUzFJRCkgdGhlbgogICAgICAgICAgICAgICAgQmFja3BhY2s6TW92ZUl0ZW1Ub0VxdWlwbWVudChTcG90LCAiZmVldCIpCiAgICAgICAgICAgIGVuZAogICAgICAgIGVuZAogICAgZWxzZWlmIChtYXRoLmZsb29yKChTZWxmLk1hbmEoKSAvIFNlbGYuTWF4TWFuYSgpKSAqIDEwMCkpID4gTWFuYVRvRXF1aXAgYW5kIChTZWxmLkZlZXQoKS5pZCB+PSBEZWZhdWx0Qm9vdHMpIHRoZW4KICAgICAgICBmb3IgU3BvdCA9IDAsIEJhY2twYWNrOkl0ZW1Db3VudCgpIGRvCiAgICAgICAgICAgIGxvY2FsIEJvb3RzID0gQmFja3BhY2s6R2V0SXRlbURhdGEoU3BvdCkKICAgICAgICAgICAgaWYgKEJvb3RzLmlkID09IERlZmF1bHRCb290cykgdGhlbgogICAgICAgICAgICAgICAgQmFja3BhY2s6TW92ZUl0ZW1Ub0VxdWlwbWVudChTcG90LCAiZmVldCIpCiAgICAgICAgICAgIGVuZAogICAgICAgIGVuZAogICAgZW5kCmVuZAoKCmZ1bmN0aW9uIGRyb3BJdGVtKGlkLCBjbnQpIAoJbG9jYWwgY29udCA9IENvbnRhaW5lci5HZXRGaXJzdCgpIAoJCXdoaWxlIChjb250OmlzT3BlbigpKSBkbyAKCQkJZm9yIHNwb3QgPSAwLCBjb250Okl0ZW1Db3VudCgpIGRvIAoJbG9jYWwgaXRlbSA9IGNvbnQ6R2V0SXRlbURhdGEoc3BvdCkgCgkJaWYgKGl0ZW0uaWQgPT0gaWQgYW5kIGl0ZW0uY291bnQgPj0gY250IGFuZCBTZWxmLkNhcCgpIDwgQ2FwX1RvX1N0YXJ0X0Ryb3BwaW5nX2ZsYXNrcykgdGhlbiAKCQkJY29udDpNb3ZlSXRlbVRvR3JvdW5kKHNwb3QsIFNlbGYuUG9zaXRpb24oKS54LCBTZWxmLlBvc2l0aW9uKCkueSwgU2VsZi5Qb3NpdGlvbigpLnopIAoJCQl3YWl0KDEwMDApCgkJCXJldHVybiB0cnVlIAoJCWVuZCAKCWVuZCAKCQkJY29udCA9IGNvbnQ6R2V0TmV4dCgpIAoJCWVuZCAKCXJldHVybiBmYWxzZSAKZW5kIAoKCmZ1bmN0aW9uIERvVGhlTWFuYURhbmNlKCkKIAlpZiBTZWxmLkl0ZW1Db3VudChNYW5hSUQpID49IDEgdGhlbgoJCQkJbG9jYWwgTWFpbkJwID0gQ29udGFpbmVyLkdldEZpcnN0KCkKCQkJCWxvY2FsIERlc3RpbmF0aW9uQnAgPSBDb250YWluZXIuR2V0QnlOYW1lKE1hbmFCUCkKCQkJCWZvciBzcG90ID0gMCwgTWFpbkJwOkl0ZW1Db3VudCgpIGRvCgkJCQkJbG9jYWwgaXRlbSA9IE1haW5CcDpHZXRJdGVtRGF0YShzcG90KSAJCQkJCgkJCQkJCWlmIChpdGVtLmlkID09IE1hbmFJRCkgdGhlbgoJCQkJCQlNYWluQnA6TW92ZUl0ZW1Ub0NvbnRhaW5lcihzcG90LCBEZXN0aW5hdGlvbkJwOkluZGV4KCksIDApCgkJCQkJCXdhaXQoMjAwKQoJCQkJCQlicmVhawkJCQkJCgkJCQkJCWVuZAoJCQkJZW5kCQoJZW5kCmVuZAoKCQp3aGlsZSAodHJ1ZSkgZG8KCWVxdWlwU29mdEJvb3RzKCkKCWRyb3BJdGVtKDI4MywxKQogICAJZHJvcEl0ZW0oMjg1LDEpCiAgIAlkcm9wSXRlbSgyODQsMSkKCURvVGhlTWFuYURhbmNlKCkKCXdhaXQoMjAwKQplbmQ=]]></script>
+		<script name="Arak Demons Exori.lua"><![CDATA[LS1bWwogICAgICAgIEluc3RydWN0aW9uczoKICAgICAgICAgICAgICAgIEF0dGFja3MgYXJlIHByaW9yaXRpemVkIGxlYXN0IHRvIGdyZWF0ZXN0LgogCiAgICAgICAgICAgICAgICBSZXF1aXJlZCBwYXJhbWV0ZXJzOgogICAgICAgICAgICAgICAgICAgICAgICB3b3JkcyA9IHNwZWxsIHdvcmRzIG9yIHJ1bmUgaWQKICAgICAgICAgICAgICAgICAgICAgICAgbWluID0gbWluaW11bSBtb25zdGVyIGFtb3VudCB0byB0cmlnZ2VyIHNwZWxsL3J1bmUKICAgICAgICAgICAgICAgICAgICAgICAgZGlzdGFuY2UgPSB0aGUgbWF4IHJhbmdlIG9mIHRoZSBhdHRhY2sKIAogICAgICAgICAgICAgICAgT3B0aW9uYWwgcGFyYW1ldGVyczoKICAgICAgICAgICAgICAgICAgICAgICAgbWF4ID0gdGhlIG1heCBtb25zdGVycyB0aGUgc3BlbGwgd2lsbCBhdHRhY2sKICAgICAgICAgICAgICAgICAgICAgICAgbWFuYSA9IHRoZSBtaW5pbXVtIG1hbmEgeW91IHdhbnQgdG8gaGF2ZSBiZWZvcmUgY2FzdGluZwogICAgICAgICAgICAgICAgICAgICAgICBwYWRkaW5nID0gdGhlIGV4dHJhIHNxbSdzIHRvIGNoZWNrIGZvciBwbGF5ZXJzIFBBU1QgdGhlIGF0dGFjayBkaXN0YW5jZSAoZGVmYXVsdCBpcyAwKQogICAgICAgICAgICAgICAgICAgICAgICBuZWVkc1RhcmdldCA9IHRoZSBhdHRhY2sgbmVlZHMgYSB0YXJnZXQgKGV4b3JpIGh1ciwgZXRjKQogICAgICAgICAgICAgICAgICAgICAgICBuZWVkc0RpcmVjdGlvbiA9IHNwZWxscyBtb3N0IGVmZmVjdGl2ZSB3aGVuIGZhY2luZyB0YXJnZXQgKGV4b3JpIG1pbikKICAgICAgICAgICAgICAgICAgICAgICAgbXVsdGlGbG9vciA9IGNoZWNrIGZvciBwbGF5ZXJzIGFib3ZlL2JlbG93IChzdGFpcmhvcCBza3VsbGluZykKICAgICAgICAgICAgICAgICAgICAgICAgaWdub3JlUGFydHkgPSBpZ25vcmUgcGxheWVyIGNoZWNrcyBmb3IgcGFydHkgbWVtYmVycwogICAgICAgICAgICAgICAgICAgICAgICB3aGl0ZUxpc3QgPSB0YWJsZSBvZiBwbGF5ZXJzIHRvIGlnbm9yZQogICAgICAgICAgICAgICAgICAgICAgICB0YXJnZXRMaXN0ID0gdGFibGUgb2YgbW9uc3RlcnMgdG8gYXR0YWNrLCB0byBhdHRhY2sgYWxsIGRvIG5vdCBzcGVjaWZ5IHRoaXMgb3B0aW9uCiAKXV0KIAogCmF0dGFjayA9IHt9CmF0dGFja1sxXSA9IHt3b3Jkcz0iZXhvcmkgZ3JhbiIsIG1pbiA9IDMsIGRpc3RhbmNlID0gMSwgcGFkZGluZz0zLCBtdWx0aUZsb29yPXRydWV9CmF0dGFja1syXSA9IHt3b3Jkcz0iZXhvcmkiLCBtaW4gPSAyLCBkaXN0YW5jZSA9IDEsIHBhZGRpbmc9MywgbXVsdGlGbG9vcj10cnVlfQphdHRhY2tbM10gPSB7d29yZHM9ImV4b3JpIG1pbiIsIG1pbiA9IDYsIGRpc3RhbmNlID0gMSwgcGFkZGluZz0zLCBuZWVkc0RpcmVjdGlvbj10cnVlLCBtdWx0aUZsb29yPXRydWV9CmF0dGFja1s0XSA9IHt3b3Jkcz0iZXhvcmkgaWNvIiwgbWluID0gMSwgZGlzdGFuY2UgPSAxLCBtYXggPSAxLCBuZWVkc1RhcmdldD10cnVlLCBtdWx0aUZsb29yPXRydWV9CmF0dGFja1s1XSA9IHt3b3Jkcz0iZXhvcmkgaHVyIiwgbWluID0gMSwgZGlzdGFuY2UgPSA0LCBtYXggPSAxLCBuZWVkc1RhcmdldD10cnVlLCBtdWx0aUZsb29yPXRydWV9CiAKIApmdW5jdGlvbiBnZXRUYXJnZXRDb3VudChkaXN0YW5jZSwgdGFyZ2V0TGlzdCkKICAgICAgICBsb2NhbCBuID0gMAogICAgICAgIHRhcmdldExpc3QgPSB0YXJnZXRMaXN0IG9yIHsiSGVybyIsICJXaWxkIFdhcnJpb3IiLCAiRGVtb24gU2tlbGV0b24iLCAiRHJhZ29uIiwgIkRyYWdvbiBIYXRjaGxpbmciLCAiU3RhbGtlciIsICJHaG91bCIsICJQcmllc3Rlc3MiLCAiTW9uayIsICJEYXJrIEFwcHJlbnRpY2UiLCAiQXNrYXJhayBQcmluY2UiLCAiQXNrYXJhayBMb3JkIiwgIkFza2FyYWsgRGVtb24iLCAiU2hhYnVyYWsgUHJpbmNlIiwgIlNoYWJ1cmFrIExvcmQiLCAiU2hhYnVyYWsgRGVtb24ifQogICAgICAgIGZvciBpID0gQ1JFQVRVUkVTX0xPVywgQ1JFQVRVUkVTX0hJR0ggZG8KICAgICAgICAgICAgICAgIGxvY2FsIGNpZCA9IENyZWF0dXJlLkdldEZyb21JbmRleChpKQogICAgICAgICAgICAgICAgaWYoY2lkOmlzVmFsaWQoKSBhbmQgY2lkOmlzVmlzaWJsZSgpIGFuZCBjaWQ6aXNBbGl2ZSgpIGFuZCBjaWQ6RGlzdGFuY2VGcm9tU2VsZigpIDw9IChkaXN0YW5jZSkgYW5kIG5vdCBjaWQ6aXNTZWxmKCkpdGhlbgogICAgICAgICAgICAgICAgICAgICAgICBpZihnZXRTZWxmUG9zaXRpb24oKS56ID09IGNpZDpQb3NpdGlvbigpLnopdGhlbgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmKGNpZDppc01vbnN0ZXIoKSBhbmQgKHRhYmxlLmZpbmQodGFyZ2V0TGlzdCwgY2lkOk5hbWUoKSwgZmFsc2UpIG9yICN0YXJnZXRMaXN0PDEpKXRoZW4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG4gPSBuICsgMQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVuZAogICAgICAgICAgICAgICAgICAgICAgICBlbmQKICAgICAgICAgICAgICAgIGVuZAogICAgICAgIGVuZAogICAgICAgIHJldHVybiBuCmVuZAogCmZ1bmN0aW9uIG1haW4oKQogICAgICAgIGZvciBpID0gMSwgI2F0dGFjayBkbwogICAgICAgICAgICAgICAgbG9jYWwgYXRrID0gYXR0YWNrW2ldCiAgICAgICAgICAgICAgICBsb2NhbCBjb3VudCA9IGdldFRhcmdldENvdW50KGF0ay5kaXN0YW5jZSwgYXRrLnRhcmdldExpc3QpCiAgICAgICAgICAgICAgICBpZihjb3VudCA+IDApdGhlbgogICAgICAgICAgICAgICAgICAgICAgICBpZihjb3VudCA+PSBhdGsubWluIGFuZCBjb3VudCA8PSAoKGF0ay5tYXggPT0gbmlsKSBhbmQgY291bnQgb3IgYXRrLm1heCkpdGhlbgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmKHR5cGUoYXRrLndvcmRzKSA9PSAnbnVtYmVyJyl0aGVuCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTZWxmLlVzZUl0ZW1XaXRoTWUoYXRrLndvcmRzKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgd2FpdCg5MDAsIDEyMDApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZWxzZWlmKFNlbGYuQ2FuQ2FzdFNwZWxsKGF0ay53b3JkcykgYW5kIChub3QgYXRrLm1hbmEgb3IgU2VsZi5NYW5hKCkgPj0gYXRrLm1hbmEpKXRoZW4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxvY2FsIHRhcmdldCA9IENyZWF0dXJlLkdldEJ5SUQoU2VsZi5UYXJnZXRJRCgpKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYoYXRrLm5lZWRzVGFyZ2V0IG9yIGF0ay5uZWVkc0RpcmVjdGlvbil0aGVuCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmKHRhcmdldDppc09uU2NyZWVuKCkgYW5kIHRhcmdldDppc1Zpc2libGUoKSBhbmQgdGFyZ2V0OmlzQWxpdmUoKSl0aGVuCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYodGFyZ2V0OkRpc3RhbmNlRnJvbVNlbGYoKSA8PSBhdGsuZGlzdGFuY2UpdGhlbgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYoYXRrLm5lZWRzRGlyZWN0aW9uKXRoZW4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbG9jYWwgcG9zLCB0b1BvcyA9IGdldFNlbGZQb3NpdGlvbigpLCB0YXJnZXQ6UG9zaXRpb24oKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBsb2NhbCBkaXIgPSBwb3MueCA+IHRvUG9zLnggYW5kIFdFU1Qgb3IgcG9zLnggPCB0b1Bvcy54IGFuZCBFQVNUIG9yIHBvcy55ID4gdG9Qb3MueSBhbmQgTk9SVEggb3IgU09VVEgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU2VsZi5UdXJuKGRpcikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgd2FpdCgxMDAsIDIwMCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU2VsZi5TYXkoYXRrLndvcmRzKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZW5kCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZW5kCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVuZAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZW5kCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZihub3QgYXRrLm5lZWRzVGFyZ2V0KXRoZW4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU2VsZi5TYXkoYXRrLndvcmRzKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZW5kCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3YWl0KDYwMCwgMTAwMCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbmQKICAgICAgICAgICAgICAgICAgICAgICAgZW5kCiAgICAgICAgICAgICAgICBlbmQKICAgICAgICBlbmQKZW5kCiAKcHJpbnQoW1sKTmFtZTogQXV0byBBcmVhIEF0dGFjawpEZXNjcmlwdGlvbjogU2hvb3RzIGFyZWEgc3BlbGxzL3J1bmUgb24gY2VydGFpbiBjb25kaXRpb25zCkF1dGhvcjogQ2F2aXR0IEdsb3ZlciAoU3ludGF4KQpWZXJzaW9uOiA1LjAuMDAgKHVwZGF0ZWQgMTEuMjYuMjAxMildXSkKd2FpdCgyMDAwKQogCnJlZ2lzdGVyRXZlbnRMaXN0ZW5lcihUSU1FUl9USUNLLCAibWFpbiIp]]></script>
+		<script name="Arak Demons Invisible.lua"><![CDATA[bG9jYWwgaW5mbyA9IFtbCk5hbWU6IEludmlzaWJsZSBNb25zdGVyIEF0dGFja2VyCkRlc2NyaXB0aW9uOiBFeGVjdXRlcyBhbiBBb0Ugd2hlbiBtb25zdGVycyBnbyBpbnZpc2libGUKQXV0aG9yOiBDYXZpdHQgR2xvdmVyIChTeW50YXgpClZlcnNpb246IDEuMC4wMCAodXBkYXRlZCAwNC4yNS4yMDEyKV1dCiAKbG9jYWwgY29uZmlnID0gewogICAgICAgIGF0dGFja3MgPSB7CiAgICAgICAgICAgICAgICAtLVtbCiAgICAgICAgICAgICAgICBydW5lcy9zcGVsbHMgc2hvdWxkIGJlIHByaW9yaXRpemVkIGZyb20gdG9wIHRvIGJvdHRvbSwgZWc6IGV4b3JpIGdyYW4gd2lsbCBiZSBhdHRlbXB0ZWQgYmVmb3JlIGV4b3JpIG9yIGV4b3JpIG1hcy4KIAogICAgICAgICAgICAgICAgYWdncmVzc2l2ZToKICAgICAgICAgICAgICAgICAgICAgICAgMCA9IGF0dGFjayB0cmlnZ2VycyB3aGVuIG5vIHBsYXllcnMgYXJlIGluIHRoZSBhcmVhLgogICAgICAgICAgICAgICAgICAgICAgICAxID0gYXR0YWNrIHRyaWdnZXJzIHdoZW4gb25seSB3YXIgZW5lbWllcyBhbmQgc2t1bGxlZCBwbGF5ZXJzLCBub29uZSBlbHNlLgogICAgICAgICAgICAgICAgICAgICAgICAyID0gYXR0YWNrIHRyaWdnZXJzIHdoZW4gaW5ub2NlbnRzIGFyZSBpbiB0aGUgYXJlYSBidXQgbm90IHdoZW4gZnJpZW5kbGllcyBhcmUuCiAgICAgICAgICAgICAgICAgICAgICAgIDMgPSBhdHRhY2sgdHJpZ2dlcnMgd2hlbiBmcmllbmRsaWVzIGFyZSBpbiB0aGUgYXJlYSBidXQgbm90IHdoZW4gaW5ub2NlbnRzIGFyZS4KICAgICAgICAgICAgICAgICAgICAgICAgNCA9IGF0dGFjayB0cmlnZ2VycyB3aXRob3V0IGFueSByZWdhcmRzIHRvIHBsYXllcnMgaW4gdGhlIGFyZWEuCiAgICAgICAgICAgICAgICBdXQogICAgICAgICAgICAgICAgLS17c3BlbGw9ImV4b3JpIGdyYW4iLCB0aHJlc2hvbGQ9NSwgbWFuYT01MCwgcmFkaXVzPTEsIGFnZ3Jlc3NpdmU9MH0sCiAgICAgICAgICAgICAgICAtLXtydW5lPTMxOTEsIHRocmVzaG9sZD0yLCByYWRpdXM9NSwgYWdncmVzc2l2ZT0wfSwKICAgICAgICAgICAgICAgIHtzcGVsbD0iZXhvcmkgbWFzIiwgdGhyZXNob2xkID03LCBtYW5hPTgwLCByYWRpdXM9NCwgYWdncmVzc2l2ZT0wfQogICAgICAgIH0KfQogCmxvY2FsIGF0dGFjayA9IGZhbHNlCmxvY2FsIGZ1bmN0aW9uIHRoaW5rKCkKICAgIGxvY2FsIHRhcmdldCA9IENyZWF0dXJlLkdldEJ5SUQoU2VsZi5UYXJnZXRJRCgpKQogICAgaWYodGFyZ2V0OmlzVmlzaWJsZSgpIGFuZCB0YXJnZXQ6aXNBbGl2ZSgpIGFuZCB0YXJnZXQ6aXNWYWxpZCgpKXRoZW4gLS0gdGFyZ2V0IGlzIHZpc2libGUsIHJlY29yZCBpdAogICAgICBhdHRhY2sgPSB0cnVlCiAgICBlbHNlaWYobm90IHRhcmdldDppc1Zpc2libGUoKSBhbmQgYXR0YWNrKXRoZW4gLS0gY3JlYXR1cmUgd2VudCBpbnZpc2libGUsIGF0dGFjayBpdAogICAgICBhdHRhY2sgPSBmYWxzZSAtLSBmb3IgbmV4dCBjaGVjawogICAgICBmb3IgXywgaW5mbyBpbiBpcGFpcnMoY29uZmlnLmF0dGFja3MpZG8KICAgICAgICAgIGxvY2FsIGNoZWNrID0gZ2V0VGFyZ2V0c0luQXJlYShTZWxmLlBvc2l0aW9uKCksIGluZm8ucmFkaXVzLCBpbmZvLmFnZ3Jlc3NpdmVuZXNzLCB0cnVlKQogICAgICAgICAgaWYoY2hlY2spdGhlbiAtLSBpZiBpdCdzIG5vdCBmYWxzZSBmcm9tIGEgc2VjdXJpdHkgY2hlY2ssIGNvbnRpbnVlCiAgICAgICAgICAgICAgaWYoaW5mby5zcGVsbCl0aGVuCiAgICAgICAgICAgICAgICAgIFNlbGYuQ2FzdChpbmZvLnNwZWxsLCBpbmZvLm1hbmEpCiAgICAgICAgICAgICAgZWxzZWlmKGluZm8ucnVuZSl0aGVuCiAgICAgICAgICAgICAgICAgIFNlbGYuVXNlSXRlbVdpdGhNeVBvc2l0aW9uKGluZm8ucnVuZSkKICAgICAgICAgICAgICBlbmQKICAgICAgICAgICAgICB3YWl0KDIwMDAsMjUwMCkKICAgICAgICAgIGVuZAogICAgICBlbmQKICAgIGVuZAplbmQKIApwcmludChpbmZvKQp3YWl0KDUwMDApCndoaWxlICh0cnVlKSBkbwogICAgICAgIHRoaW5rKCkKICAgICAgICB3YWl0KDUwMCkKZW5k]]></script>
+		<script name="DropGold.lua"><![CDATA[bG9jYWwgQ2FwX1RvX1N0YXJ0X0Ryb3BwaW5nX0dvbGQgPSAyMDAKCgkJCQkJCiAgICAtLSEhISEhISEhISEhISEhISEhISEhISEhCiAgICAtLSEhIURPIE5PVCBFRElUIEJFTE9XISEhCiAgICAtLSEhISEhISEhISEhISEhISEhISEhISEhCgpmdW5jdGlvbiBkcm9wSXRlbShpZCwgY250KSAKCWxvY2FsIGNvbnQgPSBDb250YWluZXIuR2V0Rmlyc3QoKSAKCQl3aGlsZSAoY29udDppc09wZW4oKSkgZG8gCgkJCWZvciBzcG90ID0gMCwgY29udDpJdGVtQ291bnQoKSBkbyAKCWxvY2FsIGl0ZW0gPSBjb250OkdldEl0ZW1EYXRhKHNwb3QpIAoJCWlmIChpdGVtLmlkID09IGlkIGFuZCBpdGVtLmNvdW50ID49IGNudCBhbmQgU2VsZi5DYXAoKSA8IENhcF9Ub19TdGFydF9Ecm9wcGluZ19Hb2xkKSB0aGVuIAoJCQljb250Ok1vdmVJdGVtVG9Hcm91bmQoc3BvdCwgU2VsZi5Qb3NpdGlvbigpLngsIFNlbGYuUG9zaXRpb24oKS55LCBTZWxmLlBvc2l0aW9uKCkueikgCgkJCXdhaXQoMTAwMCkKCQkJcmV0dXJuIHRydWUgCgkJZW5kIAoJZW5kIAoJCQljb250ID0gY29udDpHZXROZXh0KCkgCgkJZW5kIAoJcmV0dXJuIGZhbHNlIAplbmQKCndoaWxlICh0cnVlKSBkbwoJZHJvcEl0ZW0oMzAzMSwxKQoJd2FpdCgyMDApCmVuZAo=]]></script>
+		<script name="Piggy Bank.lua"><![CDATA[d2hpbGUgKHRydWUpIGRvCglpZiBTZWxmLkl0ZW1Db3VudCgyOTk1KSA+PSAxIHRoZW4KCQlTZWxmLlVzZUl0ZW0oMjk5NSkKCWVuZAoJc2xlZXAobWF0aC5yYW5kb20oMzAwMCw5MDAwKSkKZW5k]]></script>
+		<script name="DropPiggyBank.lua"><![CDATA[bG9jYWwgQ2FwX1RvX1N0YXJ0X0Ryb3BwaW5nX1BpZ2d5QmFuayA9IDUwMAoKCQkJCQkKICAgIC0tISEhISEhISEhISEhISEhISEhISEhISEKICAgIC0tISEhRE8gTk9UIEVESVQgQkVMT1chISEKICAgIC0tISEhISEhISEhISEhISEhISEhISEhISEKCmZ1bmN0aW9uIGRyb3BJdGVtKGlkLCBjbnQpIAoJbG9jYWwgY29udCA9IENvbnRhaW5lci5HZXRGaXJzdCgpIAoJCXdoaWxlIChjb250OmlzT3BlbigpKSBkbyAKCQkJZm9yIHNwb3QgPSAwLCBjb250Okl0ZW1Db3VudCgpIGRvIAoJbG9jYWwgaXRlbSA9IGNvbnQ6R2V0SXRlbURhdGEoc3BvdCkgCgkJaWYgKGl0ZW0uaWQgPT0gaWQgYW5kIGl0ZW0uY291bnQgPj0gY250IGFuZCBTZWxmLkNhcCgpIDwgQ2FwX1RvX1N0YXJ0X0Ryb3BwaW5nX1BpZ2d5QmFuaykgdGhlbiAKCQkJY29udDpNb3ZlSXRlbVRvR3JvdW5kKHNwb3QsIFNlbGYuUG9zaXRpb24oKS54LCBTZWxmLlBvc2l0aW9uKCkueSwgU2VsZi5Qb3NpdGlvbigpLnopIAoJCQl3YWl0KDEwMDApCgkJCXJldHVybiB0cnVlIAoJCWVuZCAKCWVuZCAKCQkJY29udCA9IGNvbnQ6R2V0TmV4dCgpIAoJCWVuZCAKCXJldHVybiBmYWxzZSAKZW5kCgp3aGlsZSAodHJ1ZSkgZG8KCWRyb3BJdGVtKDI5OTYsMSkKCXdhaXQoMjAwKQplbmQK]]></script>
+	</control>
+</panel>
+<panel name="Advertising">
+	<control name="watchSellingWords" value="item, item2"/>
+	<control name="watchSellingEnable" value="0"/>
+	<control name="watchBuyingWords" value="item, item2"/>
+	<control name="watchBuyingEnable" value="0"/>
+	<control name="blockLinksEnable" value="0"/>
+	<control name="reduceSpamEnable" value="0"/>
+</panel>

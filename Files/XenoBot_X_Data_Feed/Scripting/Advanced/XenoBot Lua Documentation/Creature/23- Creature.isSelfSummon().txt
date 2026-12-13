@@ -1,0 +1,3 @@
+Creature:isSelfSummon()
+Returns true if the creature object is a self summon.
+returns boolean

@@ -1,0 +1,4 @@
+Module:Delay(time)
+Pauses the module for a specific amount of time.
+parameter time The time in milliseconds to delay the module.
+returns void

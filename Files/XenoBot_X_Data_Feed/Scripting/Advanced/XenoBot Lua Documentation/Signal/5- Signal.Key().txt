@@ -1,0 +1,3 @@
+Signal:Key()
+Returns the key that the signal was registered under.
+returns string

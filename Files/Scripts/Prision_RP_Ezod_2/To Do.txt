@@ -1,0 +1,4 @@
+Add wait (1000) in prision script level 300, checker Escaper
+Turn on module runner n prision script level 300, checker Escaper
+Make the new temple_teleport_2 module, prision script level 300
+-----------------------------------------------------------------------------------------------------------------------

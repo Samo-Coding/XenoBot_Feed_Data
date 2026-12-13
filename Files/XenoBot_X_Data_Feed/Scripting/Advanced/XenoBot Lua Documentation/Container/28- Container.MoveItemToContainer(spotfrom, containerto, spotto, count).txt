@@ -1,0 +1,11 @@
+Container:MoveItemToContainer(spotfrom, containerto, spotto, count)
+Moves an item in the container to another container.
+parameter 'spotfrom' the specific slot the item is initially in
+
+parameter 'containerto': the container index you want to move the item to
+
+parameter 'spotto': the specific slot you want to move the item to in the new container
+
+parameter 'count' (optional): amount of item stack to move (default is entire stack)
+
+returns boolean

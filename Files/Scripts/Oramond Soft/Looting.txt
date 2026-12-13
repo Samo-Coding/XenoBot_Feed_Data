@@ -1,0 +1,22 @@
+3031    Gold Coin
+3035    Platinum Coin
+---------------------------------------------------------------------
+4839    Hydra Egg
+10282  Hydra Head
+9667    Boggy Dreads
+3061    Life Crystal
+3029    Small Sapphire
+237      Strong Mana Potion
+239      Great Health Potion
+7642    Great Spirit Potion
+7643    Ultimate Health Potion
+---------------------------------------------------------------------
+3079    Boots of Haste
+3370    Knight Armor
+3436    Medusa Shield
+8063    Paladin Armor
+3098    Ring of Healing
+3392    Royal Helmet
+8084    Springsprout Rod
+3081    Stone Skin Amulet
+3369    Warrior Helmet

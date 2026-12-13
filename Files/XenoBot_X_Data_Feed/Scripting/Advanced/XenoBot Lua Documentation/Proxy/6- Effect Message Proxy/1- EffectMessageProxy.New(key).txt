@@ -1,0 +1,9 @@
+EffectMessageProxy.New(key)
+Registers the battle message proxy callback.
+parameter key The speech type key.
+
+returns Effect Message Object {proxy object, text, position x, position y, position z}
+
+Alternate Invocation:
+
+EffectSpeechProxy(key)

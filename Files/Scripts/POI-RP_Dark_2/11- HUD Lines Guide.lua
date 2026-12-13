@@ -1,0 +1,12 @@
+local HUDText = HUD.CreateTextDisplay(1, 270, "-----------------------------", 128,128,128)
+local HUDText = HUD.CreateTextDisplay(1, 290, "-----------------------------", 128,128,128)
+local HUDText_3 = HUD.CreateTextDisplay(1, 310, "-----------------------------", 128,128,128)
+local HUDText_4 = HUD.CreateTextDisplay(1, 330, "-----------------------------", 128,128,128)
+local HUDText_5 = HUD.CreateTextDisplay(1, 350, "-----------------------------", 128,128,128)
+local HUDText_6 = HUD.CreateTextDisplay(1, 370, "-----------------------------", 128,128,128)
+local HUDText_6 = HUD.CreateTextDisplay(1, 390, "-----------------------------", 128,128,128)
+local HUDText_6 = HUD.CreateTextDisplay(1, 410, "-----------------------------", 128,128,128)
+
+Module.New("HUD Lines Guide", function()
+    HUDText:SetText("-----------------------------")
+end)

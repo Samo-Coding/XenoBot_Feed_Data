@@ -1,0 +1,4 @@
+Item.GetRingActiveID(id)
+Returns the corresponding active id of the unequipped ring item.
+parameter id The item ID to check.
+returns integer

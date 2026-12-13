@@ -1,0 +1,3 @@
+Container:isOpen()
+Returns true if the container is open, false if not.
+returns boolean

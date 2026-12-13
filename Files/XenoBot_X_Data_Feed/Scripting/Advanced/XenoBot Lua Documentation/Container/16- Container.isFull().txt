@@ -1,0 +1,3 @@
+Container:isFull()
+Returns true if the container is full, false if not.
+returns boolean

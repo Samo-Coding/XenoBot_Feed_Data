@@ -1,0 +1,4 @@
+Self.CanCastSpell(spell)
+Returns true if you are able to cast spell, false if not.
+parameter spell The spell you want to check.
+returns boolean

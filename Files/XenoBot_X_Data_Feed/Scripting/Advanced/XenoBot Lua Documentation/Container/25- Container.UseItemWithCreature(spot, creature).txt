@@ -1,0 +1,6 @@
+Container:UseItemWithCreature(spot, creature)
+Uses an item in a specific spot in the container on a specific creature.
+parameter slot The container slot item to use.
+parameter creature The creature ID to use item.
+
+returns boolean

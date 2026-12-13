@@ -1,0 +1,3 @@
+Container:Close()
+Closes the container.
+returns boolean

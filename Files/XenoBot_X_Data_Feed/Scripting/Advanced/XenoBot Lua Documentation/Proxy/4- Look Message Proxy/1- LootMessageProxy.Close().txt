@@ -1,0 +1,9 @@
+LookMessageProxy.New(key)
+Registers the look message proxy callback.
+parameter key The speech type key.
+
+returns Look Message Object {proxy object, text}
+
+Alternate Invocation:
+
+LookSpeechProxy(key)

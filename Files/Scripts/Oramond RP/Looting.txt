@@ -1,0 +1,14 @@
+3031    Gold Coin
+3035    Platinum Coin
+---------------------------------------------------------------------
+10282  Hydra Head
+9667    Boggy Dreads
+3029    Small Sapphire
+---------------------------------------------------------------------
+3079    Boots of Haste
+3370    Knight Armor
+3436    Medusa Shield
+8063    Paladin Armor
+3392    Royal Helmet
+8084    Springsprout Rod
+3369    Warrior Helmet

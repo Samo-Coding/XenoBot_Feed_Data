@@ -1,0 +1,1 @@
+Mana_Percent <= (( Self.Mana() * 100 ) / Self.MaxMana())

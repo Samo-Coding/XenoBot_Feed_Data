@@ -1,0 +1,7 @@
+Container:UseItem(slot, samewindow)
+Uses an item in a specific spot in the container.
+parameter slot The container slot to use.
+
+parameter samewindow true opens in the same window, false opens in a new window. default is false (optional)
+
+returns boolean

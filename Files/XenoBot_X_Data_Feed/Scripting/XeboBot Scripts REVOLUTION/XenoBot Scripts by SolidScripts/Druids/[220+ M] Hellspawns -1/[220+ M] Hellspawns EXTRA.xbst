@@ -1,0 +1,7 @@
+<panel name="Targeting">
+	<control name="TargetingList">
+		<item type="Hellspawn" chs="7" max="100" min="0" prio="3" prox="7" count="2"/>
+		<item type="Hellspawn" chs="6" max="100" min="0" prio="2" prox="7" count="1"/>
+		<item type="Plaguesmith" chs="6" max="100" min="0" prio="2" prox="7" count="1"/>
+	</control>
+</panel>

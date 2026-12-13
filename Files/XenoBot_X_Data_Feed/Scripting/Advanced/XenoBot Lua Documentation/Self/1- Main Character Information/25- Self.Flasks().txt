@@ -1,0 +1,3 @@
+Self.Flasks()
+Returns the amount of empty flasks you have.
+returns integer

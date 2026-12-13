@@ -1,0 +1,3 @@
+Self.isBurning()
+Returns true if you are burning, false otherwise.
+returns boolean

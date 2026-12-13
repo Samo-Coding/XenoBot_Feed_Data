@@ -1,0 +1,9 @@
+Self.BrowseField(x, y, z)
+Opens the browse field for the coordinates given.
+parameter x The X coordinate of the position.
+
+parameter y The Y coordinate of the position.
+
+parameter z The Z coordinate of the position.
+
+returns integer

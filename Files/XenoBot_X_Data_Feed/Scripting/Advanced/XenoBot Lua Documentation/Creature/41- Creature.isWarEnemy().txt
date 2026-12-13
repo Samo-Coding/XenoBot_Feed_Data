@@ -1,0 +1,3 @@
+Creature:isWarEnemy()
+Returns true if the creature object is a war enemy.
+returns boolean

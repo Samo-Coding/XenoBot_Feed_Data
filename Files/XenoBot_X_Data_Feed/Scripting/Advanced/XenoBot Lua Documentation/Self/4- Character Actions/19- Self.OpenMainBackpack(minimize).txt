@@ -1,0 +1,4 @@
+Self.OpenMainBackpack(minimize)
+Opens your main backpack and minimize it if you want.
+parameter minimize True to minimize it after opening, false or nothing to let it opened. (optional)
+returns Container Object

@@ -1,0 +1,3 @@
+Creature:isReachable()
+Returns true if the creature is reachable.
+returns boolean

@@ -1,0 +1,4 @@
+Self.GetTargets(distance)
+Returns a list of all valid monsters found on the distance range.
+parameter distance The minimum distance range to count monsters.
+returns table

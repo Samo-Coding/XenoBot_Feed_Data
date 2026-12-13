@@ -1,0 +1,4 @@
+Item.isContainer(item)
+Returns true if the item is a container, false if not.
+parameter item The item name or ID to check.
+returns boolean

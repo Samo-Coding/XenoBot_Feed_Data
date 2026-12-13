@@ -1,0 +1,3 @@
+Self.LookDirection()
+Returns your direction as either DIRECTION_NORTH, DIRECTION_EAST, DIRECTION_SOUTH or DIRECTION_WEST.
+returns integer

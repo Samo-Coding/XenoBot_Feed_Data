@@ -1,0 +1,35 @@
+!quickloot add,Gold Coin
+!quickloot add,Platinum Coin
+--------------------------------------------------------------
+!quickloot add,Deepworm Jaws
+!quickloot add,Deepworm Spike Roots
+!quickloot add,Deepworm Spikes
+!quickloot add,Diremaw Brainpan
+!quickloot add,Poisonous Slime
+!quickloot add,Diremaw Legs
+!quickloot add,Humongous Chunk
+!quickloot add,White Piece of Cloth
+!quickloot add,Red Piece of Cloth
+!quickloot add,Blue Piece of Cloth
+!quickloot add,Brown Piece of Cloth
+--------------------------------------------------------------
+Small Enchanted Amethyst
+Small Enchanted Emerald
+Blue Crystal Shard
+Green Crystal Shard
+Violet Crystal Shard
+Small Emerald
+Onyx Chip
+Gold Ingot
+--------------------------------------------------------------
+Terra Amulet
+Terra Mantle
+Terra Legs
+Terra Boots
+Sacred Tree Amulet
+Mycological Bow
+
+!quickloot add,Angelic Axe.Nah.Bob
+!quickloot add,Springsprout Rod.Yaman
+!quickloot add,Muck Rod.Yaman
+

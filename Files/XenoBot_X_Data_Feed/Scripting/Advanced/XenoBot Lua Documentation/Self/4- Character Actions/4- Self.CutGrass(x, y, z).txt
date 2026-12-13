@@ -1,0 +1,9 @@
+Self.CutGrass(x, y, z)
+Cuts the grass tile on the position.
+parameter x The X coordinate of the position.
+
+parameter y The Y coordinate of the position.
+
+parameter z The Z coordinate of the position.
+
+returns boolean

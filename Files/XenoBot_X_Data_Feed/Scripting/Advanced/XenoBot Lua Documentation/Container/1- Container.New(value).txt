@@ -1,0 +1,8 @@
+Container.New(value)
+Creates and returns a container object using it's a name, ID, or index.
+parameter value The container ID, name or list index. (0 being the first index)
+returns Container Object
+
+Alternate Invocation:
+
+Container(value)

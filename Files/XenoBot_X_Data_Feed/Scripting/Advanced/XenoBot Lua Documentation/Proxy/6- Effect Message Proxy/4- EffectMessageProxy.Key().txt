@@ -1,0 +1,3 @@
+EffectMessageProxy:Key()
+Returns the key that the effect message proxy was registered under.
+returns integer

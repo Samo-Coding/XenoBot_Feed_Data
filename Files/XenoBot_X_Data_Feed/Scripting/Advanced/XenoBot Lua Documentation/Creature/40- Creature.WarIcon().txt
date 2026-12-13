@@ -1,0 +1,3 @@
+Creature:WarIcon()
+Returns the creature's war icon type.
+returns integer

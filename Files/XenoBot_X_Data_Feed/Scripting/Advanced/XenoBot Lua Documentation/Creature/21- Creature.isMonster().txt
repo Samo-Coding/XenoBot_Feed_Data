@@ -1,0 +1,3 @@
+Creature:isMonster()
+Returns true if the creature object is a monster.
+returns boolean

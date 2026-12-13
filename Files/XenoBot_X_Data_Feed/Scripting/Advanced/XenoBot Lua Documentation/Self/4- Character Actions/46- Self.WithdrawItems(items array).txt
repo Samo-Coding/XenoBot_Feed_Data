@@ -1,0 +1,4 @@
+Self.WithdrawItems(items array)
+Withdraws all items in array to your container.
+parameter items The item array to move to the container.
+returns boolean

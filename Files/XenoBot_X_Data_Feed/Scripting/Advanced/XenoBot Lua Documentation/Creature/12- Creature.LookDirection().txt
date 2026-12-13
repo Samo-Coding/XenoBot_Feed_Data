@@ -1,0 +1,3 @@
+Creature:LookDirection()
+Returns the creature's look direction, directions defined in constants.
+returns integer

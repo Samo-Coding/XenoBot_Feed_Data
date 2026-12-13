@@ -1,0 +1,11 @@
+Self.isAreaPvPSafe(radius, multifloor, ignoreparty, creatures array)
+Returns true if the radius area is safe from other players, false if not.
+parameter radius The the limit distance to consider creatures.
+
+parameter multifloor True if you want to consider creatures from all floors, false to consider creatures on the same floor. (optional)
+
+parameter ignoreparty True if you want to ignore creatures that are your party friends. (optional)
+
+parameter creatures List of creatures to consider, nothing will consider any creatures. (optional)
+
+returns boolean

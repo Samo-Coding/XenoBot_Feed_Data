@@ -1,0 +1,20 @@
+<panel name="Targeting">
+	<control name="TargetingList">
+		<item type="Behemoth" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Carniphila" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Hydra" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Massive Earth Elemental" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Crocodile" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Elephant" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Slime" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Tiger" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Hyaena" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Tarantula" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Wasp" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Snake" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Scorpion" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Nomad" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Bug" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+		<item type="Dwarf" chs="0" max="100" min="0" prio="10" prox="7" count="1"/>
+	</control>
+</panel>

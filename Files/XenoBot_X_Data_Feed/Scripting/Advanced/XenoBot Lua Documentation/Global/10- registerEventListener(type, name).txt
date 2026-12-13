@@ -1,0 +1,7 @@
+registerEventListener(type, name)
+Registers a function name to run as a special loop type in the bot.
+parameter type The type of function you want to register. It can be TIMER_TICK (registers a function that run every 200 milliseconds) or WALKER_SELECTLABEL (registers a function to run on every walker label hit).
+
+parameter name The function name you want to register.
+
+returns void

@@ -1,0 +1,4 @@
+Channel:SendOrangeMessage(sender, text)
+Displays an orange message in the channel.
+parameter sender The text to show where character's names are displayed.
+parameter text The message to display. returns void

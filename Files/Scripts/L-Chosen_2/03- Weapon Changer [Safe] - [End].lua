@@ -1,0 +1,121 @@
+--________________________________________________________________________________________________________________________|
+-- - - - - - - - - -- ~--------------------: Special.Weapon :--------|-~__________________________________________________|
+Bow_ID = 27455                                                       --~ The Bow_ID Weapon - (Bow of Destruction)
+Crossbow_ID = 14768                                                  --~ The Crossow_ID Weapon - (Thorn Spitter)
+--________________________________________________________________________________________________________________________|
+--~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=|             Control            |=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~|
+Hotkey_Controller = 35                                               --~ {End_34.Button} - {Registered.Hotkey}.
+------------------------------------|          Performenance         |----------------------------------------------------
+Automaion_State = true                                               --~ Automatic Operation and Execution of Module.
+Multi_Floor  = false                                                 --~ Floor parts to considered PVP {Above/Below}.
+------------------------------------|             Players            |----------------------------------------------------
+Players_Range = 9                                                    --~ Range radius among your Self.Position and players.
+--________________________________________________________________________________________________________________________|
+--~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=|   Ambient Configuration |=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=~=|
+local Configuration = {
+--____________________________________________________________|___________________________________________________________|
+      Creatures_Count_1 = 1,                                  --~ Number == of monsters to start execution - Crossbow
+      Creatures_Count_2 = 2,                                  --~ Number >= of monsters to start execution - Bow
+--____________________________________________________________|___________________________________________________________|
+      Radius_Range    = 9,                                    --~ Radius_Range distance to consider monsters in count.
+}
+--________________________________________________________________________________________________________________________|
+
+--*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.|
+--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ Scripts ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|
+--________________________________________________________________________________________________________________________|
+-----------------------------------------------| Weapon Changer [Safe]  |--------------------------------------------------------|
+Module.New ('Weapon Changer [Safe]', function(Module)
+    local Count = 0
+
+    for _, c in Creature.iMonsters(Configuration.Radius_Range)
+    do
+        if c:isAlive()
+        and c:isOnScreen()
+        and c:isReachable()
+        then
+            Count = Count +1
+        end
+    end
+            if  Automaion_State
+            and Count < 1
+            then
+                while Self.Weapon().id ~= Crossbow_ID
+                    and Self.ItemCount (Crossbow_ID) > 0
+                    do Self.Equip (Crossbow_ID, "weapon")
+                    end
+
+            elseif Automaion_State
+                and Count >= 1
+                and not Self.isAreaPvPSafe(Players_Range, Multi_Floor) --~ Consider Players
+                then
+                    while Self.Weapon().id ~= Crossbow_ID
+                        and Self.ItemCount (Crossbow_ID) > 0
+                        do Self.Equip (Crossbow_ID, "weapon")
+                        end
+
+            elseif Automaion_State
+                and Count == 1
+                and Self.isAreaPvPSafe(Players_Range, Multi_Floor) --~ Consider Players
+                then
+                    while Self.Weapon().id ~= Crossbow_ID
+                        and Self.ItemCount (Crossbow_ID) > 0
+                        do Self.Equip (Crossbow_ID, "weapon")
+                        end
+
+            elseif Automaion_State
+                and Count >= 2
+                and Self.isAreaPvPSafe(Players_Range, Multi_Floor) --~ Consider Players
+                then
+                    while Self.Weapon().id ~= Bow_ID
+                        and Self.ItemCount (Bow_ID) > 0
+                        do Self.Equip (Bow_ID, "weapon")
+                        end
+                    end
+                end)
+--________________________________________________________________________________________________________________________|
+-----------------------------------------------------| Hotkeys Register     |---------------------------------------------|
+if not Hotkeys.Register(Hotkey_Controller)
+    then
+    print ("XenoBot couldn't enable hotkey\nmake sure that\nHotkey_Enabled (" .. Hotkey_Controller .. ") is Valid")
+end
+--________________________________________________________________________________________________________________________|
+-----------------------------------------------------|    Press Handler     |---------------------------------------------|
+function pressHandler(key, control, shift)
+    if key == Hotkey_Controller
+        then
+            if Automaion_State == false
+                then
+                    Active_State = "ON:  Weapon Changer [Safe]"
+                    DeActive_State = ""
+                    HudUpdateState()
+                    print("ON:  Weapon Changer [Safe]")
+                    Automaion_State = true
+                else
+                    Active_State = ""
+                    DeActive_State = "OFF:  Weapon Changer [Safe]"
+                    HudUpdateState()
+                    print("OFF:  Weapon Changer [Safe]")
+                    Automaion_State = false
+                end
+            end
+        end
+--________________________________________________________________________________________________________________________|
+Hotkeys.AddPressHandler(pressHandler)
+---------------------------------------------------------|
+local HUDData = {}
+local data = {}
+HUDData = data
+local colorA = {r=0, g=255, b=0}  --~ Green Color
+local colorD = {r=255, g=0, b=0}  --~ Red Color
+data.Active_State   = "ON:  Weapon Changer [Safe]"
+data.DeActive_State = ""
+-------------------------------------------------------------------------------------------------------------------------
+data.Active   = HUD.CreateTextDisplay(10, 320, data.Active_State, colorA.r, colorA.g, colorA.b)
+data.DeActive = HUD.CreateTextDisplay(10, 320, data.DeActive_State, colorD.r, colorD.g, colorD.b)
+-------------------------------------------------------------------------------------------------------------------------
+function HudUpdateState()
+HUDData.Active:SetText(Active_State)
+HUDData.DeActive:SetText(DeActive_State)
+end
+-------------------------------------------------------------------------------------------------------------------------

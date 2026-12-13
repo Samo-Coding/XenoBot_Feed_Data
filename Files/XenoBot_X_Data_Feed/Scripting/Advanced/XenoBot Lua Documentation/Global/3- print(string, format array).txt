@@ -1,0 +1,7 @@
+print(string, format array)
+Used to print debug or informational messages to the client, can be used as print a formatted string.
+parameter string The text to display or the pattern to be formatted.
+
+parameter format The parts to format the string pattern. (optional)
+
+returns void

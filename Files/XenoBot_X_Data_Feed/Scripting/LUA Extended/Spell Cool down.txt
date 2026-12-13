@@ -1,0 +1,6 @@
+Self GetSpellCooldown
+VIEW SOURCE
+Self.GetSpellCooldown(spell)
+Returns true if the cool down for the specific spell is 0, false if not.
+parameter spell The spell to check cool down.
+returns boolean

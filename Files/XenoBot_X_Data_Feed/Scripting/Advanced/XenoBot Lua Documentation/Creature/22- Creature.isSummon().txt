@@ -1,0 +1,3 @@
+Creature:isSummon()
+Returns true if the creature object is a summon.
+returns boolean

@@ -1,0 +1,3 @@
+Container:ItemCapacity()
+Returns the total amount of slots the container has.
+returns integer

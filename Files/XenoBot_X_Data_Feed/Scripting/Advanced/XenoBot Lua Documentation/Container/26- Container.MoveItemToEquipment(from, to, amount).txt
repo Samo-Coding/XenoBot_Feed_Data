@@ -1,0 +1,9 @@
+Container:MoveItemToEquipment(from, to, amount)
+Moves an item in the container to a specific equipment slot.
+parameter from The container slot item to move.
+
+parameter to The equipment slot to move the item, can be : "head", "amulet", "backpack", "armor", "shield", "weapon", "legs", "feet", "ring", "ammo"
+
+parameter amount The amount of items to move. Default is 100. (optional)
+
+returns boolean

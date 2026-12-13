@@ -1,0 +1,4 @@
+Item.GetID(name)
+Returns the item ID by providing its name.
+parameter name The item name to search for.
+returns integer

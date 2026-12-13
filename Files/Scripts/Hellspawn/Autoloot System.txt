@@ -1,0 +1,31 @@
+!autoloot add,Gold Coin
+!autoloot add,Platinum Coin
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Silver Brooch
+!autoloot add,Hammer of Wrath
+!autoloot add,Emerald Bangle
+!autoloot add,Steel Boots
+!autoloot add,War Horn
+!autoloot add,Spiked Squelcher
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Warrior Helmet
+!autoloot add,Onyx Flail
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Small Amethyst
+!autoloot add,Small Topaz
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Hellspawn Tail
+!autoloot add,Dracoyle Statue
+------------------------------------------------------------------------------------------------------------------------------
+!autoloot add,Demon Horn
+!autoloot add,Small Emerald
+!autoloot add,Fire Axe
+!autoloot add,Ice Rapier
+!autoloot add,Platinum Amulet
+!autoloot add,Magic Plate Armor
+!autoloot add,Gold Ring
+!autoloot add,Mastermind Shield
+!autoloot add,Giant Sword
+!autoloot add,Golden Legs
+!autoloot add,Demonrage Sword
+!autoloot add,Demon Shield

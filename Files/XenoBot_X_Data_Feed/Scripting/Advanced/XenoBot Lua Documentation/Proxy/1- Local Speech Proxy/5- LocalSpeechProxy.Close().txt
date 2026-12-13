@@ -1,0 +1,3 @@
+LocalSpeechProxy:Close()
+Stops the local speech proxy permanently.
+returns void

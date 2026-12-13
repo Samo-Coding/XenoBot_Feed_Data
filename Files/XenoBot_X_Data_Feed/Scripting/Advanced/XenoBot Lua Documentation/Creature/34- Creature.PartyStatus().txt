@@ -1,0 +1,3 @@
+Creature:PartyStatus()
+Returns the creature's party shield type.
+returns integer

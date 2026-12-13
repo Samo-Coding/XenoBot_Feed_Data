@@ -1,0 +1,3 @@
+Self.isElectrified()
+Returns true if you are electrified, false otherwise.
+returns boolean

@@ -1,0 +1,4 @@
+Walker.Goto(label)
+Jumps the waypoint to the label selected.
+parameter label The label name to go.
+returns void

@@ -1,0 +1,4 @@
+Item.GetItemIDFromDualInput(input)
+Returns the ID of the string or number item input.
+parameter input The item name or ID to check.
+returns integer

@@ -1,0 +1,3 @@
+Channel:ID()
+Returns the id of the channel object.
+returns integer

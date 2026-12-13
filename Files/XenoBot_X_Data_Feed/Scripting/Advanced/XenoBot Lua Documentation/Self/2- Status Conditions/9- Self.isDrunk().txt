@@ -1,0 +1,3 @@
+Self.isDrunk()
+Returns true if you are drunk, false otherwise.
+returns boolean

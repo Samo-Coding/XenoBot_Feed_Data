@@ -1,0 +1,9 @@
+Self.SayToNpc(msg, wpm, range)
+Sends a message to the NPC channel.
+parameter msg The messages you want to talk in a table.
+
+parameter wpm Words per minute you want to talk.
+
+parameter range The randomization for the words per minute value, default is 7, which means the wpm varies between -7 and 7, if wpm is 0. (optional)
+
+returns void

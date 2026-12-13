@@ -1,0 +1,7 @@
+getDistanceBetween(position, destination)
+Returns the maximum distance either x or y from your position to the destination.
+parameter position The initial position table.
+
+parameter destination The destination position table to compare.
+
+returns integer

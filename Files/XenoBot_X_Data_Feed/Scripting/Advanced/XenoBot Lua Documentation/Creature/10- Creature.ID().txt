@@ -1,0 +1,3 @@
+Creature:ID()
+Returns the creature object's creature ID.
+returns integer

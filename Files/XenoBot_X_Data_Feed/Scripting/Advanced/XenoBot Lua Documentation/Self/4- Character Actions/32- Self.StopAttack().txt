@@ -1,0 +1,3 @@
+Self.StopAttack()
+Stops your character from attacking a creature.
+returns void

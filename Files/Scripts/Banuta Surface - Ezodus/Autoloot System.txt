@@ -1,0 +1,18 @@
+!autoloot add,Gold Coin
+!autoloot add,Platinum Coin
+-------------------------------------------------------------------------------------------------
+!autoloot add,Terra Legs
+!autoloot add,Terra Mantle
+!autoloot add,Royal Helmet
+!autoloot add,Boots of Haste
+!autoloot add,Medusa Shield
+!autoloot add,Terra Amulet
+!autoloot add,Sacred Tree Amulet
+!autoloot add,Tower Shield
+!autoloot add,Crown Armor
+!autoloot add,Swamplair Armor
+!autoloot add,Mercenary Sword
+!autoloot add,Warrior Helmet
+!autoloot add,small emerald
+!autoloot add,small sapphire
+!autoloot add,spellbook of mind control

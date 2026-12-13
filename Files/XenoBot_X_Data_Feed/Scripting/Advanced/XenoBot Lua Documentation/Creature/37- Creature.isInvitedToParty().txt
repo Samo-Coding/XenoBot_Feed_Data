@@ -1,0 +1,3 @@
+Creature:isInvitedToParty()
+Returns true if the creature object is invited to the party.
+returns boolean

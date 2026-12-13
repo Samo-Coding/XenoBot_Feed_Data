@@ -1,0 +1,9 @@
+ErrorMessageProxy.New(key)
+Registers the error message proxy callback.
+parameter key The speech type key.
+
+returns Error Message Object {proxy object, text}
+
+Alternate Invocation:
+
+ErrorSpeechProxy(key)
